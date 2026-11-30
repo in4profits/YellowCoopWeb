@@ -2,7 +2,7 @@
 $page_title = 'CIO vs CTO vs CISO: Who Owns What';
 $page_desc = 'CIO vs CTO vs CISO: what each role owns, where they overlap, and which one your company needs. Interactive guide with sources.';
 $page_path = '/cio-vs-cto-vs-ciso/';
-$page_image = '/assets/cio-cto-ciso.png';
+$page_image = '/assets/cio-cto-ciso-light.png';
 $active = 'roles';
 require __DIR__ . '/../includes/header.php';
 $by_slug = [];
@@ -155,9 +155,9 @@ $overlaps = [
 
 <section class="container">
   <figure class="infographic">
-    <a href="/assets/cio-cto-ciso.png" target="_blank" rel="noopener" title="Open full size"><img src="/assets/cio-cto-ciso.png" alt="CIO vs CISO vs CTO comparison: primary domain, core question, who each faces, security ownership, key actions, how each is measured, and main driver." width="1200" height="1271"></a>
+    <a href="/assets/cio-cto-ciso-light.png" target="_blank" rel="noopener" title="Open full size"><img src="/assets/cio-cto-ciso-light.png" alt="CIO vs CISO vs CTO comparison: primary domain, core question, who each faces, security ownership, key actions, how each is measured, and main driver." width="1200" height="1271"></a>
   </figure>
-  <p class="dl">Share it: <a href="/assets/cio-cto-ciso.png" download>Download the image (PNG)</a> · <a href="/assets/cio-cto-ciso.svg" download>Vector (SVG)</a></p>
+  <p class="dl">Share it: <a href="/assets/cio-cto-ciso-light.png" download>Download the image (PNG)</a> · <a href="/assets/cio-cto-ciso-light.svg" download>Vector (SVG)</a></p>
 </section>
 
 <section class="section">

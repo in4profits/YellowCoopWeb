@@ -2,7 +2,7 @@
 $page_title = 'FedEx $200M RFID Dock Automation';
 $page_desc = 'A $200M RFID and real-time location program that tracked every FedEx shipment on the dock automatically, saving $50M a year.';
 $page_path = '/track-record/fedex-rfid-dock-automation.php';
-$page_image = '/assets/track-record/fedex-rfid-dock-automation-og.png';
+$page_image = '/assets/track-record/fedex-rfid-dock-automation-og-light.png';
 $active = 'track-record';
 $show_cta = false;
 require __DIR__ . '/../includes/header.php';
@@ -13,7 +13,7 @@ require __DIR__ . '/../includes/header.php';
     <p class="tr-role">Director of IT, FedEx. Program owner for the RFID/RTLS deployment.</p>
   </section>
   <section class="container" style="display:block"><div class="tr-case">
-    <img class="tr-hero" src="/assets/track-record/fedex-rfid-dock-automation.webp" width="1000" height="750" alt="FedEx RFID and RTLS dock automation flow: RFID tag on freight, dock readers, RTLS platform, shipment management system, dock supervisor view. $50M saved annually.">
+    <img class="tr-hero" src="/assets/track-record/fedex-rfid-dock-automation-light.webp" width="1000" height="750" alt="FedEx RFID and RTLS dock automation flow: RFID tag on freight, dock readers, RTLS platform, shipment management system, dock supervisor view. $50M saved annually.">
     <h2>Problem</h2>
     <p>FedEx needed a real-time view of where every shipment sat on the dock, without manual tracking.</p>
     <h2>What I did</h2>

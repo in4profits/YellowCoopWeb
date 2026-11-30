@@ -2,7 +2,7 @@
 $page_title = 'Track Record';
 $page_desc = 'Results from FedEx, Yellow Roadway, Sprint, Agility Solutions and a logistics carrier: $50M saved a year, $37.8M in merger IT savings, ISO 27001.';
 $page_path = '/track-record/';
-$page_image = '/assets/track-record/fedex-rfid-dock-automation-og.png';
+$page_image = '/assets/track-record/fedex-rfid-dock-automation-og-light.png';
 $active = 'track-record';
 $show_cta = false;
 require __DIR__ . '/../includes/header.php';
@@ -16,7 +16,7 @@ require __DIR__ . '/../includes/header.php';
     <div class="container" style="display:block">
       <div class="tr-grid">
       <a class="tr-card" href="/track-record/fedex-rfid-dock-automation.php">
-        <img src="/assets/track-record/fedex-rfid-dock-automation.webp" width="1000" height="750" loading="lazy" alt="FedEx RFID and RTLS dock automation flow: RFID tag on freight, dock readers, RTLS platform, shipment management system, dock supervisor view. $50M saved annually.">
+        <img src="/assets/track-record/fedex-rfid-dock-automation-light.webp" width="1000" height="750" loading="lazy" alt="FedEx RFID and RTLS dock automation flow: RFID tag on freight, dock readers, RTLS platform, shipment management system, dock supervisor view. $50M saved annually.">
         <div class="tr-body">
           <span class="tr-tag">Innovate &middot; FedEx</span>
           <h3>FedEx $200M RFID Dock Automation</h3>
@@ -25,7 +25,7 @@ require __DIR__ . '/../includes/header.php';
         </div>
       </a>
       <a class="tr-card" href="/track-record/fedex-freight-dispatch-platform.php">
-        <img src="/assets/track-record/fedex-freight-dispatch-platform.webp" width="1000" height="750" loading="lazy" alt="FedEx Freight dispatch platform architecture: driver handheld and in-cab devices feed a microservice platform that serves central dispatch, dock planning and on-road management. $100M+ program, 150+ engineers across 3 countries.">
+        <img src="/assets/track-record/fedex-freight-dispatch-platform-light.webp" width="1000" height="750" loading="lazy" alt="FedEx Freight dispatch platform architecture: driver handheld and in-cab devices feed a microservice platform that serves central dispatch, dock planning and on-road management. $100M+ program, 150+ engineers across 3 countries.">
         <div class="tr-body">
           <span class="tr-tag">Operate &middot; FedEx Freight</span>
           <h3>FedEx Freight $100M Dispatch Platform</h3>
@@ -34,7 +34,7 @@ require __DIR__ . '/../includes/header.php';
         </div>
       </a>
       <a class="tr-card" href="/track-record/yellow-roadway-merger-it-integration.php">
-        <img src="/assets/track-record/yellow-roadway-merger-it-integration.webp" width="1000" height="750" loading="lazy" alt="Yellow-Roadway merger IT integration: kept in-cab dispatch and dock scanning, deferred PeopleSoft replacement, one shared SDLC. IT savings $5.4M year one, $8.1M per year after, $37.8M over five years.">
+        <img src="/assets/track-record/yellow-roadway-merger-it-integration-light.webp" width="1000" height="750" loading="lazy" alt="Yellow-Roadway merger IT integration: kept in-cab dispatch and dock scanning, deferred PeopleSoft replacement, one shared SDLC. IT savings $5.4M year one, $8.1M per year after, $37.8M over five years.">
         <div class="tr-body">
           <span class="tr-tag">Operate &middot; Yellow Roadway</span>
           <h3>Yellow&ndash;Roadway Merger IT Integration</h3>
@@ -43,7 +43,7 @@ require __DIR__ . '/../includes/header.php';
         </div>
       </a>
       <a class="tr-card" href="/track-record/yellow-roadway-data-center-consolidation.php">
-        <img src="/assets/track-record/yellow-roadway-data-center-consolidation.webp" width="1000" height="750" loading="lazy" alt="Yellow-Roadway data center consolidation: 150+ logistics applications moved to one standardized environment. One data center eliminated; application operating and employee support costs each down 40%.">
+        <img src="/assets/track-record/yellow-roadway-data-center-consolidation-light.webp" width="1000" height="750" loading="lazy" alt="Yellow-Roadway data center consolidation: 150+ logistics applications moved to one standardized environment. One data center eliminated; application operating and employee support costs each down 40%.">
         <div class="tr-body">
           <span class="tr-tag">Operate &middot; YRC Worldwide</span>
           <h3>Yellow&ndash;Roadway Data Center Consolidation</h3>
@@ -52,7 +52,7 @@ require __DIR__ . '/../includes/header.php';
         </div>
       </a>
       <a class="tr-card" href="/track-record/iso-tisax-certification.php">
-        <img src="/assets/track-record/iso-tisax-certification.webp" width="1000" height="750" loading="lazy" alt="ISO and TISAX certification timeline: DR and contingency plan, controls in place, audit, certified. Compliance processes 30% leaner.">
+        <img src="/assets/track-record/iso-tisax-certification-light.webp" width="1000" height="750" loading="lazy" alt="ISO and TISAX certification timeline: DR and contingency plan, controls in place, audit, certified. Compliance processes 30% leaner.">
         <div class="tr-body">
           <span class="tr-tag">Secure &middot; Mid-size trucking &amp; logistics carrier</span>
           <h3>ISO 27001 &amp; TISAX Certification for a Logistics Carrier</h3>
@@ -61,7 +61,7 @@ require __DIR__ . '/../includes/header.php';
         </div>
       </a>
       <a class="tr-card" href="/track-record/zero-trust-security-program.php">
-        <img src="/assets/track-record/zero-trust-security-program.webp" width="1000" height="750" loading="lazy" alt="Zero Trust security program results: 40% lower threat exposure, 60% fewer security incidents, 95% phishing-training compliance.">
+        <img src="/assets/track-record/zero-trust-security-program-light.webp" width="1000" height="750" loading="lazy" alt="Zero Trust security program results: 40% lower threat exposure, 60% fewer security incidents, 95% phishing-training compliance.">
         <div class="tr-body">
           <span class="tr-tag">Secure &middot; Agility Solutions</span>
           <h3>Zero Trust Security Program</h3>
@@ -70,7 +70,7 @@ require __DIR__ . '/../includes/header.php';
         </div>
       </a>
       <a class="tr-card" href="/track-record/cloud-security-delivery-turnaround.php">
-        <img src="/assets/track-record/cloud-security-delivery-turnaround.webp" width="1000" height="750" loading="lazy" alt="Cloud, security and delivery turnaround: predictability 58% to 86-88%, change-failure rate 19% to 7%, recovery under 90 minutes, escaped defects about halved.">
+        <img src="/assets/track-record/cloud-security-delivery-turnaround-light.webp" width="1000" height="750" loading="lazy" alt="Cloud, security and delivery turnaround: predictability 58% to 86-88%, change-failure rate 19% to 7%, recovery under 90 minutes, escaped defects about halved.">
         <div class="tr-body">
           <span class="tr-tag">Innovate &middot; Agility Solutions</span>
           <h3>Cloud, Security &amp; Delivery Turnaround</h3>
@@ -79,7 +79,7 @@ require __DIR__ . '/../includes/header.php';
         </div>
       </a>
       <a class="tr-card" href="/track-record/sprint-commerce-core-replacement.php">
-        <img src="/assets/track-record/sprint-commerce-core-replacement.webp" width="1000" height="750" loading="lazy" alt="Sprint $170M commerce core replacement: keep-vs-replace decision criteria, controlled cutover, capacity held through peak cycles, lower cost per shipped feature by year two.">
+        <img src="/assets/track-record/sprint-commerce-core-replacement-light.webp" width="1000" height="750" loading="lazy" alt="Sprint $170M commerce core replacement: keep-vs-replace decision criteria, controlled cutover, capacity held through peak cycles, lower cost per shipped feature by year two.">
         <div class="tr-body">
           <span class="tr-tag">Innovate &middot; Sprint</span>
           <h3>Sprint $170M Commerce Core Replacement</h3>

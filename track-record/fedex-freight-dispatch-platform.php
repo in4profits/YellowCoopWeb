@@ -2,7 +2,7 @@
 $page_title = 'FedEx Freight $100M Dispatch Platform';
 $page_desc = 'A $100M+ nationwide platform for FedEx Freight linking in-cab devices, dock planning and dispatch, built by 150+ engineers in 3 countries.';
 $page_path = '/track-record/fedex-freight-dispatch-platform.php';
-$page_image = '/assets/track-record/fedex-freight-dispatch-platform-og.png';
+$page_image = '/assets/track-record/fedex-freight-dispatch-platform-og-light.png';
 $active = 'track-record';
 $show_cta = false;
 require __DIR__ . '/../includes/header.php';
@@ -13,7 +13,7 @@ require __DIR__ . '/../includes/header.php';
     <p class="tr-role">Director of IT, FedEx. Led architecture, delivery and a 150+ person multinational team.</p>
   </section>
   <section class="container" style="display:block"><div class="tr-case">
-    <img class="tr-hero" src="/assets/track-record/fedex-freight-dispatch-platform.webp" width="1000" height="750" alt="FedEx Freight dispatch platform architecture: driver handheld and in-cab devices feed a microservice platform that serves central dispatch, dock planning and on-road management. $100M+ program, 150+ engineers across 3 countries.">
+    <img class="tr-hero" src="/assets/track-record/fedex-freight-dispatch-platform-light.webp" width="1000" height="750" alt="FedEx Freight dispatch platform architecture: driver handheld and in-cab devices feed a microservice platform that serves central dispatch, dock planning and on-road management. $100M+ program, 150+ engineers across 3 countries.">
     <h2>Problem</h2>
     <p>FedEx Freight needed one nationwide system connecting drivers, docks and dispatch, with speed to market.</p>
     <h2>What I did</h2>

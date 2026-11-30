@@ -2,7 +2,7 @@
 $page_title = 'Yellow–Roadway Merger IT Integration';
 $page_desc = 'Integrating two LTL carriers’ IT organizations without disrupting customers: $5.4M IT savings in year one, $8.1M a year after, $37.8M over five years.';
 $page_path = '/track-record/yellow-roadway-merger-it-integration.php';
-$page_image = '/assets/track-record/yellow-roadway-merger-it-integration-og.png';
+$page_image = '/assets/track-record/yellow-roadway-merger-it-integration-og-light.png';
 $active = 'track-record';
 $show_cta = false;
 require __DIR__ . '/../includes/header.php';
@@ -13,7 +13,7 @@ require __DIR__ . '/../includes/header.php';
     <p class="tr-role">Director of IT, Yellow Roadway. Led technology integration and shared governance.</p>
   </section>
   <section class="container" style="display:block"><div class="tr-case">
-    <img class="tr-hero" src="/assets/track-record/yellow-roadway-merger-it-integration.webp" width="1000" height="750" alt="Yellow-Roadway merger IT integration: kept Roadway in-cab dispatch and Yellow dock scanning, deferred the PeopleSoft replacement, one shared Agile SDLC and change process. IT savings of $5.4M in year one, $8.1M per year after, $37.8M over five years.">
+    <img class="tr-hero" src="/assets/track-record/yellow-roadway-merger-it-integration-light.webp" width="1000" height="750" alt="Yellow-Roadway merger IT integration: kept Roadway in-cab dispatch and Yellow dock scanning, deferred the PeopleSoft replacement, one shared Agile SDLC and change process. IT savings of $5.4M in year one, $8.1M per year after, $37.8M over five years.">
     <h2>Problem</h2>
     <p>The Yellow&ndash;Roadway merger had to combine two large LTL technology organizations without forcing customer-facing brands, networks or operating platforms onto one system too early. Separate stacks, development cultures and change-control processes risked service disruption, duplicated work and split governance.</p>
     <h2>What I did</h2>

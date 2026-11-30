@@ -2,7 +2,7 @@
 $page_title = 'ISO 27001 & TISAX Certification for a Logistics Carrier';
 $page_desc = "A mid-size trucking and logistics carrier's automotive OEM customers required ISO 27001 and TISAX certification. I built the disaster recovery and contingency program and led the company through certification. Compliance processes now run 30% leaner.";
 $page_path = '/track-record/iso-tisax-certification.php';
-$page_image = '/assets/track-record/iso-tisax-certification-og.png';
+$page_image = '/assets/track-record/iso-tisax-certification-og-light.png';
 $active = 'track-record';
 $show_cta = false;
 require __DIR__ . '/../includes/header.php';
@@ -13,7 +13,7 @@ require __DIR__ . '/../includes/header.php';
     <p class="tr-role">Chief Technology Officer. Executive owner of the certification and disaster recovery program.</p>
   </section>
   <section class="container" style="display:block"><div class="tr-case">
-    <img class="tr-hero" src="/assets/track-record/iso-tisax-certification.webp" width="1000" height="750" alt="ISO and TISAX certification timeline: DR and contingency plan, controls in place, audit, certified. Compliance processes 30% leaner.">
+    <img class="tr-hero" src="/assets/track-record/iso-tisax-certification-light.webp" width="1000" height="750" alt="ISO and TISAX certification timeline: DR and contingency plan, controls in place, audit, certified. Compliance processes 30% leaner.">
     <h2>Problem</h2>
     <p>Automotive OEM customers required ISO 27001 and TISAX certification from their carrier.</p>
     <h2>What I did</h2>

@@ -2,7 +2,7 @@
 $page_title = 'Zero Trust Security Program';
 $page_desc = 'A Zero Trust architecture and phishing training program that cut security incidents 60% and threat exposure 40% at Agility Solutions.';
 $page_path = '/track-record/zero-trust-security-program.php';
-$page_image = '/assets/track-record/zero-trust-security-program-og.png';
+$page_image = '/assets/track-record/zero-trust-security-program-og-light.png';
 $active = 'track-record';
 $show_cta = false;
 require __DIR__ . '/../includes/header.php';
@@ -13,7 +13,7 @@ require __DIR__ . '/../includes/header.php';
     <p class="tr-role">VP of Information Technology, Agility Solutions. Owned security strategy and rollout.</p>
   </section>
   <section class="container" style="display:block"><div class="tr-case">
-    <img class="tr-hero" src="/assets/track-record/zero-trust-security-program.webp" width="1000" height="750" alt="Zero Trust security program results: 40% lower threat exposure, 60% fewer security incidents, 95% phishing-training compliance.">
+    <img class="tr-hero" src="/assets/track-record/zero-trust-security-program-light.webp" width="1000" height="750" alt="Zero Trust security program results: 40% lower threat exposure, 60% fewer security incidents, 95% phishing-training compliance.">
     <h2>Problem</h2>
     <p>A technology firm delivering for many clients across regions needed to cut its cybersecurity exposure.</p>
     <h2>What I did</h2>

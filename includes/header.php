@@ -6,7 +6,7 @@ $full_title = isset($page_title) && $page_title !== '' ? $page_title . ' | Yello
 $page_desc = $page_desc ?? 'Executive technology leadership sized to the job: virtual, fractional, and interim CIO, CISO, and CTO coverage.';
 $page_path = $page_path ?? '/';
 $active = $active ?? '';
-$page_image = $page_image ?? '/assets/cio-cto-ciso.png';
+$page_image = $page_image ?? '/assets/cio-cto-ciso-light.png';
 ?><!DOCTYPE html>
 <html lang="en">
 <head>

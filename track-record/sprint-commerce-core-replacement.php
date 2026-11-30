@@ -2,7 +2,7 @@
 $page_title = 'Sprint $170M Commerce Core Replacement';
 $page_desc = "Replacing Sprint's legacy order-and-ship portal with a $170M commerce core for a new digital business. Peak search and checkout held through launch.";
 $page_path = '/track-record/sprint-commerce-core-replacement.php';
-$page_image = '/assets/track-record/sprint-commerce-core-replacement-og.png';
+$page_image = '/assets/track-record/sprint-commerce-core-replacement-og-light.png';
 $active = 'track-record';
 $show_cta = false;
 require __DIR__ . '/../includes/header.php';
@@ -13,7 +13,7 @@ require __DIR__ . '/../includes/header.php';
     <p class="tr-role">Senior Software Manager, Sprint. Led the business case, vendors, teams and cutover.</p>
   </section>
   <section class="container" style="display:block"><div class="tr-case">
-    <img class="tr-hero" src="/assets/track-record/sprint-commerce-core-replacement.webp" width="1000" height="750" alt="Sprint commerce core replacement: decision criteria (lifecycle cost, change-failure rate, time to market, revenue risk, peak TPS, batch windows, feature estimates) led to replacing the legacy portal. Capacity held through peak cycles; lower cost per shipped feature by year two.">
+    <img class="tr-hero" src="/assets/track-record/sprint-commerce-core-replacement-light.webp" width="1000" height="750" alt="Sprint commerce core replacement: decision criteria (lifecycle cost, change-failure rate, time to market, revenue risk, peak TPS, batch windows, feature estimates) led to replacing the legacy portal. Capacity held through peak cycles; lower cost per shipped feature by year two.">
     <h2>Problem</h2>
     <p>Sprint's legacy commerce portal held back the launch of a new digital-commerce business. Its order-and-ship transaction model was a poor fit for high-volume, low-latency digital entitlements. Changing the stack safely required scarce, expensive specialists, and extending it would have kept its search, checkout, regression and delivery limits.</p>
     <h2>What I did</h2>
