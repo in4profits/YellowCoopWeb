@@ -24,7 +24,7 @@ $meta_keywords = 'autonomous operations, AI ops control plane, build vs buy AI, 
     <div class="page">
         <main id="main" class="wrap">
             <article>
-                                <div class="yc-pager"><img class="hero" src="/posts/images/process-knowledge-map-before-ai-agents-scale-hero.webp" width="1280" height="720" fetchpriority="high" alt="Process Knowledge Is the Missing Layer for Scaling AI Agents"><?php include __DIR__ . '/../includes/post-pager.php'; ?></div>
+                                <div class="yc-pager"><img class="hero" src="/posts/images/process-knowledge-map-before-ai-agents-scale-hero.webp" width="1280" height="720" fetchpriority="high" alt="A faint outlined map with a branching grey path, one bright yellow node on a yellow route ending at a small square, against a dark background"><?php include __DIR__ . '/../includes/post-pager.php'; ?></div>
                 <h1>Process Knowledge Is the Missing Layer for Scaling AI Agents</h1>
                 <p class="meta">2026-09-24 · By the Yellow Coop Team</p>
 

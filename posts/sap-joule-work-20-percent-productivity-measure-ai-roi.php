@@ -25,7 +25,7 @@ $pillar = 'Innovate';
     <div class="page">
         <main id="main" class="wrap">
             <article>
-                <div class="yc-pager"><img class="hero" src="/posts/images/sap-joule-work-20-percent-productivity-measure-ai-roi-hero.webp" width="1280" height="720" fetchpriority="high" alt="SAP Says Joule Made Its Own Staff 20% More Productive — Measure Your AI Gains Before You Buy the Number"><?php include __DIR__ . '/../includes/post-pager.php'; ?></div>
+                <div class="yc-pager"><img class="hero" src="/posts/images/sap-joule-work-20-percent-productivity-measure-ai-roi-hero.webp" width="1280" height="720" fetchpriority="high" alt="A tall uneven stack of dark slabs beside a shorter neat stack measured by a yellow gauge, on a dark surface"><?php include __DIR__ . '/../includes/post-pager.php'; ?></div>
                 <h1>SAP Says Joule Made Its Own Staff 20% More Productive — Measure Your AI Gains Before You Buy the Number</h1>
                 <p class="meta">2026-10-07 · By the Yellow Coop Team</p>
 

@@ -25,7 +25,7 @@ $pillar = 'Secure';
     <div class="page">
         <main id="main" class="wrap">
             <article>
-                <div class="yc-pager"><img class="hero" src="/posts/images/proactive-email-ai-inbox-automation-trigger-hero.webp" width="1280" height="720" fetchpriority="high" alt="Proactive Email AI Just Made Your Inbox an Automation Trigger"><?php include __DIR__ . '/../includes/post-pager.php'; ?></div>
+                <div class="yc-pager"><img class="hero" src="/posts/images/proactive-email-ai-inbox-automation-trigger-hero.webp" width="1280" height="720" fetchpriority="high" alt="A grey inbox tray with an envelope at the left of a dotted line of small round icons, a yellow check toggle and two yellow icons along the way, against a dark background"><?php include __DIR__ . '/../includes/post-pager.php'; ?></div>
                 <h1>Proactive Email AI Just Made Your Inbox an Automation Trigger</h1>
                 <p class="meta">2026-09-26 · By the Yellow Coop Team</p>
 

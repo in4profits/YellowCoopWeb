@@ -25,7 +25,7 @@ $pillar = 'Secure';
     <div class="page">
         <main id="main" class="wrap">
             <article>
-                <div class="yc-pager"><img class="hero" src="/posts/images/ai-acceptable-use-policy-guide-mid-market-hero.webp" width="1280" height="720" fetchpriority="high" alt="How to Write an AI Acceptable Use Policy: A Practical Guide for Mid-Market Owners and Operators"><?php include __DIR__ . '/../includes/post-pager.php'; ?></div>
+                <div class="yc-pager"><img class="hero" src="/posts/images/ai-acceptable-use-policy-guide-mid-market-hero.webp" width="1280" height="720" fetchpriority="high" alt="A small mesh strainer with a yellow rim and a thin metal handle resting on a dark slate surface"><?php include __DIR__ . '/../includes/post-pager.php'; ?></div>
                 <h1>How to Write an AI Acceptable Use Policy: A Practical Guide for Mid-Market Owners and Operators</h1>
                 <p class="meta">2026-10-31 · By the Yellow Coop Team</p>
 

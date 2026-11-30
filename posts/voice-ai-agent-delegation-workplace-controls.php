@@ -25,7 +25,7 @@ $pillar = 'Secure';
     <div class="page">
         <main id="main" class="wrap">
             <article>
-                                <div class="yc-pager"><img class="hero" src="/posts/images/voice-ai-agent-delegation-workplace-controls-hero.webp" width="1280" height="720" fetchpriority="high" alt="Voice AI With Agent Delegation Is Now a Workplace Control Problem"><?php include __DIR__ . '/../includes/post-pager.php'; ?></div>
+                                <div class="yc-pager"><img class="hero" src="/posts/images/voice-ai-agent-delegation-workplace-controls-hero.webp" width="1280" height="720" fetchpriority="high" alt="A grey microphone over a sound wave on the left, lines passing through a yellow card with a keyhole, then branching to small outlined icons on the right, against a dark background"><?php include __DIR__ . '/../includes/post-pager.php'; ?></div>
                 <h1>Voice AI With Agent Delegation Is Now a Workplace Control Problem</h1>
                 <p class="meta">2026-09-25 · By the Yellow Coop Team</p>
 

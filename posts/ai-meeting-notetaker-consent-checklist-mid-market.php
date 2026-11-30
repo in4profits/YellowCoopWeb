@@ -25,7 +25,7 @@ $pillar = 'Secure';
     <div class="page">
         <main id="main" class="wrap">
             <article>
-                <div class="yc-pager"><img class="hero" src="/posts/images/ai-meeting-notetaker-consent-checklist-mid-market-hero.webp" width="1280" height="720" fetchpriority="high" alt="AI Meeting Note-Takers: A Consent and Data Checklist for Mid-Market Owners and Operators"><?php include __DIR__ . '/../includes/post-pager.php'; ?></div>
+                <div class="yc-pager"><img class="hero" src="/posts/images/ai-meeting-notetaker-consent-checklist-mid-market-hero.webp" width="1280" height="720" fetchpriority="high" alt="A yellow pen on a closed black notebook beside a black studio microphone with a foam windscreen, on a dark slate surface"><?php include __DIR__ . '/../includes/post-pager.php'; ?></div>
                 <h1>AI Meeting Note-Takers: A Consent and Data Checklist for Mid-Market Owners and Operators</h1>
                 <p class="meta">2026-11-04 · By the Yellow Coop Team</p>
 

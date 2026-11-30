@@ -25,7 +25,7 @@ $pillar = 'Secure';
     <div class="page">
         <main id="main" class="wrap">
             <article>
-                <div class="yc-pager"><img class="hero" src="/posts/images/lost-stolen-laptop-encryption-device-management-checklist-mid-market-hero.webp" width="1280" height="720" fetchpriority="high" alt="Lost or Stolen Laptop? An Encryption and Device Management Checklist for Mid-Market Owners and Operators"><?php include __DIR__ . '/../includes/post-pager.php'; ?></div>
+                <div class="yc-pager"><img class="hero" src="/posts/images/lost-stolen-laptop-encryption-device-management-checklist-mid-market-hero.webp" width="1280" height="720" fetchpriority="high" alt="A closed black laptop with a yellow band wrapped around it, on a dark slate surface"><?php include __DIR__ . '/../includes/post-pager.php'; ?></div>
                 <h1>Lost or Stolen Laptop? An Encryption and Device Management Checklist for Mid-Market Owners and Operators</h1>
                 <p class="meta">2026-10-31 · By the Yellow Coop Team</p>
 

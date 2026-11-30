@@ -25,7 +25,7 @@ $pillar = 'Secure';
     <div class="page">
         <main id="main" class="wrap">
             <article>
-                <div class="yc-pager"><img class="hero" src="/posts/images/password-policy-nist-guidelines-mid-market-hero.webp" width="1280" height="720" fetchpriority="high" alt="Password Policy for Mid-Market Companies: What NIST’s Current Guidelines Say to Stop Doing and Start Doing"><?php include __DIR__ . '/../includes/post-pager.php'; ?></div>
+                <div class="yc-pager"><img class="hero" src="/posts/images/password-policy-nist-guidelines-mid-market-hero.webp" width="1280" height="720" fetchpriority="high" alt="A row of small grey padlocks beside one large yellow padlock with a brass shackle, on a dark surface"><?php include __DIR__ . '/../includes/post-pager.php'; ?></div>
                 <h1>Password Policy for Mid-Market Companies: What NIST’s Current Guidelines Say to Stop Doing and Start Doing</h1>
                 <p class="meta">2026-10-22 · By the Yellow Coop Team</p>
 

@@ -24,7 +24,7 @@ $meta_keywords = 'build vs buy AI, fractional CTO AI strategy, AI infrastructure
     <div class="page">
         <main id="main" class="wrap">
             <article>
-                <div class="yc-pager"><img class="hero" src="/posts/images/ai-model-price-wars-founder-ops-checklist-hero.webp" width="1280" height="720" fetchpriority="high" alt="AI Model Price Wars Just Became a Founder Ops Problem"><?php include __DIR__ . '/../includes/post-pager.php'; ?></div>
+                <div class="yc-pager"><img class="hero" src="/posts/images/ai-model-price-wars-founder-ops-checklist-hero.webp" width="1280" height="720" fetchpriority="high" alt="A grey arrow and an amber arrow pointing down at two grey lines that merge into one amber line, passing a small gauge and balance scale icon, against a dark background"><?php include __DIR__ . '/../includes/post-pager.php'; ?></div>
                 <h1>AI Model Price Wars Just Became a Founder Ops Problem</h1>
                 <p class="meta">2026-09-23 · By the Yellow Coop Team</p>
 

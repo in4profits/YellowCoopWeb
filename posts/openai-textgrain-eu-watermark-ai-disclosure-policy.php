@@ -25,7 +25,7 @@ $pillar = 'Secure';
     <div class="page">
         <main id="main" class="wrap">
             <article>
-                <div class="yc-pager"><img class="hero" src="/posts/images/openai-textgrain-eu-watermark-ai-disclosure-policy-hero.webp" width="1280" height="720" fetchpriority="high" alt="OpenAI Just Started Watermarking ChatGPT Text in the EU — Your AI Disclosure Policy Can't Be Invisible Ink"><?php include __DIR__ . '/../includes/post-pager.php'; ?></div>
+                <div class="yc-pager"><img class="hero" src="/posts/images/openai-textgrain-eu-watermark-ai-disclosure-policy-hero.webp" width="1280" height="720" fetchpriority="high" alt="A pale sheet of paper with faint text lines and tiny gold flecks beside a closed black book with a yellow ribbon bookmark, on a dark surface"><?php include __DIR__ . '/../includes/post-pager.php'; ?></div>
                 <h1>OpenAI Just Started Watermarking ChatGPT Text in the EU — Your AI Disclosure Policy Can't Be Invisible Ink</h1>
                 <p class="meta">2026-10-06 · By the Yellow Coop Team</p>
 

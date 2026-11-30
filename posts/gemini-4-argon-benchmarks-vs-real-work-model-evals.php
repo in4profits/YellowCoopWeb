@@ -25,7 +25,7 @@ $pillar = 'Innovate';
     <div class="page">
         <main id="main" class="wrap">
             <article>
-                <div class="yc-pager"><img class="hero" src="/posts/images/gemini-4-argon-benchmarks-vs-real-work-model-evals-hero.webp" width="1280" height="720" fetchpriority="high" alt="Gemini 4 Argon Aced the Benchmarks and Still Got Side-Eye From Googlers — Test Models on Your Work, Not the Leaderboard"><?php include __DIR__ . '/../includes/post-pager.php'; ?></div>
+                <div class="yc-pager"><img class="hero" src="/posts/images/gemini-4-argon-benchmarks-vs-real-work-model-evals-hero.webp" width="1280" height="720" fetchpriority="high" alt="A grey trophy-like block on a round pedestal on the left, and a grey card stack and a panel with glowing amber slots on the right, on a dark surface"><?php include __DIR__ . '/../includes/post-pager.php'; ?></div>
                 <h1>Gemini 4 Argon Aced the Benchmarks and Still Got Side-Eye From Googlers — Test Models on Your Work, Not the Leaderboard</h1>
                 <p class="meta">2026-10-05 · By the Yellow Coop Team</p>
 

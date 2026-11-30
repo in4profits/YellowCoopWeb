@@ -25,7 +25,7 @@ $pillar = 'Secure';
     <div class="page">
         <main id="main" class="wrap">
             <article>
-                <div class="yc-pager"><img class="hero" src="/posts/images/ai-hiring-tools-risk-checklist-mid-market-hero.webp" width="1280" height="720" fetchpriority="high" alt="Using AI in Hiring: A Risk Checklist for Mid-Market Owners and Operators"><?php include __DIR__ . '/../includes/post-pager.php'; ?></div>
+                <div class="yc-pager"><img class="hero" src="/posts/images/ai-hiring-tools-risk-checklist-mid-market-hero.webp" width="1280" height="720" fetchpriority="high" alt="A black balance scale with a yellow center post and a blank black card resting in each pan, against a dark background"><?php include __DIR__ . '/../includes/post-pager.php'; ?></div>
                 <h1>Using AI in Hiring: A Risk Checklist for Mid-Market Owners and Operators</h1>
                 <p class="meta">2026-11-08 · By the Yellow Coop Team</p>
 

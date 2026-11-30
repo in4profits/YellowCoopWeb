@@ -25,7 +25,7 @@ $pillar = 'Secure';
     <div class="page">
         <main id="main" class="wrap">
             <article>
-                <div class="yc-pager"><img class="hero" src="/posts/images/phishing-resistant-mfa-rollout-mid-market-hero.webp" width="1280" height="720" fetchpriority="high" alt="How to Roll Out Phishing-Resistant MFA Without Breaking Your Mid-Market Business"><?php include __DIR__ . '/../includes/post-pager.php'; ?></div>
+                <div class="yc-pager"><img class="hero" src="/posts/images/phishing-resistant-mfa-rollout-mid-market-hero.webp" width="1280" height="720" fetchpriority="high" alt="A yellow ball under a glass dome on dark stone, with a black fishhook hanging just outside the glass"><?php include __DIR__ . '/../includes/post-pager.php'; ?></div>
                 <h1>How to Roll Out Phishing-Resistant MFA Without Breaking Your Mid-Market Business</h1>
                 <p class="meta">2026-10-14 · By the Yellow Coop Team</p>
 

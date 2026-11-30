@@ -25,7 +25,7 @@ $pillar = 'Secure';
     <div class="page">
         <main id="main" class="wrap">
             <article>
-                <div class="yc-pager"><img class="hero" src="/posts/images/meta-muse-tailscale-agent-network-access-hero.webp" width="1280" height="720" fetchpriority="high" alt="Meta’s Muse Just Joined Tailscale — Treat Agents on Your Network Like New Devices, Not Chatbots"><?php include __DIR__ . '/../includes/post-pager.php'; ?></div>
+                <div class="yc-pager"><img class="hero" src="/posts/images/meta-muse-tailscale-agent-network-access-hero.webp" width="1280" height="720" fetchpriority="high" alt="Grey blocks and discs linked by thin lines on a dark surface, with a small yellow ring near a grey egg shape at the edge of the network"><?php include __DIR__ . '/../includes/post-pager.php'; ?></div>
                 <h1>Meta’s Muse Just Joined Tailscale — Treat Agents on Your Network Like New Devices, Not Chatbots</h1>
                 <p class="meta">2026-10-04 · By the Yellow Coop Team</p>
 

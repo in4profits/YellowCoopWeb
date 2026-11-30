@@ -25,7 +25,7 @@ $pillar = 'Secure';
     <div class="page">
         <main id="main" class="wrap">
             <article>
-                <div class="yc-pager"><img class="hero" src="/posts/images/ransomware-tabletop-exercise-playbook-mid-market-hero.webp" width="1280" height="720" fetchpriority="high" alt="How to Run a 90-Minute Ransomware Tabletop Exercise: A Playbook for Mid-Market Owners and Operators"><?php include __DIR__ . '/../includes/post-pager.php'; ?></div>
+                <div class="yc-pager"><img class="hero" src="/posts/images/ransomware-tabletop-exercise-playbook-mid-market-hero.webp" width="1280" height="720" fetchpriority="high" alt="A black-framed hourglass with amber sand beside a few scattered black discs on a dark surface"><?php include __DIR__ . '/../includes/post-pager.php'; ?></div>
                 <h1>How to Run a 90-Minute Ransomware Tabletop Exercise: A Playbook for Mid-Market Owners and Operators</h1>
                 <p class="meta">2026-10-13 · By the Yellow Coop Team</p>
 

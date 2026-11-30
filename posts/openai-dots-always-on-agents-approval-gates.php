@@ -25,7 +25,7 @@ $pillar = 'Secure';
     <div class="page">
         <main id="main" class="wrap">
             <article>
-                <div class="yc-pager"><img class="hero" src="/posts/images/openai-dots-always-on-agents-approval-gates-hero.webp" width="1280" height="720" fetchpriority="high" alt="OpenAI Just Launched Dots — Make Always-On Agents an Approval Problem, Not a Magic Trick"><?php include __DIR__ . '/../includes/post-pager.php'; ?></div>
+                <div class="yc-pager"><img class="hero" src="/posts/images/openai-dots-always-on-agents-approval-gates-hero.webp" width="1280" height="720" fetchpriority="high" alt="A grey web of connected nodes narrowing to a single amber point of light at a small black lever switch, against a dark background"><?php include __DIR__ . '/../includes/post-pager.php'; ?></div>
                 <h1>OpenAI Just Launched Dots — Make Always-On Agents an Approval Problem, Not a Magic Trick</h1>
                 <p class="meta">2026-09-30 · By the Yellow Coop Team</p>
 

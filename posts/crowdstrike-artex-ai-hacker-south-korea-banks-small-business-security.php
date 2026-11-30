@@ -25,7 +25,7 @@ $pillar = 'Secure';
     <div class="page">
         <main id="main" class="wrap">
             <article>
-                <div class="yc-pager"><img class="hero" src="/posts/images/crowdstrike-artex-ai-hacker-south-korea-banks-small-business-security-hero.webp" width="1280" height="720" fetchpriority="high" alt="One Hacker, a Free AI Pentest Tool, and Nine Banks — Your Security Plan Can't Assume Attackers Need a Team"><?php include __DIR__ . '/../includes/post-pager.php'; ?></div>
+                <div class="yc-pager"><img class="hero" src="/posts/images/crowdstrike-artex-ai-hacker-south-korea-banks-small-business-security-hero.webp" width="1280" height="720" fetchpriority="high" alt="A single yellow pawn facing a line of black rooks across a dark surface, a faint amber trail between them"><?php include __DIR__ . '/../includes/post-pager.php'; ?></div>
                 <h1>One Hacker, a Free AI Pentest Tool, and Nine Banks — Your Security Plan Can't Assume Attackers Need a Team</h1>
                 <p class="meta">2026-10-09 · By the Yellow Coop Team</p>
 

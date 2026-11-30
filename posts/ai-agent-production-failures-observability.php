@@ -24,7 +24,7 @@ $meta_keywords = 'AI agent observability, agent production failures, AI ops cont
     <div class="page">
         <main id="main" class="wrap">
             <article>
-                <div class="yc-pager"><img class="hero" src="/posts/images/ai-agent-production-failures-observability-hero.webp" width="1280" height="720" fetchpriority="high" alt="AI Agents Are Shipping to Production. Catching Failures Quietly Is Now the Job"><?php include __DIR__ . '/../includes/post-pager.php'; ?></div>
+                <div class="yc-pager"><img class="hero" src="/posts/images/ai-agent-production-failures-observability-hero.webp" width="1280" height="720" fetchpriority="high" alt="A yellow hexagon with an eye symbol watching over a grey timeline of three nodes, with a small amber signal pulse below the middle node, against a dark background"><?php include __DIR__ . '/../includes/post-pager.php'; ?></div>
                 <h1>AI Agents Are Shipping to Production. Catching Failures Quietly Is Now the Job</h1>
                 <p class="meta">2026-09-18 · By the Yellow Coop Team</p>
 

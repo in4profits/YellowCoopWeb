@@ -25,7 +25,7 @@ $pillar = 'Secure';
     <div class="page">
         <main id="main" class="wrap">
             <article>
-                <div class="yc-pager"><img class="hero" src="/posts/images/nvidia-open-agent-safety-platform-containment-hero.webp" width="1280" height="720" fetchpriority="high" alt="Nvidia Just Made AI Agent Containment an Ops Problem — Treat It Like One"><?php include __DIR__ . '/../includes/post-pager.php'; ?></div>
+                <div class="yc-pager"><img class="hero" src="/posts/images/nvidia-open-agent-safety-platform-containment-hero.webp" width="1280" height="720" fetchpriority="high" alt="A clear glass cube holding a dark sphere, with a dashed amber line running through a yellow gate toward key, database, and ticket icons, against a dark background"><?php include __DIR__ . '/../includes/post-pager.php'; ?></div>
                 <h1>Nvidia Just Made AI Agent Containment an Ops Problem — Treat It Like One</h1>
                 <p class="meta">2026-09-28 · By the Yellow Coop Team</p>
 

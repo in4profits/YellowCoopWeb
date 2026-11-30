@@ -25,7 +25,7 @@ $pillar = 'Secure';
     <div class="page">
         <main id="main" class="wrap">
             <article>
-                <div class="yc-pager"><img class="hero" src="/posts/images/google-gemini-4-argon-fairwind-privileged-ai-access-hero.webp" width="1280" height="720" fetchpriority="high" alt="Google Just Unlocked Guardrail-Free Gemini 4 Argon for Vetted Defenders — Treat Privileged AI Access Like Prod Access"><?php include __DIR__ . '/../includes/post-pager.php'; ?></div>
+                <div class="yc-pager"><img class="hero" src="/posts/images/google-gemini-4-argon-fairwind-privileged-ai-access-hero.webp" width="1280" height="720" fetchpriority="high" alt="A heavy vault door standing ajar with warm light spilling from the gap, beside a small grey pedestal holding a thin glowing card, behind a low rope barrier"><?php include __DIR__ . '/../includes/post-pager.php'; ?></div>
                 <h1>Google Just Unlocked Guardrail-Free Gemini 4 Argon for Vetted Defenders — Treat Privileged AI Access Like Prod Access</h1>
                 <p class="meta">2026-10-01 · By the Yellow Coop Team</p>
 

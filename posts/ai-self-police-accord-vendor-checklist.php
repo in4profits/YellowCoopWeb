@@ -25,7 +25,7 @@ $pillar = 'Secure';
     <div class="page">
         <main id="main" class="wrap">
             <article>
-                <div class="yc-pager"><img class="hero" src="/posts/images/ai-self-police-accord-vendor-checklist-hero.webp" width="1280" height="720" fetchpriority="high" alt="AI Labs Just Signed a Self-Police Accord — Your Vendor Checklist Still Has to Be Real"><?php include __DIR__ . '/../includes/post-pager.php'; ?></div>
+                <div class="yc-pager"><img class="hero" src="/posts/images/ai-self-police-accord-vendor-checklist-hero.webp" width="1280" height="720" fetchpriority="high" alt="A grey disc taped down to a dark surface, connected by a thin line to a black checklist panel with one amber check mark and a warm glow beneath it"><?php include __DIR__ . '/../includes/post-pager.php'; ?></div>
                 <h1>AI Labs Just Signed a Self-Police Accord — Your Vendor Checklist Still Has to Be Real</h1>
                 <p class="meta">2026-09-30 · By the Yellow Coop Team</p>
 

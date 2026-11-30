@@ -25,7 +25,7 @@ $pillar = 'Secure';
     <div class="page">
         <main id="main" class="wrap">
             <article>
-                <div class="yc-pager"><img class="hero" src="/posts/images/backup-restore-testing-checklist-mid-market-hero.webp" width="1280" height="720" fetchpriority="high" alt="Backup Restore Testing Checklist for Mid-Market Owners and Operators"><?php include __DIR__ . '/../includes/post-pager.php'; ?></div>
+                <div class="yc-pager"><img class="hero" src="/posts/images/backup-restore-testing-checklist-mid-market-hero.webp" width="1280" height="720" fetchpriority="high" alt="A small yellow portable drive beside a larger black drive enclosure on a dark slate surface"><?php include __DIR__ . '/../includes/post-pager.php'; ?></div>
                 <h1>Backup Restore Testing Checklist for Mid-Market Owners and Operators</h1>
                 <p class="meta">2026-11-05 · By the Yellow Coop Team</p>
 

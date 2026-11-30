@@ -25,7 +25,7 @@ $pillar = 'Secure';
     <div class="page">
         <main id="main" class="wrap">
             <article>
-                <div class="yc-pager"><img class="hero" src="/posts/images/business-email-compromise-payment-verification-playbook-mid-market-hero.webp" width="1280" height="720" fetchpriority="high" alt="How to Stop Business Email Compromise: A Payment Verification Playbook for Mid-Market Owners and Operators"><?php include __DIR__ . '/../includes/post-pager.php'; ?></div>
+                <div class="yc-pager"><img class="hero" src="/posts/images/business-email-compromise-payment-verification-playbook-mid-market-hero.webp" width="1280" height="720" fetchpriority="high" alt="A yellow telephone handset with a coiled cord lying on a dark slate surface"><?php include __DIR__ . '/../includes/post-pager.php'; ?></div>
                 <h1>How to Stop Business Email Compromise: A Payment Verification Playbook for Mid-Market Owners and Operators</h1>
                 <p class="meta">2026-10-20 · By the Yellow Coop Team</p>
 

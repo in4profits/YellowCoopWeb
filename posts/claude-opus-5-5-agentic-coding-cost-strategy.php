@@ -25,7 +25,7 @@ $pillar = 'Operate';
     <div class="page">
         <main id="main" class="wrap">
             <article>
-                <div class="yc-pager"><img class="hero" src="/posts/images/claude-opus-5-5-agentic-coding-cost-strategy-hero.webp" width="1280" height="720" fetchpriority="high" alt="Claude Opus 5.5 Just Cut Agentic Coding Costs — Your Workflow Still Decides the Bill"><?php include __DIR__ . '/../includes/post-pager.php'; ?></div>
+                <div class="yc-pager"><img class="hero" src="/posts/images/claude-opus-5-5-agentic-coding-cost-strategy-hero.webp" width="1280" height="720" fetchpriority="high" alt="Four yellow paper strips stepping down diagonally on the left, and three outlined circles with loop arrows leading to a hexagon with a yellow dot on the right, against a dark background"><?php include __DIR__ . '/../includes/post-pager.php'; ?></div>
                 <h1>Claude Opus 5.5 Just Cut Agentic Coding Costs — Your Workflow Still Decides the Bill</h1>
                 <p class="meta">2026-09-28 · By the Yellow Coop Team</p>
 

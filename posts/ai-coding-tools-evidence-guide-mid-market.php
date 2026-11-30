@@ -25,7 +25,7 @@ $pillar = 'Innovate';
     <div class="page">
         <main id="main" class="wrap">
             <article>
-                <div class="yc-pager"><img class="hero" src="/posts/images/ai-coding-tools-evidence-guide-mid-market-hero.webp" width="1280" height="720" fetchpriority="high" alt="AI Coding Tools: What the Evidence Says and How Mid-Market Owners and Operators Should Manage Them"><?php include __DIR__ . '/../includes/post-pager.php'; ?></div>
+                <div class="yc-pager"><img class="hero" src="/posts/images/ai-coding-tools-evidence-guide-mid-market-hero.webp" width="1280" height="720" fetchpriority="high" alt="A cluster of dark metal gears on a slate surface, with one yellow gear set apart on a small black clamp stand"><?php include __DIR__ . '/../includes/post-pager.php'; ?></div>
                 <h1>AI Coding Tools: What the Evidence Says and How Mid-Market Owners and Operators Should Manage Them</h1>
                 <p class="meta">2026-11-03 · By the Yellow Coop Team</p>
 

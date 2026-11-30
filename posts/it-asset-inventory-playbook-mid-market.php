@@ -25,7 +25,7 @@ $pillar = 'Secure';
     <div class="page">
         <main id="main" class="wrap">
             <article>
-                <div class="yc-pager"><img class="hero" src="/posts/images/it-asset-inventory-playbook-mid-market-hero.webp" width="1280" height="720" fetchpriority="high" alt="IT Asset Inventory: A Starter Playbook for Mid-Market Owners and Operators"><?php include __DIR__ . '/../includes/post-pager.php'; ?></div>
+                <div class="yc-pager"><img class="hero" src="/posts/images/it-asset-inventory-playbook-mid-market-hero.webp" width="1280" height="720" fetchpriority="high" alt="A black pegboard of hand tools with one empty yellow outline where a tool is missing"><?php include __DIR__ . '/../includes/post-pager.php'; ?></div>
                 <h1>IT Asset Inventory: A Starter Playbook for Mid-Market Owners and Operators</h1>
                 <p class="meta">2026-10-21 · By the Yellow Coop Team</p>
 

@@ -25,7 +25,7 @@ $pillar = 'Secure';
     <div class="page">
         <main id="main" class="wrap">
             <article>
-                <div class="yc-pager"><img class="hero" src="/posts/images/shadow-genai-inventory-approve-block-replace-playbook-hero.webp" width="1280" height="720" fetchpriority="high" alt="How to Inventory Shadow GenAI: Approve, Block, or Replace for Mid-Market Owners and Operators"><?php include __DIR__ . '/../includes/post-pager.php'; ?></div>
+                <div class="yc-pager"><img class="hero" src="/posts/images/shadow-genai-inventory-approve-block-replace-playbook-hero.webp" width="1280" height="720" fetchpriority="high" alt="A dark flashlight on the floor casting a warm beam across a cluster of grey boxes and canisters in a dim room"><?php include __DIR__ . '/../includes/post-pager.php'; ?></div>
                 <h1>How to Inventory Shadow GenAI: Approve, Block, or Replace for Mid-Market Owners and Operators</h1>
                 <p class="meta">2026-10-15 · By the Yellow Coop Team</p>
 

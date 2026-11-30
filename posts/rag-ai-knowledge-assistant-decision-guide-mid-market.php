@@ -25,7 +25,7 @@ $pillar = 'Innovate';
     <div class="page">
         <main id="main" class="wrap">
             <article>
-                <div class="yc-pager"><img class="hero" src="/posts/images/rag-ai-knowledge-assistant-decision-guide-mid-market-hero.webp" width="1280" height="720" fetchpriority="high" alt="Should You Build an AI Assistant on Your Company's Documents? A RAG Decision Guide for Mid-Market Owners and Operators"><?php include __DIR__ . '/../includes/post-pager.php'; ?></div>
+                <div class="yc-pager"><img class="hero" src="/posts/images/rag-ai-knowledge-assistant-decision-guide-mid-market-hero.webp" width="1280" height="720" fetchpriority="high" alt="A worn wooden card file box filled with cream index cards, one pale yellow card raised above the rest, on a dark slate surface"><?php include __DIR__ . '/../includes/post-pager.php'; ?></div>
                 <h1>Should You Build an AI Assistant on Your Company's Documents? A RAG Decision Guide for Mid-Market Owners and Operators</h1>
                 <p class="meta">2026-11-02 · By the Yellow Coop Team</p>
 

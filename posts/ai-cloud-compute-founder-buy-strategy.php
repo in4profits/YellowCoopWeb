@@ -24,7 +24,7 @@ $meta_keywords = 'AI cloud compute, AI infrastructure strategy, build vs buy AI,
     <div class="page">
         <main id="main" class="wrap">
             <article>
-                <div class="yc-pager"><img class="hero" src="/posts/images/ai-cloud-compute-founder-buy-strategy-hero.webp" width="1280" height="720" fetchpriority="high" alt="AI Cloud Compute Is Critical Infrastructure for Founders Now"><?php include __DIR__ . '/../includes/post-pager.php'; ?></div>
+                <div class="yc-pager"><img class="hero" src="/posts/images/ai-cloud-compute-founder-buy-strategy-hero.webp" width="1280" height="720" fetchpriority="high" alt="A yellow hexagon linked by thin lines to three grey server boxes on a grey rack, against a dark background"><?php include __DIR__ . '/../includes/post-pager.php'; ?></div>
                 <h1>AI Cloud Compute Is Critical Infrastructure for Founders Now</h1>
                 <p class="meta">2026-09-22 · By the Yellow Coop Team</p>
 

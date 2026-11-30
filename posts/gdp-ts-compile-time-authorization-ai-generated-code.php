@@ -25,7 +25,7 @@ $pillar = 'Secure';
     <div class="page">
         <main id="main" class="wrap">
             <article>
-                <div class="yc-pager"><img class="hero" src="/posts/images/gdp-ts-compile-time-authorization-ai-generated-code-hero.webp" width="1280" height="720" fetchpriority="high" alt="Vercel's CEO Wants the Compiler to Catch Your AI Agent's Missing Auth Check — Make Security Rules Machine-Enforced"><?php include __DIR__ . '/../includes/post-pager.php'; ?></div>
+                <div class="yc-pager"><img class="hero" src="/posts/images/gdp-ts-compile-time-authorization-ai-generated-code-hero.webp" width="1280" height="720" fetchpriority="high" alt="A row of five grey cubes with amber edges stepping up toward a glowing amber keyhole in a grey wall"><?php include __DIR__ . '/../includes/post-pager.php'; ?></div>
                 <h1>Vercel's CEO Wants the Compiler to Catch Your AI Agent's Missing Auth Check — Make Security Rules Machine-Enforced</h1>
                 <p class="meta">2026-10-06 · By the Yellow Coop Team</p>
 

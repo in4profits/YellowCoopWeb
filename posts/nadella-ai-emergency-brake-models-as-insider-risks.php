@@ -25,7 +25,7 @@ $pillar = 'Secure';
     <div class="page">
         <main id="main" class="wrap">
             <article>
-                <div class="yc-pager"><img class="hero" src="/posts/images/nadella-ai-emergency-brake-models-as-insider-risks-hero.webp" width="1280" height="720" fetchpriority="high" alt="Microsoft's CEO Says Treat AI Models Like Insider Risks — Give Your Agents an Emergency Brake Before You Give Them Access"><?php include __DIR__ . '/../includes/post-pager.php'; ?></div>
+                <div class="yc-pager"><img class="hero" src="/posts/images/nadella-ai-emergency-brake-models-as-insider-risks-hero.webp" width="1280" height="720" fetchpriority="high" alt="A black lever mounted on a dark metal wall with a yellow handle and a chain hanging below"><?php include __DIR__ . '/../includes/post-pager.php'; ?></div>
                 <h1>Microsoft's CEO Says Treat AI Models Like Insider Risks — Give Your Agents an Emergency Brake Before You Give Them Access</h1>
                 <p class="meta">2026-10-11 · By the Yellow Coop Team</p>
 

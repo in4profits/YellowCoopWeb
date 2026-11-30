@@ -25,7 +25,7 @@ $pillar = 'Secure';
     <div class="page">
         <main id="main" class="wrap">
             <article>
-                <div class="yc-pager"><img class="hero" src="/posts/images/single-sign-on-sso-rollout-guide-mid-market-hero.webp" width="1280" height="720" fetchpriority="high" alt="Single Sign-On for Mid-Market Companies: How to Plan an SSO Rollout That Sticks"><?php include __DIR__ . '/../includes/post-pager.php'; ?></div>
+                <div class="yc-pager"><img class="hero" src="/posts/images/single-sign-on-sso-rollout-guide-mid-market-hero.webp" width="1280" height="720" fetchpriority="high" alt="A yellow key beside a row of four open grey padlocks on a dark slate surface"><?php include __DIR__ . '/../includes/post-pager.php'; ?></div>
                 <h1>Single Sign-On for Mid-Market Companies: How to Plan an SSO Rollout That Sticks</h1>
                 <p class="meta">2026-11-01 · By the Yellow Coop Team</p>
 

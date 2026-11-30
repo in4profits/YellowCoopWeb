@@ -24,7 +24,7 @@ $meta_keywords = 'autonomous operations, AI ops control plane, fractional CTO AI
     <div class="page">
         <main id="main" class="wrap">
             <article>
-                <div class="yc-pager"><img class="hero" src="/posts/images/ai-software-factory-funding-mid-market-founders-hero.webp" width="1280" height="720" fetchpriority="high" alt="Factory’s $5B Bet: What an AI Software Factory Means for Mid-Market Founders"><?php include __DIR__ . '/../includes/post-pager.php'; ?></div>
+                <div class="yc-pager"><img class="hero" src="/posts/images/ai-software-factory-funding-mid-market-founders-hero.webp" width="1280" height="720" fetchpriority="high" alt="A yellow hexagon linked by thin lines to four grey document tags along a grey track line, against a dark background"><?php include __DIR__ . '/../includes/post-pager.php'; ?></div>
                 <h1>Factory’s $5B Bet: What an AI Software Factory Means for Mid-Market Founders</h1>
                 <p class="meta">2026-09-16 · By the Yellow Coop Team</p>
 

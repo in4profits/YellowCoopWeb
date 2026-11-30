@@ -25,7 +25,7 @@ $pillar = 'Innovate';
     <div class="page">
         <main id="main" class="wrap">
             <article>
-                <div class="yc-pager"><img class="hero" src="/posts/images/ai-training-adoption-plan-employees-mid-market-hero.webp" width="1280" height="720" fetchpriority="high" alt="How to Train Your Team on AI Tools: A Research-Backed Adoption Plan for Mid-Market Owners and Operators"><?php include __DIR__ . '/../includes/post-pager.php'; ?></div>
+                <div class="yc-pager"><img class="hero" src="/posts/images/ai-training-adoption-plan-employees-mid-market-hero.webp" width="1280" height="720" fetchpriority="high" alt="A row of seedlings in small black pots on dark slate, one seedling in the middle taller with bright yellow-green leaves"><?php include __DIR__ . '/../includes/post-pager.php'; ?></div>
                 <h1>How to Train Your Team on AI Tools: A Research-Backed Adoption Plan for Mid-Market Owners and Operators</h1>
                 <p class="meta">2026-11-01 · By the Yellow Coop Team</p>
 

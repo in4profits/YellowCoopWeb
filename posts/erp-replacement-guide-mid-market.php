@@ -25,7 +25,7 @@ $pillar = 'Operate';
     <div class="page">
         <main id="main" class="wrap">
             <article>
-                <div class="yc-pager"><img class="hero" src="/posts/images/erp-replacement-guide-mid-market-hero.webp" width="1280" height="720" fetchpriority="high" alt="ERP Replacement Without the Wreckage: A Decision and Rollout Guide for Mid-Market Owners and Operators"><?php include __DIR__ . '/../includes/post-pager.php'; ?></div>
+                <div class="yc-pager"><img class="hero" src="/posts/images/erp-replacement-guide-mid-market-hero.webp" width="1280" height="720" fetchpriority="high" alt="A tall stack of dark wooden blocks with one yellow block sliding out of the middle, against a dark background"><?php include __DIR__ . '/../includes/post-pager.php'; ?></div>
                 <h1>ERP Replacement Without the Wreckage: A Decision and Rollout Guide for Mid-Market Owners and Operators</h1>
                 <p class="meta">2026-10-22 · By the Yellow Coop Team</p>
 

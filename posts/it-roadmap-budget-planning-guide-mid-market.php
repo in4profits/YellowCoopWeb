@@ -25,7 +25,7 @@ $pillar = 'Operate';
     <div class="page">
         <main id="main" class="wrap">
             <article>
-                <div class="yc-pager"><img class="hero" src="/posts/images/it-roadmap-budget-planning-guide-mid-market-hero.webp" width="1280" height="720" fetchpriority="high" alt="How to Build a 12-Month IT Roadmap and Budget Your CFO Can Actually Read"><?php include __DIR__ . '/../includes/post-pager.php'; ?></div>
+                <div class="yc-pager"><img class="hero" src="/posts/images/it-roadmap-budget-planning-guide-mid-market-hero.webp" width="1280" height="720" fetchpriority="high" alt="A smooth yellow stone balanced on top of two stacked grey stones on a dark slate surface"><?php include __DIR__ . '/../includes/post-pager.php'; ?></div>
                 <h1>How to Build a 12-Month IT Roadmap and Budget Your CFO Can Actually Read</h1>
                 <p class="meta">2026-10-30 · By the Yellow Coop Team</p>
 

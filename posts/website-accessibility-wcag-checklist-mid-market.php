@@ -25,7 +25,7 @@ $pillar = 'Operate';
     <div class="page">
         <main id="main" class="wrap">
             <article>
-                <div class="yc-pager"><img class="hero" src="/posts/images/website-accessibility-wcag-checklist-mid-market-hero.webp" width="1280" height="720" fetchpriority="high" alt="Website Accessibility Checklist: What Mid-Market Owners and Operators Should Fix First"><?php include __DIR__ . '/../includes/post-pager.php'; ?></div>
+                <div class="yc-pager"><img class="hero" src="/posts/images/website-accessibility-wcag-checklist-mid-market-hero.webp" width="1280" height="720" fetchpriority="high" alt="A yellow ramp leading up to the edge of a black block on a dark floor"><?php include __DIR__ . '/../includes/post-pager.php'; ?></div>
                 <h1>Website Accessibility Checklist: What Mid-Market Owners and Operators Should Fix First</h1>
                 <p class="meta">2026-11-07 · By the Yellow Coop Team</p>
 

@@ -25,7 +25,7 @@ $pillar = 'Innovate';
     <div class="page">
         <main id="main" class="wrap">
             <article>
-                <div class="yc-pager"><img class="hero" src="/posts/images/ai-data-readiness-checklist-mid-market-hero.webp" width="1280" height="720" fetchpriority="high" alt="AI Data Readiness: A 6-Step Checklist for Mid-Market Owners and Operators"><?php include __DIR__ . '/../includes/post-pager.php'; ?></div>
+                <div class="yc-pager"><img class="hero" src="/posts/images/ai-data-readiness-checklist-mid-market-hero.webp" width="1280" height="720" fetchpriority="high" alt="Five empty glass jars and one jar filled with yellow beads on a dark slate surface"><?php include __DIR__ . '/../includes/post-pager.php'; ?></div>
                 <h1>AI Data Readiness: A 6-Step Checklist for Mid-Market Owners and Operators</h1>
                 <p class="meta">2026-10-17 · By the Yellow Coop Team</p>
 

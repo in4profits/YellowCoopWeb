@@ -25,7 +25,7 @@ $pillar = 'Operate';
     <div class="page">
         <main id="main" class="wrap">
             <article>
-                <div class="yc-pager"><img class="hero" src="/posts/images/deepseek-1b-run-rate-ai-spend-strategy-hero.webp" width="1280" height="720" fetchpriority="high" alt="DeepSeek Just Hit a $1B Run Rate — Your AI Bill Is Now a Strategy Decision"><?php include __DIR__ . '/../includes/post-pager.php'; ?></div>
+                <div class="yc-pager"><img class="hero" src="/posts/images/deepseek-1b-run-rate-ai-spend-strategy-hero.webp" width="1280" height="720" fetchpriority="high" alt="A dark card with grey text lines, a yellow zigzag line climbing from it to a small grey balance marker and arrow, and a dotted grey line curving below, against a dark background"><?php include __DIR__ . '/../includes/post-pager.php'; ?></div>
                 <h1>DeepSeek Just Hit a $1B Run Rate — Your AI Bill Is Now a Strategy Decision</h1>
                 <p class="meta">2026-09-27 · By the Yellow Coop Team</p>
 

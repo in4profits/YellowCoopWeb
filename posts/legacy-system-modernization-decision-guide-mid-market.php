@@ -25,7 +25,7 @@ $pillar = 'Operate';
     <div class="page">
         <main id="main" class="wrap">
             <article>
-                <div class="yc-pager"><img class="hero" src="/posts/images/legacy-system-modernization-decision-guide-mid-market-hero.webp" width="1280" height="720" fetchpriority="high" alt="Keep, Move, Replace, or Rebuild? A Legacy System Modernization Decision Guide for Mid-Market Owners and Operators"><?php include __DIR__ . '/../includes/post-pager.php'; ?></div>
+                <div class="yc-pager"><img class="hero" src="/posts/images/legacy-system-modernization-decision-guide-mid-market-hero.webp" width="1280" height="720" fetchpriority="high" alt="A cluster of rusty dark gears with one yellow gear meshed in the middle, on a dark textured surface"><?php include __DIR__ . '/../includes/post-pager.php'; ?></div>
                 <h1>Keep, Move, Replace, or Rebuild? A Legacy System Modernization Decision Guide for Mid-Market Owners and Operators</h1>
                 <p class="meta">2026-10-16 · By the Yellow Coop Team</p>
 

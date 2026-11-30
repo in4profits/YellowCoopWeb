@@ -25,7 +25,7 @@ $pillar = 'Innovate';
     <div class="page">
         <main id="main" class="wrap">
             <article>
-                <div class="yc-pager"><img class="hero" src="/posts/images/score-pick-first-ai-use-cases-mid-market-framework-hero.webp" width="1280" height="720" fetchpriority="high" alt="How to Score and Pick Your First AI Use Cases: A Practical Framework for Mid-Market Owners and Operators"><?php include __DIR__ . '/../includes/post-pager.php'; ?></div>
+                <div class="yc-pager"><img class="hero" src="/posts/images/score-pick-first-ai-use-cases-mid-market-framework-hero.webp" width="1280" height="720" fetchpriority="high" alt="A yellow egg-shaped stone resting in a round mesh sieve, with dark grit scattered around it"><?php include __DIR__ . '/../includes/post-pager.php'; ?></div>
                 <h1>How to Score and Pick Your First AI Use Cases: A Practical Framework for Mid-Market Owners and Operators</h1>
                 <p class="meta">2026-10-14 · By the Yellow Coop Team</p>
 

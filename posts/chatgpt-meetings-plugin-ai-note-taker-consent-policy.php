@@ -25,7 +25,7 @@ $pillar = 'Secure';
     <div class="page">
         <main id="main" class="wrap">
             <article>
-                <div class="yc-pager"><img class="hero" src="/posts/images/chatgpt-meetings-plugin-ai-note-taker-consent-policy-hero.webp" width="1280" height="720" fetchpriority="high" alt="ChatGPT Just Got a Meeting Note-Taker With No Bot in the Room — Your Consent Policy Has to Do the Talking"><?php include __DIR__ . '/../includes/post-pager.php'; ?></div>
+                <div class="yc-pager"><img class="hero" src="/posts/images/chatgpt-meetings-plugin-ai-note-taker-consent-policy-hero.webp" width="1280" height="720" fetchpriority="high" alt="An open laptop at the far end of a long dark conference table, with faint rings spreading toward a blank yellow name card, black chairs around the table"><?php include __DIR__ . '/../includes/post-pager.php'; ?></div>
                 <h1>ChatGPT Just Got a Meeting Note-Taker With No Bot in the Room — Your Consent Policy Has to Do the Talking</h1>
                 <p class="meta">2026-10-07 · By the Yellow Coop Team</p>
 

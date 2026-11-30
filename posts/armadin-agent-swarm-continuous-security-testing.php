@@ -25,7 +25,7 @@ $pillar = 'Secure';
     <div class="page">
         <main id="main" class="wrap">
             <article>
-                <div class="yc-pager"><img class="hero" src="/posts/images/armadin-agent-swarm-continuous-security-testing-hero.webp" width="1280" height="720" fetchpriority="high" alt="Mandiant's Founder Just Raised $255M for Always-On Agent Swarms — Treat Continuous Attack Simulation Like Prod Monitoring"><?php include __DIR__ . '/../includes/post-pager.php'; ?></div>
+                <div class="yc-pager"><img class="hero" src="/posts/images/armadin-agent-swarm-continuous-security-testing-hero.webp" width="1280" height="720" fetchpriority="high" alt="A grey cube surrounded by a cloud of small grey fragments, with one amber point of light on its face and an amber pulse line running past its base, against a dark background"><?php include __DIR__ . '/../includes/post-pager.php'; ?></div>
                 <h1>Mandiant's Founder Just Raised $255M for Always-On Agent Swarms — Treat Continuous Attack Simulation Like Prod Monitoring</h1>
                 <p class="meta">2026-10-02 · By the Yellow Coop Team</p>
 

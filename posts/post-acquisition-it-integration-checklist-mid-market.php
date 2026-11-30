@@ -25,7 +25,7 @@ $pillar = 'Innovate';
     <div class="page">
         <main id="main" class="wrap">
             <article>
-                <div class="yc-pager"><img class="hero" src="/posts/images/post-acquisition-it-integration-checklist-mid-market-hero.webp" width="1280" height="720" fetchpriority="high" alt="Post-Acquisition IT Integration: A Day-One Checklist for Mid-Market Owners and Operators"><?php include __DIR__ . '/../includes/post-pager.php'; ?></div>
+                <div class="yc-pager"><img class="hero" src="/posts/images/post-acquisition-it-integration-checklist-mid-market-hero.webp" width="1280" height="720" fetchpriority="high" alt="A yellow ladder-shaped connector piece between the ends of two black network cables on a dark slate surface"><?php include __DIR__ . '/../includes/post-pager.php'; ?></div>
                 <h1>Post-Acquisition IT Integration: A Day-One Checklist for Mid-Market Owners and Operators</h1>
                 <p class="meta">2026-11-06 · By the Yellow Coop Team</p>
 

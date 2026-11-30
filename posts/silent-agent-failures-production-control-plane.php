@@ -24,7 +24,7 @@ $meta_keywords = 'silent agent failure, AI agent observability, agent production
     <div class="page">
         <main id="main" class="wrap">
             <article>
-                <div class="yc-pager"><img class="hero" src="/posts/images/silent-agent-failures-production-control-plane-hero.webp" width="1280" height="720" fetchpriority="high" alt="Silent Agent Failures Are the New Production Outage"><?php include __DIR__ . '/../includes/post-pager.php'; ?></div>
+                <div class="yc-pager"><img class="hero" src="/posts/images/silent-agent-failures-production-control-plane-hero.webp" width="1280" height="720" fetchpriority="high" alt="A yellow hexagon with an eye symbol above a grey timeline of three round nodes, with a small amber signal pulse below the middle node, against a dark background"><?php include __DIR__ . '/../includes/post-pager.php'; ?></div>
                 <h1>Silent Agent Failures Are the New Production Outage</h1>
                 <p class="meta">2026-09-21 · By the Yellow Coop Team</p>
 

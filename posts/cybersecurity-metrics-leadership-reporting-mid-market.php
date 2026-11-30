@@ -25,7 +25,7 @@ $pillar = 'Secure';
     <div class="page">
         <main id="main" class="wrap">
             <article>
-                <div class="yc-pager"><img class="hero" src="/posts/images/cybersecurity-metrics-leadership-reporting-mid-market-hero.webp" width="1280" height="720" fetchpriority="high" alt="Cybersecurity Metrics for Leaders: What to Ask Your IT Team or MSP Every Quarter"><?php include __DIR__ . '/../includes/post-pager.php'; ?></div>
+                <div class="yc-pager"><img class="hero" src="/posts/images/cybersecurity-metrics-leadership-reporting-mid-market-hero.webp" width="1280" height="720" fetchpriority="high" alt="A yellow caliper gripping the edge of a thick black block on a dark surface"><?php include __DIR__ . '/../includes/post-pager.php'; ?></div>
                 <h1>Cybersecurity Metrics for Leaders: What to Ask Your IT Team or MSP Every Quarter</h1>
                 <p class="meta">2026-11-08 · By the Yellow Coop Team</p>
 

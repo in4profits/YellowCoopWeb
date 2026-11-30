@@ -25,7 +25,7 @@ $pillar = 'Operate';
     <div class="page">
         <main id="main" class="wrap">
             <article>
-                                <div class="yc-pager"><img class="hero" src="/posts/images/ai-employees-founder-org-chart-hero.webp" width="1280" height="720" fetchpriority="high" alt="AI Employees Just Raised $77M — Do You Have an Org Chart for Them?"><?php include __DIR__ . '/../includes/post-pager.php'; ?></div>
+                                <div class="yc-pager"><img class="hero" src="/posts/images/ai-employees-founder-org-chart-hero.webp" width="1280" height="720" fetchpriority="high" alt="A grey org chart of hexagons, pentagons, and small blocks, two pentagons outlined in yellow and a small yellow empty-set symbol beside the top box, against a dark background"><?php include __DIR__ . '/../includes/post-pager.php'; ?></div>
                 <h1>AI Employees Just Raised $77M — Do You Have an Org Chart for Them?</h1>
                 <p class="meta">2026-09-26 · By the Yellow Coop Team</p>
 

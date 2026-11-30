@@ -25,7 +25,7 @@ $pillar = 'Secure';
     <div class="page">
         <main id="main" class="wrap">
             <article>
-                <div class="yc-pager"><img class="hero" src="/posts/images/archer-evolv-ai-compliance-runtime-guardrails-hero.webp" width="1280" height="720" fetchpriority="high" alt="Archer Turned Compliance Policy Into Runtime Guardrails — Stop Governing AI With a PDF"><?php include __DIR__ . '/../includes/post-pager.php'; ?></div>
+                <div class="yc-pager"><img class="hero" src="/posts/images/archer-evolv-ai-compliance-runtime-guardrails-hero.webp" width="1280" height="720" fetchpriority="high" alt="A flat grey slab, a small grey ball, a grey post with an amber barrier arm, and a grey cube in a row on a dark grey surface"><?php include __DIR__ . '/../includes/post-pager.php'; ?></div>
                 <h1>Archer Turned Compliance Policy Into Runtime Guardrails — Stop Governing AI With a PDF</h1>
                 <p class="meta">2026-10-05 · By the Yellow Coop Team</p>
 

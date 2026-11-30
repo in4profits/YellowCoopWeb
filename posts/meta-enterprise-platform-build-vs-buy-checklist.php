@@ -25,7 +25,7 @@ $pillar = 'Operate';
     <div class="page">
         <main id="main" class="wrap">
             <article>
-                <div class="yc-pager"><img class="hero" src="/posts/images/meta-enterprise-platform-build-vs-buy-checklist-hero.webp" width="1280" height="720" fetchpriority="high" alt="Meta Just Hired for Enterprise AI — Run Build-vs-Buy Before You Rewrite the Stack"><?php include __DIR__ . '/../includes/post-pager.php'; ?></div>
+                <div class="yc-pager"><img class="hero" src="/posts/images/meta-enterprise-platform-build-vs-buy-checklist-hero.webp" width="1280" height="720" fetchpriority="high" alt="A path splitting in two around a small grey post with a glowing amber slot, leading to a pile of small cubes on the left and one solid stacked block on the right, on a dark surface"><?php include __DIR__ . '/../includes/post-pager.php'; ?></div>
                 <h1>Meta Just Hired for Enterprise AI — Run Build-vs-Buy Before You Rewrite the Stack</h1>
                 <p class="meta">2026-09-29 · By the Yellow Coop Team</p>
 

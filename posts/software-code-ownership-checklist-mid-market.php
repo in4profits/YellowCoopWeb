@@ -25,7 +25,7 @@ $pillar = 'Innovate';
     <div class="page">
         <main id="main" class="wrap">
             <article>
-                <div class="yc-pager"><img class="hero" src="/posts/images/software-code-ownership-checklist-mid-market-hero.webp" width="1280" height="720" fetchpriority="high" alt="Who Owns the Code You Paid For? A Software Ownership Checklist for Mid-Market Owners and Operators"><?php include __DIR__ . '/../includes/post-pager.php'; ?></div>
+                <div class="yc-pager"><img class="hero" src="/posts/images/software-code-ownership-checklist-mid-market-hero.webp" width="1280" height="720" fetchpriority="high" alt="A black envelope sealed with yellow wax beside a wooden-handled brass seal stamp, on a dark slate surface"><?php include __DIR__ . '/../includes/post-pager.php'; ?></div>
                 <h1>Who Owns the Code You Paid For? A Software Ownership Checklist for Mid-Market Owners and Operators</h1>
                 <p class="meta">2026-11-02 · By the Yellow Coop Team</p>
 

@@ -25,7 +25,7 @@ $pillar = 'Secure';
     <div class="page">
         <main id="main" class="wrap">
             <article>
-                <div class="yc-pager"><img class="hero" src="/posts/images/ibm-watsonx-agent-identity-credential-hygiene-hero.webp" width="1280" height="720" fetchpriority="high" alt="IBM Just Gave Agents Their Own Identity — Stop Sharing Service Accounts With Software"><?php include __DIR__ . '/../includes/post-pager.php'; ?></div>
+                <div class="yc-pager"><img class="hero" src="/posts/images/ibm-watsonx-agent-identity-credential-hygiene-hero.webp" width="1280" height="720" fetchpriority="high" alt="A black key on the left and a row of five grey dome shapes, each with a hanging tag, one tag glowing amber, against a dark background"><?php include __DIR__ . '/../includes/post-pager.php'; ?></div>
                 <h1>IBM Just Gave Agents Their Own Identity — Stop Sharing Service Accounts With Software</h1>
                 <p class="meta">2026-10-03 · By the Yellow Coop Team</p>
 

@@ -25,7 +25,7 @@ $pillar = 'Secure';
     <div class="page">
         <main id="main" class="wrap">
             <article>
-                <div class="yc-pager"><img class="hero" src="/posts/images/domain-dns-ownership-hygiene-checklist-mid-market-hero.webp" width="1280" height="720" fetchpriority="high" alt="Domain and DNS Ownership: A Hygiene Checklist for Mid-Market Owners and Operators"><?php include __DIR__ . '/../includes/post-pager.php'; ?></div>
+                <div class="yc-pager"><img class="hero" src="/posts/images/domain-dns-ownership-hygiene-checklist-mid-market-hero.webp" width="1280" height="720" fetchpriority="high" alt="A yellow padlock with a brass shackle on a dark slate surface"><?php include __DIR__ . '/../includes/post-pager.php'; ?></div>
                 <h1>Domain and DNS Ownership: A Hygiene Checklist for Mid-Market Owners and Operators</h1>
                 <p class="meta">2026-10-30 · By the Yellow Coop Team</p>
 
