@@ -16,7 +16,7 @@ require __DIR__ . '/../includes/header.php';
     <img class="tr-hero" src="/assets/track-record/fedex-freight-dispatch-platform-light.webp" width="1000" height="750" alt="FedEx Freight dispatch platform architecture: driver handheld and in-cab devices feed a microservice platform that serves central dispatch, dock planning and on-road management. $100M+ program, 150+ engineers across 3 countries.">
     <h2>Problem</h2>
     <p>FedEx Freight needed one nationwide system connecting drivers, docks and dispatch, with speed to market.</p>
-    <h2>What I did</h2>
+    <h2>What we did</h2>
     <ul>
       <li>Set the strategy for in-cab solutions, dock planning and distribution, on-road management and central operations systems</li>
       <li>Built a microservice platform that sped up the driver handheld infrastructure</li>

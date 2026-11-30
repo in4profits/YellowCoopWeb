@@ -16,7 +16,7 @@ require __DIR__ . '/../includes/header.php';
     <img class="tr-hero" src="/assets/track-record/fedex-rfid-dock-automation-light.webp" width="1000" height="750" alt="FedEx RFID and RTLS dock automation flow: RFID tag on freight, dock readers, RTLS platform, shipment management system, dock supervisor view. $50M saved annually.">
     <h2>Problem</h2>
     <p>FedEx needed a real-time view of where every shipment sat on the dock, without manual tracking.</p>
-    <h2>What I did</h2>
+    <h2>What we did</h2>
     <ul>
       <li>Owned the $200M RFID and RTLS program from business case through deployment</li>
       <li>Tied the location data into shipment management so dock operations ran on live data</li>

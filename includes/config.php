@@ -80,7 +80,7 @@ function org_schema($site) {
             'width' => 512,
             'height' => 512,
         ],
-        'image' => $site['url'] . '/assets/cio-cto-ciso-light.png',
+        'image' => $site['url'] . '/assets/cio-cto-ciso-og-light.png',
         'email' => $site['email'],
         'telephone' => $site['phone_ld'],
         'slogan' => 'Cooperate · Create · Grow',

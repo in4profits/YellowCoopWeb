@@ -26,6 +26,14 @@ $__ld = [
             'author' => ['@id' => $site['url'] . '/#org'],
             'publisher' => ['@id' => $site['url'] . '/#org'],
         ]),
+        [
+            '@type' => 'BreadcrumbList',
+            'itemListElement' => [
+                ['@type' => 'ListItem', 'position' => 1, 'name' => 'Home', 'item' => $site['url'] . '/'],
+                ['@type' => 'ListItem', 'position' => 2, 'name' => 'Insights', 'item' => $site['url'] . '/blog.php'],
+                ['@type' => 'ListItem', 'position' => 3, 'name' => $__headline, 'item' => $__url],
+            ],
+        ],
     ],
 ];
 ?>
@@ -39,6 +47,7 @@ $__ld = [
 <meta property="og:image" content="<?= e($__img) ?>">
 <?php if ($__date): ?><meta property="article:published_time" content="<?= e($__date) ?>"><?php endif; ?>
 <meta name="twitter:card" content="summary_large_image">
+<?php if (($site['x_handle'] ?? '') !== ''): ?><meta name="twitter:site" content="@<?= e($site['x_handle']) ?>"><?php endif; ?>
 <link rel="icon" href="/assets/mark.svg" type="image/svg+xml">
 <script type="application/ld+json"><?= json_encode($__ld, JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE | JSON_HEX_TAG) ?></script>
 <?= hubspot_tracking($site) ?>

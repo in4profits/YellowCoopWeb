@@ -16,7 +16,7 @@ require __DIR__ . '/../includes/header.php';
     <img class="tr-hero" src="/assets/track-record/sprint-commerce-core-replacement-light.webp" width="1000" height="750" alt="Sprint commerce core replacement: decision criteria (lifecycle cost, change-failure rate, time to market, revenue risk, peak TPS, batch windows, feature estimates) led to replacing the legacy portal. Capacity held through peak cycles; lower cost per shipped feature by year two.">
     <h2>Problem</h2>
     <p>Sprint's legacy commerce portal held back the launch of a new digital-commerce business. Its order-and-ship transaction model was a poor fit for high-volume, low-latency digital entitlements. Changing the stack safely required scarce, expensive specialists, and extending it would have kept its search, checkout, regression and delivery limits.</p>
-    <h2>What I did</h2>
+    <h2>What we did</h2>
     <ul>
       <li>Compared &ldquo;keep and extend&rdquo; against replacing the commerce core on lifecycle cost, change-failure rate, time to market, revenue-disruption risk, peak TPS, page-render times, batch windows and representative feature estimates</li>
       <li>Brought e-commerce sales and marketing into revenue planning</li>

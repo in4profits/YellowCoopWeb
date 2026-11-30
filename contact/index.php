@@ -1,5 +1,5 @@
 <?php
-$page_title = 'Contact';
+$page_title = 'Contact Us: Book a 20-Minute Call';
 $page_desc = 'Book a 20-minute call with Yellow Coop about fractional, virtual, or interim technology leadership.';
 $page_path = '/contact/';
 $active = '';

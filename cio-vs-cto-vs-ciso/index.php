@@ -87,7 +87,7 @@ $overlaps = [
 .cmp th, .cmp td { text-align: left; vertical-align: top; padding: 14px 16px; font-size: 15.5px; }
 .cmp thead th { font-size: 17px; color: #13294B; background: var(--rc); }
 .cmp thead th:first-child { background: none; }
-.cmp thead th small { display: block; font-weight: 600; font-size: 12px; letter-spacing: 1.5px; opacity: .8; }
+.cmp thead th small { display: block; font-weight: 600; font-size: 12px; letter-spacing: 1.5px; }
 .cmp tbody th { color: var(--ink); width: 18%; border-left: 3px solid var(--y); background: var(--bg2); }
 .cmp tbody td { background: var(--bg2); color: var(--text); transition: opacity .2s, background .2s; }
 .cmp thead th:nth-child(2) { border-radius: 8px 0 0 8px; } .cmp thead th:last-child { border-radius: 0 8px 8px 0; }
@@ -155,7 +155,7 @@ $overlaps = [
 
 <section class="container">
   <figure class="infographic">
-    <a href="/assets/cio-cto-ciso-light.png" target="_blank" rel="noopener" title="Open full size"><img src="/assets/cio-cto-ciso-light.png" alt="CIO vs CISO vs CTO comparison: primary domain, core question, who each faces, security ownership, key actions, how each is measured, and main driver." width="1200" height="1271"></a>
+    <a href="/assets/cio-cto-ciso-light.png" target="_blank" rel="noopener" title="Open full size"><picture><source type="image/webp" srcset="/assets/cio-cto-ciso-light-600.webp 600w, /assets/cio-cto-ciso-light-900.webp 900w, /assets/cio-cto-ciso-light-1200.webp 1200w" sizes="(min-width: 1120px) 1088px, calc(100vw - 32px)"><img src="/assets/cio-cto-ciso-light-1200.webp" alt="CIO vs CISO vs CTO comparison: primary domain, core question, who each faces, security ownership, key actions, how each is measured, and main driver." width="1200" height="1271" fetchpriority="high"></picture></a>
   </figure>
   <p class="dl">Share it: <a href="/assets/cio-cto-ciso-light.png" download>Download the image (PNG)</a> · <a href="/assets/cio-cto-ciso-light.svg" download>Vector (SVG)</a></p>
 </section>

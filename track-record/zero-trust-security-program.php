@@ -16,7 +16,7 @@ require __DIR__ . '/../includes/header.php';
     <img class="tr-hero" src="/assets/track-record/zero-trust-security-program-light.webp" width="1000" height="750" alt="Zero Trust security program results: 40% lower threat exposure, 60% fewer security incidents, 95% phishing-training compliance.">
     <h2>Problem</h2>
     <p>A technology firm delivering for many clients across regions needed to cut its cybersecurity exposure.</p>
-    <h2>What I did</h2>
+    <h2>What we did</h2>
     <ul>
       <li>Designed and rolled out a Zero Trust architecture</li>
       <li>Launched phishing training and drove it to 95% compliance</li>

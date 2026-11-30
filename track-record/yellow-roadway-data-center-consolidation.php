@@ -16,7 +16,7 @@ require __DIR__ . '/../includes/header.php';
     <img class="tr-hero" src="/assets/track-record/yellow-roadway-data-center-consolidation-light.webp" width="1000" height="750" alt="Yellow-Roadway data center consolidation: Yellow and Roadway data centers compared per application category on support history, availability and in-house expertise, then merged into one data center and standardized stack. Application operating costs and employee support costs each down 40%.">
     <h2>Problem</h2>
     <p>After the Yellow and Roadway combination, YRC Worldwide ran overlapping software, infrastructure and data centers. That made more than 150 logistics applications hard to support reliably.</p>
-    <h2>What I did</h2>
+    <h2>What we did</h2>
     <ul>
       <li>Segmented the application portfolio by category</li>
       <li>Compared the platforms in each category on support history, availability and the in-house expertise needed for future development</li>

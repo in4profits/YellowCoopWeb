@@ -16,7 +16,7 @@ require __DIR__ . '/../includes/header.php';
     <img class="tr-hero" src="/assets/track-record/cloud-security-delivery-turnaround-light.webp" width="1000" height="750" alt="Cloud, security and delivery turnaround results: delivery predictability from 58% to 86-88%, change-failure rate from 19% to 7%, mean time to recover from about 6 hours to under 90 minutes, about 50% fewer escaped defects.">
     <h2>Problem</h2>
     <p>Agility's clients needed senior technology leadership to modernize platforms, tighten security and make delivery predictable across distributed teams, without a full-time CTO in every account. Teams delivered only 58% of committed PI objectives. Urgent scope insertions pushed out architecture and security work, which led to escaped defects and late executive escalations.</p>
-    <h2>What I did</h2>
+    <h2>What we did</h2>
     <ul>
       <li>Led AWS migrations for client platforms</li>
       <li>Replaced committee governance with a lightweight SAFe-based system: quarterly PI Planning, capacity-based backlogs, protected architecture runway, two-week control loops</li>

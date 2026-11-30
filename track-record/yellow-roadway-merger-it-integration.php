@@ -16,7 +16,7 @@ require __DIR__ . '/../includes/header.php';
     <img class="tr-hero" src="/assets/track-record/yellow-roadway-merger-it-integration-light.webp" width="1000" height="750" alt="Yellow-Roadway merger IT integration: kept Roadway in-cab dispatch and Yellow dock scanning, deferred the PeopleSoft replacement, one shared Agile SDLC and change process. IT savings of $5.4M in year one, $8.1M per year after, $37.8M over five years.">
     <h2>Problem</h2>
     <p>The Yellow&ndash;Roadway merger had to combine two large LTL technology organizations without forcing customer-facing brands, networks or operating platforms onto one system too early. Separate stacks, development cultures and change-control processes risked service disruption, duplicated work and split governance.</p>
-    <h2>What I did</h2>
+    <h2>What we did</h2>
     <ul>
       <li>Applied one decision filter to every system: customer continuity, complementary vs. duplicate capability, reversibility, evidence from mixed teams, and common governance</li>
       <li>Kept Roadway's in-cab dispatch and Yellow's dock scanning</li>
