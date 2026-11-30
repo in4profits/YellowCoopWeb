@@ -81,69 +81,70 @@ $overlaps = [
 .dl { font-size: 14px; color: var(--muted); }
 .rc-cio { --rc: #F7B51E; } .rc-ciso { --rc: #F4A11F; } .rc-cto { --rc: #F0851F; }
 .role-switch { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 18px; }
-.role-switch button { background: var(--bg2); border: 1px solid #333; color: #ddd; border-radius: 999px; padding: 8px 16px; font-weight: 700; cursor: pointer; font-size: 15px; }
+.role-switch button { background: var(--bg2); border: 1px solid var(--line); color: var(--text); border-radius: 999px; padding: 8px 16px; font-weight: 700; cursor: pointer; font-size: 15px; }
 .role-switch button[aria-pressed="true"] { background: var(--y); border-color: var(--y); color: #111; }
 .cmp { width: 100%; border-collapse: separate; border-spacing: 0 8px; }
 .cmp th, .cmp td { text-align: left; vertical-align: top; padding: 14px 16px; font-size: 15.5px; }
 .cmp thead th { font-size: 17px; color: #13294B; background: var(--rc); }
 .cmp thead th:first-child { background: none; }
 .cmp thead th small { display: block; font-weight: 600; font-size: 12px; letter-spacing: 1.5px; opacity: .8; }
-.cmp tbody th { color: #fff; width: 18%; border-left: 3px solid var(--y); background: var(--bg2); }
-.cmp tbody td { background: var(--bg2); color: #cfcfcf; transition: opacity .2s, background .2s; }
+.cmp tbody th { color: var(--ink); width: 18%; border-left: 3px solid var(--y); background: var(--bg2); }
+.cmp tbody td { background: var(--bg2); color: var(--text); transition: opacity .2s, background .2s; }
 .cmp thead th:nth-child(2) { border-radius: 8px 0 0 8px; } .cmp thead th:last-child { border-radius: 0 8px 8px 0; }
 .cmp[data-focus] tbody td { opacity: .35; }
-.cmp[data-focus="cio"] td.c-cio, .cmp[data-focus="ciso"] td.c-ciso, .cmp[data-focus="cto"] td.c-cto { opacity: 1; background: #221d12; }
+.cmp[data-focus="cio"] td.c-cio, .cmp[data-focus="ciso"] td.c-ciso, .cmp[data-focus="cto"] td.c-cto { opacity: 1; background: #FFF3CC; }
 @media (max-width: 760px) {
   .cmp thead { display: none; }
   .cmp, .cmp tbody, .cmp tr, .cmp th, .cmp td { display: block; width: 100%; }
   .cmp tr { margin-bottom: 12px; }
   .cmp tbody th { border-radius: 6px 6px 0 0; width: 100%; }
-  .cmp td::before { content: attr(data-label); display: block; font-size: 12px; font-weight: 800; letter-spacing: 1px; color: var(--y); }
+  .cmp td::before { content: attr(data-label); display: block; font-size: 12px; font-weight: 800; letter-spacing: 1px; color: var(--label); }
   .cmp[data-focus] td { display: none; }
   .cmp[data-focus="cio"] td.c-cio, .cmp[data-focus="ciso"] td.c-ciso, .cmp[data-focus="cto"] td.c-cto { display: block; }
 }
 /* Scenario game */
 .game { background: var(--bg2); border: 1px solid var(--line); border-radius: 12px; padding: 24px; }
 .game .count { color: var(--muted); font-size: 14px; }
-.game .situation-q { font-size: 21px; color: #fff; font-weight: 600; margin: 8px 0 18px; min-height: 60px; }
+.game .situation-q { font-size: 21px; color: var(--ink); font-weight: 600; margin: 8px 0 18px; min-height: 60px; }
 .game .picks { display: flex; gap: 10px; flex-wrap: wrap; }
-.game .picks button { flex: 1 1 140px; border: 2px solid var(--rc); background: transparent; color: #fff; border-radius: 8px; padding: 12px; font-weight: 800; font-size: 17px; cursor: pointer; }
-.game .picks button small { display: block; font-weight: 500; font-size: 12px; color: #aaa; }
+.game .picks button { flex: 1 1 140px; border: 2px solid var(--rc); background: transparent; color: var(--ink); border-radius: 8px; padding: 12px; font-weight: 800; font-size: 17px; cursor: pointer; }
+.game .picks button small { display: block; font-weight: 500; font-size: 12px; color: var(--muted); }
 .game .picks button:disabled { cursor: default; opacity: .45; }
 .game .picks button.correct { background: var(--rc); color: #13294B; opacity: 1; }
 .game .picks button.correct small { color: #13294B; }
 .game .picks button.partner { opacity: .85; border-style: dashed; }
-.game .result { margin-top: 16px; min-height: 48px; color: #d6d6d6; }
-.game .result strong { color: var(--y); }
+.game .result { margin-top: 16px; min-height: 48px; color: var(--text); }
+.game .result strong { color: var(--label); }
 .game .nav { display: flex; justify-content: space-between; align-items: center; margin-top: 12px; gap: 12px; flex-wrap: wrap; }
-.game .score { font-weight: 700; color: #fff; }
+.game .score { font-weight: 700; color: var(--ink); }
 /* Venn */
 .venn-wrap { display: grid; grid-template-columns: 1.1fr 1fr; gap: 28px; align-items: center; }
 .venn svg { width: 100%; height: auto; max-width: 520px; display: block; margin: 0 auto; }
-.venn circle { mix-blend-mode: screen; }
+.venn circle { mix-blend-mode: multiply; }
 .venn .zone { cursor: pointer; }
-.venn .zone rect { fill: #111; stroke: #555; transition: fill .15s; }
-.venn .zone text { fill: #fff; font: 700 13px system-ui, sans-serif; pointer-events: none; }
+.venn .zone rect { fill: #FFFFFF; stroke: #C9C3B6; transition: fill .15s; }
+.venn .zone text { fill: #13294B; font: 700 13px system-ui, sans-serif; pointer-events: none; }
 .venn .zone[aria-pressed="true"] rect, .venn .zone:hover rect, .venn .zone:focus rect { fill: #13294B; stroke: var(--y); }
+.venn .zone[aria-pressed="true"] text, .venn .zone:hover text, .venn .zone:focus text { fill: #fff; }
 .venn-panel { background: var(--bg2); border-left: 4px solid var(--y); border-radius: 6px; padding: 20px; min-height: 140px; }
 .venn-panel h3 { margin-bottom: 8px; }
-.venn-panel p { color: #cfcfcf; }
+.venn-panel p { color: var(--text); }
 @media (max-width: 860px) { .venn-wrap { grid-template-columns: 1fr; } }
 /* Need finder */
 .finder { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin-bottom: 16px; }
-.finder button { text-align: left; background: var(--bg2); border: 1px solid #333; color: #ddd; border-radius: 8px; padding: 14px; cursor: pointer; font-size: 15px; }
-.finder button strong { display: block; color: #fff; margin-bottom: 4px; }
+.finder button { text-align: left; background: var(--bg2); border: 1px solid var(--line); color: var(--text); border-radius: 8px; padding: 14px; cursor: pointer; font-size: 15px; }
+.finder button strong { display: block; color: var(--ink); margin-bottom: 4px; }
 .finder button[aria-pressed="true"] { border-color: var(--y); box-shadow: inset 0 0 0 1px var(--y); }
-.finder-out { background: #1d1a12; border: 1px solid #3a3222; border-radius: 10px; padding: 20px; }
+.finder-out { background: #FFF8E8; border: 1px solid var(--line); border-radius: 10px; padding: 20px; }
 .finder-out .mix { display: flex; height: 14px; border-radius: 7px; overflow: hidden; margin: 12px 0 8px; }
 .finder-out .mix span { display: block; height: 100%; transition: width .3s; }
-.finder-out .legend { display: flex; gap: 16px; flex-wrap: wrap; font-size: 13px; color: #bbb; }
+.finder-out .legend { display: flex; gap: 16px; flex-wrap: wrap; font-size: 13px; color: var(--muted); }
 .finder-out .legend i { display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-right: 6px; }
 @media (max-width: 860px) { .finder { grid-template-columns: 1fr 1fr; } }
 @media (max-width: 520px) { .finder { grid-template-columns: 1fr; } }
 .defs .card cite { display: block; margin-top: 10px; font-size: 13px; color: var(--muted); font-style: normal; }
-.defs .card blockquote { color: #e6e6e6; border-left: 3px solid var(--y); padding-left: 12px; margin: 8px 0; }
-.stat { font-size: 40px; font-weight: 800; color: var(--y); line-height: 1; }
+.defs .card blockquote { color: var(--text); border-left: 3px solid var(--y); padding-left: 12px; margin: 8px 0; }
+.stat { font-size: 40px; font-weight: 800; color: var(--ink); line-height: 1; }
 </style>
 
 <section class="container page-hero roles-hero">
@@ -251,7 +252,7 @@ $overlaps = [
       <h3 id="f-title"></h3>
       <div class="mix" aria-hidden="true"><span id="f-cio" style="background:#F7B51E"></span><span id="f-ciso" style="background:#F4A11F"></span><span id="f-cto" style="background:#F0851F"></span></div>
       <div class="legend"><span><i style="background:#F7B51E"></i>CIO <b id="l-cio"></b></span><span><i style="background:#F4A11F"></i>CISO <b id="l-ciso"></b></span><span><i style="background:#F0851F"></i>CTO <b id="l-cto"></b></span></div>
-      <p id="f-body" style="margin-top:12px;color:#d6d6d6"></p>
+      <p id="f-body" style="margin-top:12px;color:#1C1C1C"></p>
       <p style="margin-top:12px"><a class="btn btn-y" href="<?= e(booking_href($site)) ?>"<?= booking_attrs($site) ?>>Talk it through: book a 20-min call</a></p>
     </div>
     <p class="muted small" style="margin-top:10px">Splits are Yellow Coop's starting point for scoping an engagement, not survey data.</p>

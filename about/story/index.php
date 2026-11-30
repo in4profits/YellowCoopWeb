@@ -39,18 +39,18 @@ $stages = [
 .story .serif { font-family: Georgia, "Times New Roman", serif; }
 .story-hero { display:grid; grid-template-columns: 1.15fr 1fr; gap: 40px; align-items:center; padding-top:56px; padding-bottom:48px; }
 .story-hero h1 { font-family: Georgia, "Times New Roman", serif; font-size: 48px; line-height:1.1; margin: 8px 0 18px; }
-.story-hero p { font-size: 19px; color:#d0d0d0; max-width: 560px; margin-bottom: 14px; }
+.story-hero p { font-size: 19px; color: var(--muted); max-width: 560px; margin-bottom: 14px; }
 .polaroid { background:#fbfaf6; padding:12px 12px 14px; border-radius:3px; box-shadow: 0 10px 30px rgba(0,0,0,.45); display:inline-block; }
 .polaroid img { display:block; width:100%; height:auto; border-radius:2px; }
 .polaroid figcaption { font-family: Georgia, serif; font-style: italic; color:#3a3a3a; font-size:14px; margin-top:10px; text-align:center; }
 .story-hero .polaroid { transform: rotate(1.5deg); max-width: 380px; justify-self:center; }
 .story-text { max-width: 720px; }
 .story-text h2 { font-family: Georgia, "Times New Roman", serif; font-size: 32px; margin-bottom: 14px; }
-.story-text p { font-size: 18px; line-height: 1.7; color:#d6d6d6; margin-bottom: 16px; }
-.stage { display:grid; grid-template-columns: 260px 1fr; gap: 32px; padding: 34px 0; border-top: 1px dashed #3a3222; }
-.stage h3 { font-family: Georgia, serif; font-size: 24px; color:#fff; margin-bottom: 8px; }
-.stage .num { color: var(--y); font-weight:800; font-size:13px; letter-spacing:2px; }
-.stage p { color:#bdbdbd; font-size:16px; }
+.story-text p { font-size: 18px; line-height: 1.7; color: var(--text); margin-bottom: 16px; }
+.stage { display:grid; grid-template-columns: 260px 1fr; gap: 32px; padding: 34px 0; border-top: 1px dashed var(--line); }
+.stage h3 { font-family: Georgia, serif; font-size: 24px; color: var(--ink); margin-bottom: 8px; }
+.stage .num { color: var(--label); font-weight:800; font-size:13px; letter-spacing:2px; }
+.stage p { color: var(--muted); font-size:16px; }
 .stage .photos { display:flex; gap: 22px; flex-wrap: wrap; align-items:flex-start; }
 .stage .photos .polaroid { width: 220px; }
 .stage .photos .polaroid:nth-child(odd) { transform: rotate(-1.2deg); }

@@ -50,7 +50,7 @@ $offers = [
 ?>
 <style>
 .offers .tier { display: flex; flex-direction: column; }
-.offers .tier .price { font-size: 20px; font-weight: 800; color: var(--y); margin: 4px 0 2px; }
+.offers .tier .price { font-size: 20px; font-weight: 800; color: var(--ink); margin: 4px 0 2px; }
 .offers .tier .grow { flex: 1; }
 .offers .tier .btn { margin-top: 18px; text-align: center; }
 </style>

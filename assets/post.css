@@ -1,0 +1,180 @@
+/* Shared Insights post stylesheet (T1 Light Studio). Replaces the per-post inline dark CSS. */
+:root {
+  --y: #F7B51E;
+  --o: #F0851F;
+  --navy: #13294B;
+  --bg: #FBF8F1;
+  --bg2: #FFFFFF;
+  --line: #E4DDD0;
+  --text: #1C1C1C;
+  --muted: #4A453C;
+  --ink: #13294B;
+  --label: #7A4000;
+  --link: #13294B;
+  --link-hover: #7A4000;
+  --nav-bg: rgba(251, 248, 241, 0.96);
+  --foot-bg: #13294B;
+  --foot-text: #E8E4DC;
+  --foot-muted: #C9C3B6;
+  --foot-link: #F3EFE6;
+}
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html, body {
+  height: 100%;
+  background: var(--bg);
+  color: var(--text);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+a { color: var(--link); }
+a:hover { color: var(--link-hover); text-decoration: underline; }
+.page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+.wrap {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  justify-content: flex-start;
+  padding: 24px 24px 0;
+  text-align: left;
+  max-width: 40rem;
+  margin: 0 auto;
+  width: 100%;
+}
+.hero {
+  max-width: 100%;
+  height: auto;
+  margin: 0 0 24px;
+}
+img.hero { width: 100%; height: auto; }
+article h1 {
+  font-size: 28px;
+  font-weight: 600;
+  color: var(--ink);
+  margin-bottom: 8px;
+  line-height: 1.25;
+}
+article .meta {
+  font-size: 14px;
+  color: var(--muted);
+  margin-bottom: 28px;
+}
+article h2 {
+  font-size: 20px;
+  font-weight: 600;
+  color: var(--ink);
+  margin: 32px 0 12px;
+  line-height: 1.3;
+}
+article h3 {
+  font-size: 17px;
+  font-weight: 600;
+  color: var(--ink);
+  margin: 24px 0 10px;
+  line-height: 1.35;
+}
+article p {
+  font-size: 16px;
+  line-height: 1.65;
+  margin-bottom: 14px;
+  color: var(--text);
+}
+article ul, article ol {
+  margin: 0 0 16px 1.35rem;
+  padding: 0;
+}
+article li {
+  font-size: 16px;
+  line-height: 1.65;
+  margin-bottom: 8px;
+}
+article strong { color: var(--ink); font-weight: 600; }
+article em { font-style: italic; }
+
+/* Post tables (moved from post-head.php). */
+article table { display: block; max-width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; border-collapse: collapse; margin: 0 0 20px; font-size: 15px; line-height: 1.5; }
+article th, article td { padding: 10px 14px; text-align: left; vertical-align: top; border: 1px solid var(--line); min-width: 9rem; }
+article th { background: #F3EDE0; color: var(--ink); font-weight: 600; border-bottom: 2px solid var(--y); white-space: nowrap; }
+article td { color: var(--text); }
+article tr:nth-child(even) td { background: #F7F1E6; }
+
+/* Post page footer (simple link row). */
+.page > footer {
+  text-align: center;
+  padding: 20px 16px 28px;
+  font-size: 14px;
+  line-height: 1.6;
+  color: var(--foot-muted);
+  background: var(--foot-bg);
+}
+.page > footer a {
+  color: var(--foot-link);
+  text-decoration: none;
+}
+.page > footer a:hover {
+  color: var(--y);
+  text-decoration: underline;
+}
+.page > footer .links { margin-bottom: 6px; }
+.page > footer .sep {
+  margin: 0 10px;
+  color: var(--foot-muted);
+}
+
+/* Post nav (moved from post-nav.php). */
+.yc-nav { border-bottom: 1px solid var(--line); background: var(--nav-bg); font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; position: sticky; top: 0; z-index: 5; }
+.yc-nav .row { max-width: 1120px; margin: 0 auto; padding: 0 16px; min-height: 60px; display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+.yc-skip { position: absolute; left: -999px; top: 8px; background: var(--y); color: #111; padding: 8px 12px; z-index: 10; font: 700 14px system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+.yc-skip:focus { left: 8px; }
+.yc-nav .logo { display: inline-flex; align-items: center; gap: 8px; font-weight: 800; font-size: 18px; color: var(--ink); text-decoration: none; }
+.yc-nav .logo:hover { color: var(--ink); text-decoration: none; }
+.yc-nav .links { display: flex; gap: 18px; align-items: center; flex-wrap: wrap; font-size: 14px; padding: 8px 0; }
+.yc-nav .links a { color: #2A2A2A; text-decoration: none; }
+.yc-nav .links a:hover { color: var(--link-hover); text-decoration: none; }
+.yc-nav .links a.btn { background: linear-gradient(90deg, var(--y), var(--o)); color: #111; font-weight: 700; border-radius: 6px; padding: 8px 14px; }
+.yc-nav .links a.btn:hover { color: #111; filter: brightness(1.05); text-decoration: none; }
+@media (max-width: 640px) { .yc-nav .links .hide-sm { display: none; } }
+
+.yc-related { margin: 32px 0 8px; padding: 18px 20px; border: 1px solid var(--line); border-left: 3px solid var(--y); border-radius: 6px; background: var(--bg2); font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+.yc-related .yc-related-h { color: var(--label) !important; font-weight: 700; font-size: 13px !important; letter-spacing: 1.5px; text-transform: uppercase; margin: 0 0 8px !important; }
+.yc-related ul { margin: 0 0 6px 18px !important; }
+.yc-related li { font-size: 15.5px !important; margin-bottom: 6px !important; }
+.yc-related li span { color: var(--muted); font-size: 13px; }
+.yc-related .yc-related-all { font-size: 14px !important; margin: 4px 0 0 !important; }
+
+.yc-cta { margin: 36px 0 8px; padding: 20px; border-radius: 10px; background: linear-gradient(90deg, var(--y), var(--o)); color: #111; }
+.yc-cta strong { color: #111 !important; }
+.yc-cta p { color: #111 !important; margin: 0 0 12px !important; font-size: 17px !important; }
+.yc-cta a { display: inline-block; background: var(--navy); color: #fff !important; padding: 9px 14px; border-radius: 6px; font-weight: 700; text-decoration: none; font-size: 14px; margin-right: 8px; }
+.yc-cta a:hover { color: #fff !important; filter: brightness(1.08); text-decoration: none; }
+
+.yc-share { margin: 32px 0 0 !important; font-size: 15px !important; color: var(--muted) !important; }
+.yc-share a { display: inline-flex; align-items: center; gap: 6px; margin-left: 8px; border: 1px solid var(--line); border-radius: 999px; padding: 5px 12px; color: var(--ink) !important; font-weight: 700; text-decoration: none; }
+.yc-share a:hover { background: var(--y); border-color: var(--y); color: #111 !important; text-decoration: none; }
+
+/* Prev/next chevrons sit on the dark hero image — keep light type on a dark pill. */
+.yc-pager { position: relative; margin: 0 0 24px; }
+.yc-pager .hero { display: block; margin: 0 !important; width: 100%; }
+.yc-pager .yc-pg { position: absolute; top: 50%; transform: translateY(-50%); display: flex; align-items: center; gap: 8px; text-decoration: none !important; color: #fff; opacity: .6; transition: opacity .15s; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+.yc-pager .yc-pg.prev { left: 10px; }
+.yc-pager .yc-pg.next { right: 10px; flex-direction: row-reverse; }
+.yc-pager .yc-pg .c { width: 44px; height: 44px; flex: 0 0 44px; border-radius: 50%; background: rgba(0,0,0,.45); display: flex; align-items: center; justify-content: center; }
+.yc-pager .yc-pg .t { max-width: 220px; font-size: 13px; line-height: 1.3; background: rgba(0,0,0,.75); padding: 6px 10px; border-radius: 6px; opacity: 0; pointer-events: none; transition: opacity .15s; }
+.yc-pager .yc-pg:hover, .yc-pager .yc-pg:focus-visible { opacity: 1; }
+.yc-pager .yc-pg:hover .t, .yc-pager .yc-pg:focus-visible .t { opacity: 1; }
+.yc-pager .yc-pg:focus-visible { outline: none; }
+.yc-pager .yc-pg:focus-visible .c { outline: 2px solid #F7B51E; outline-offset: 2px; }
+@media (max-width: 599px) {
+  .yc-pager .yc-pg.prev { left: 4px; }
+  .yc-pager .yc-pg.next { right: 4px; }
+  .yc-pager .yc-pg .c { width: 36px; height: 36px; flex-basis: 36px; }
+  .yc-pager .yc-pg .c svg { width: 16px; height: 16px; }
+  .yc-pager .yc-pg .t { display: none; }
+}
+:focus-visible { outline: 2px solid var(--label); outline-offset: 2px; }
+@media (prefers-reduced-motion: reduce) {
+  .yc-pager .yc-pg, .yc-pager .yc-pg .t { transition: none; }
+}

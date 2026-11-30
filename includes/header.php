@@ -26,9 +26,9 @@ $page_image = $page_image ?? '/assets/cio-cto-ciso.png';
 <meta property="og:image" content="<?= e($site['url'] . $page_image) ?>">
 <meta name="twitter:card" content="summary_large_image">
 <?php endif; ?>
-<meta name="theme-color" content="#111111">
+<meta name="theme-color" content="#FBF8F1">
 <link rel="icon" href="/assets/mark.svg" type="image/svg+xml">
-<link rel="stylesheet" href="/assets/site.css?v=7">
+<link rel="stylesheet" href="/assets/site.css?v=8">
 <script type="application/ld+json"><?= json_encode(['@context' => 'https://schema.org'] + org_schema($site), JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE | JSON_HEX_TAG) ?></script>
 </head>
 <body>
