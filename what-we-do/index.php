@@ -1,6 +1,6 @@
 <?php
-$page_title = 'Fractional CIO, CTO & CISO Services';
-$page_desc = 'Fractional CIO, CTO, and CISO services: IT operations, cybersecurity, and product technology leadership from one experienced executive.';
+$page_title = 'Fractional CIO, CTO & CISO in One Seat';
+$page_desc = 'Fractional CIO, CTO, and CISO in one seat: run IT, own security, and set the product and AI roadmap for companies under a few hundred people.';
 $page_path = '/what-we-do/';
 $active = 'what-we-do';
 require __DIR__ . '/../includes/header.php';

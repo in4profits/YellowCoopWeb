@@ -10,6 +10,11 @@ $__desc = $meta_description ?? '';
 $__img = $site['url'] . '/posts/images/' . $__slug . '-hero.png';
 $__date = '';
 if ($__file && preg_match('#<p class="meta">\s*([0-9]{4}-[0-9]{2}-[0-9]{2})#', (string) @file_get_contents($__file), $__m)) { $__date = $__m[1]; }
+// Optional $date_modified (YYYY-MM-DD) in the post; otherwise dateModified equals datePublished.
+$__modified = $__date;
+if (!empty($date_modified) && preg_match('/^[0-9]{4}-[0-9]{2}-[0-9]{2}$/', (string) $date_modified)) {
+    $__modified = $date_modified;
+}
 $__ld = [
     '@context' => 'https://schema.org',
     '@graph' => [
@@ -22,6 +27,7 @@ $__ld = [
             'url' => $__url,
             'mainEntityOfPage' => $__url,
             'datePublished' => $__date,
+            'dateModified' => $__modified,
             'articleSection' => $pillar ?? ($legacy_pillars[$__slug] ?? null),
             'author' => ['@id' => $site['url'] . '/#org'],
             'publisher' => ['@id' => $site['url'] . '/#org'],
@@ -46,6 +52,7 @@ $__ld = [
 <meta property="og:url" content="<?= e($__url) ?>">
 <meta property="og:image" content="<?= e($__img) ?>">
 <?php if ($__date): ?><meta property="article:published_time" content="<?= e($__date) ?>"><?php endif; ?>
+<?php if ($__modified): ?><meta property="article:modified_time" content="<?= e($__modified) ?>"><?php endif; ?>
 <meta name="twitter:card" content="summary_large_image">
 <?php if (($site['x_handle'] ?? '') !== ''): ?><meta name="twitter:site" content="@<?= e($site['x_handle']) ?>"><?php endif; ?>
 <link rel="icon" href="/assets/mark.svg" type="image/svg+xml">

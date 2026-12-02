@@ -83,6 +83,18 @@ $offers = [
 
 <section class="section">
   <div class="container">
+    <h2>Track record</h2>
+    <div class="tr-stats" style="grid-template-columns:repeat(2,1fr)">
+      <a class="tr-stat" href="/track-record/iso-tisax-certification.php"><span class="n">ISO 27001</span><span class="l">and TISAX certified; compliance processes 30% leaner</span><span class="s">Mid-size trucking &amp; logistics carrier</span></a>
+      <a class="tr-stat" href="/track-record/zero-trust-security-program.php"><span class="n">&minus;60%</span><span class="l">security incidents, 40% lower exposure</span><span class="s">Agility Solutions</span></a>
+    </div>
+    <p class="tr-note">These results come from the executive experience of Yellow Coop's leadership before Yellow Coop. They are not Yellow Coop client engagements.</p>
+    <p style="margin-top:18px"><a class="btn btn-ghost" href="/track-record/">See the full track record</a></p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
     <h2>Need more than one of these?</h2>
     <p class="lead">Most clients start with one and move as the business changes. For ongoing ownership of the technology function, see the Fractional and Interim levels.</p>
     <p><a class="btn btn-ghost" href="/how-we-engage/">Compare Virtual, Fractional, and Interim</a> <a class="btn btn-ghost" href="/what-we-do/">See what we do</a></p>
