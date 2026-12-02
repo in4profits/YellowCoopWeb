@@ -1,6 +1,6 @@
 <?php
-$page_title = 'CIO vs CTO vs CISO: Who Owns What';
-$page_desc = 'CIO vs CTO vs CISO: what each role owns, where they overlap, and which one your company needs. Interactive guide with sources.';
+$page_title = 'CIO vs CTO vs CISO: Which Role Do You Need?';
+$page_desc = 'The CIO keeps the business running on tech, the CTO builds what you sell, the CISO keeps you out of the news. See who owns what and which one you need.';
 $page_path = '/cio-vs-cto-vs-ciso/';
 $page_image = '/assets/cio-cto-ciso-light.png';
 $active = 'roles';
