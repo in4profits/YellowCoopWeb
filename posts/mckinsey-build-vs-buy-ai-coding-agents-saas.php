@@ -5,7 +5,7 @@ $year_start = 2025;
 $year_end = 2026;
 $email = 'info@yellowcoop.com';
 $newsletter = 'https://4393au.share-na2.hsforms.com/27zXzNBOAQ9OzMK-Nck6Hxw';
-$meta_description = 'McKinsey\'s August 2026 survey: 32% of respondents say their organization skipped buying software it could build with AI coding tools. A checklist for owners and operators.';
+$meta_description = 'McKinsey August 2026 survey: 32% say their organization skipped buying software it could build with AI coding tools. A checklist for owners and operators.';
 $meta_keywords = 'build vs buy software, AI coding agents, McKinsey State of AI 2026, custom software vs SaaS, build vs buy AI, fractional CTO';
 $pillar = 'Innovate';
 ?>

@@ -5,7 +5,7 @@ $year_start = 2025;
 $year_end = 2026;
 $email = 'info@yellowcoop.com';
 $newsletter = 'https://4393au.share-na2.hsforms.com/27zXzNBOAQ9OzMK-Nck6Hxw';
-$meta_description = 'Zenity says one prompt to one public AWS AgentCore agent reached every agent in its account and region. What owners and operators should check in their own AI agents.';
+$meta_description = 'Zenity says one prompt to one public AWS AgentCore agent reached every agent in its account and region. What owners and operators should check.';
 $meta_keywords = 'AI agent security, AWS Bedrock AgentCore, least privilege AI agents, AgentCorruption, AI agent permissions, cloud credentials for AI agents';
 $pillar = 'Secure';
 ?>
