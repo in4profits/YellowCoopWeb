@@ -1,5 +1,5 @@
 <?php
-$page_title = 'Privacy Policy';
+$page_title = 'Privacy Policy: How Yellow Coop Handles Your Data';
 $page_desc = 'How Yellow Coop collects, uses and protects information when you visit yellowcoop.com, subscribe to the newsletter or contact us.';
 $page_path = '/privacy/';
 $active = '';
