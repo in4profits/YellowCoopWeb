@@ -32,6 +32,7 @@ $site = [
 $nav = [
     'what-we-do'    => ['What We Do', '/what-we-do/'],
     'services'      => ['Services', '/services/'],
+    'ai-solutions'  => ['AI Solutions', '/ai-solutions/'],
     'how-we-engage' => ['How We Engage', '/how-we-engage/'],
     'roles'         => ['CIO · CTO · CISO', '/cio-vs-cto-vs-ciso/'],
     'track-record'  => ['Track Record', '/track-record/'],
