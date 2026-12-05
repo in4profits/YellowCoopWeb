@@ -54,6 +54,18 @@ require __DIR__ . '/../includes/header.php';
       <li>No one knows who to call first during an outage or breach</li>
     </ul></div>
   </div>
+  <div class="card" style="margin-top:18px">
+    <h3>Post-Quantum Readiness Assessment</h3>
+    <p>A practical crypto inventory and a 12-to-36 month plan before customers, insurers, or auditors start asking.</p>
+    <ul>
+      <li>Crypto inventory across sites, apps, devices, certificates, and vendors</li>
+      <li>Data ranked by how long it must stay confidential, with harvest-now, decrypt-later data first</li>
+      <li>Check of your vendors' PQC roadmaps</li>
+      <li>Quick wins such as hybrid TLS</li>
+      <li>Crypto-agility plan and prioritized roadmap tied to NIST IR 8547: RSA/ECC deprecated after 2030, disallowed after 2035</li>
+    </ul>
+    <p>About 4&ndash;6 weeks. This is an assessment, not a pen test or audit. <a href="/contact/">Start with a conversation</a>.</p>
+  </div>
   <p style="margin-top:18px">See it done: <a href="/track-record/iso-tisax-certification.php">ISO 27001 &amp; TISAX certification for a logistics carrier</a> &middot; <a href="/track-record/zero-trust-security-program.php">Zero Trust security program</a></p>
 </section>
 
