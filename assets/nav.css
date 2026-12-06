@@ -1,0 +1,44 @@
+/* Site nav: used by every page (header.php) and every blog post (post-head.php). */
+.site-nav { border-bottom: 1px solid var(--line, #E4DDD0); position: sticky; top: 0; background: var(--nav-bg, rgba(251, 248, 241, .96)); z-index: 5; font: 15px/1.4 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+.site-nav a { text-decoration: none; }
+.site-nav button { -webkit-tap-highlight-color: transparent; }
+.site-nav .nav-row { max-width: 1120px; margin: 0 auto; padding: 0 16px; min-height: 64px; display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.site-nav .logo { display: inline-flex; align-items: center; gap: 8px; font-weight: 800; font-size: 19px; letter-spacing: -.3px; color: var(--ink, #13294B); }
+.site-nav .logo:hover { color: var(--ink, #13294B); text-decoration: none; }
+.site-nav :focus-visible { outline: 2px solid var(--focus, #7A4000); outline-offset: 2px; }
+
+.nav-links { display: flex; align-items: center; align-self: stretch; gap: 4px; white-space: nowrap; }
+.nav-item { position: relative; display: flex; align-items: center; align-self: stretch; }
+.nav-item > a, .nav-parent { color: #2A2A2A; padding: 8px 10px; border-radius: 6px; }
+.nav-item > a:hover, .nav-parent:hover { color: var(--link-hover, #7A4000); text-decoration: none; }
+.nav-item > a[aria-current], .has-sub.is-active > .nav-parent { color: var(--ink, #13294B); box-shadow: inset 0 -2px 0 var(--y, #F7B51E); border-radius: 0; }
+.sub-toggle { background: none; border: 0; margin: 0 0 0 -6px; padding: 0; width: 24px; height: 32px; display: inline-flex; align-items: center; justify-content: center; cursor: pointer; border-radius: 6px; color: #2A2A2A; }
+.sub-toggle span { width: 6px; height: 6px; border: solid currentColor; border-width: 0 1.5px 1.5px 0; transform: rotate(45deg) translate(-1px, -1px); }
+.sub-toggle:hover { color: var(--link-hover, #7A4000); }
+.sub-toggle[aria-expanded="true"] span { transform: rotate(-135deg) translate(-1px, -1px); }
+.sub { display: none; list-style: none; margin: 0; padding: 6px; position: absolute; top: 100%; left: 0; min-width: 220px; background: var(--bg2, #fff); border: 1px solid var(--line, #E4DDD0); border-radius: 8px; box-shadow: 0 8px 24px rgba(19, 41, 75, .12); }
+.has-sub.open > .sub, .sub:focus-within { display: block; }
+.sub a { display: block; padding: 9px 12px; border-radius: 6px; color: #2A2A2A; }
+.sub a:hover { background: rgba(247, 181, 30, .16); color: var(--ink, #13294B); text-decoration: none; }
+.sub a[aria-current] { background: rgba(247, 181, 30, .22); color: var(--ink, #13294B); font-weight: 700; }
+.nav-cta { margin-left: 8px; font-weight: 700; font-size: 15px; border-radius: 6px; padding: 9px 18px; background: linear-gradient(90deg, var(--y, #F7B51E), var(--o, #F0851F)); color: #111; border: 1px solid transparent; }
+.nav-cta:hover { color: #111; filter: brightness(1.05); text-decoration: none; }
+.nav-cta[aria-current] { box-shadow: 0 0 0 2px var(--ink, #13294B) inset; }
+.nav-toggle { display: none; background: var(--bg2, #fff); border: 1px solid var(--line, #E4DDD0); color: var(--ink, #13294B); border-radius: 6px; padding: 7px 12px; font: 600 14px system-ui, sans-serif; cursor: pointer; }
+
+/* No-JS fallback: hover still opens the dropdown (Esc sets .dismissed). */
+@media (min-width: 900px) and (hover: hover) {
+  .has-sub:hover:not(.dismissed) > .sub { display: block; }
+}
+
+@media (max-width: 899px) {
+  .nav-toggle { display: block; }
+  .nav-links { display: none; position: absolute; left: 0; right: 0; top: 100%; flex-direction: column; align-items: stretch; align-self: auto; gap: 0; white-space: normal; background: var(--bg, #FBF8F1); border-bottom: 1px solid var(--line, #E4DDD0); padding: 8px 16px 16px; max-height: calc(100vh - 64px); overflow-y: auto; }
+  .nav-links.open { display: flex; }
+  .nav-item { flex-wrap: wrap; align-self: auto; min-height: 44px; border-bottom: 1px solid var(--line, #E4DDD0); }
+  .nav-item > a, .nav-parent { flex: 1; padding: 12px 4px; }
+  .nav-item > a[aria-current], .has-sub.is-active > .nav-parent { box-shadow: none; font-weight: 700; }
+  .sub-toggle { margin: 0; width: 44px; height: 44px; }
+  .sub { position: static; width: 100%; min-width: 0; border: 0; box-shadow: none; background: none; padding: 0 0 8px 12px; }
+  .nav-cta { margin: 14px 0 0; text-align: center; padding: 12px 18px; }
+}

@@ -29,15 +29,21 @@ $site = [
     ],
 ];
 
+// Top nav. A group with 'children' renders a dropdown; its own href is the clickable parent label.
+// A page's $active key (see $active in each page) marks its child link and its parent group.
 $nav = [
-    'what-we-do'    => ['What We Do', '/what-we-do/'],
-    'services'      => ['Services', '/services/'],
-    'ai-solutions'  => ['AI Solutions', '/ai-solutions/'],
-    'how-we-engage' => ['How We Engage', '/how-we-engage/'],
-    'roles'         => ['CIO · CTO · CISO', '/cio-vs-cto-vs-ciso/'],
-    'track-record'  => ['Track Record', '/track-record/'],
-    'insights'      => ['Insights', '/blog.php'],
-    'about'         => ['About', '/about/'],
+    ['label' => 'Services', 'href' => '/services/', 'children' => [
+        'what-we-do'   => ['What We Do', '/what-we-do/'],
+        'services'     => ['Services', '/services/'],
+        'ai-solutions' => ['AI Solutions', '/ai-solutions/'],
+        'roles'        => ['CIO · CTO · CISO', '/cio-vs-cto-vs-ciso/'],
+    ]],
+    ['key' => 'how-we-engage', 'label' => 'How We Engage', 'href' => '/how-we-engage/'],
+    ['key' => 'insights', 'label' => 'Insights', 'href' => '/blog.php'],
+    ['label' => 'About', 'href' => '/about/', 'children' => [
+        'about'        => ['About', '/about/'],
+        'track-record' => ['Track Record', '/track-record/'],
+    ]],
 ];
 
 // Pillar for posts published before $pillar was added to the post template.

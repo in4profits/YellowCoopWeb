@@ -1,14 +1,5 @@
-// Yellow Coop site behavior: mobile menu, spectrum tabs, old blog pillar links.
+// Yellow Coop site behavior: spectrum tabs, old blog pillar links.
 (function () {
-  var toggle = document.querySelector('.nav-toggle');
-  var links = document.getElementById('nav-links');
-  if (toggle && links) {
-    toggle.addEventListener('click', function () {
-      var open = links.classList.toggle('open');
-      toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
-    });
-  }
-
   // Spectrum: buttons with [data-pillar] swap the text in .band-panel.
   var band = document.querySelector('.band');
   if (band) {

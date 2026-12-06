@@ -42,25 +42,14 @@ if (strpos($page_path, '/track-record/') === 0 && $page_path !== '/track-record/
 <?php endif; ?>
 <meta name="theme-color" content="#FBF8F1">
 <link rel="icon" href="/assets/mark.svg" type="image/svg+xml">
-<link rel="stylesheet" href="/assets/site.css?v=9">
+<link rel="stylesheet" href="/assets/site.css?v=10">
+<link rel="stylesheet" href="/assets/nav.css?v=1">
+<script src="/assets/nav.js?v=1" defer></script>
 <script type="application/ld+json"><?= json_encode(['@context' => 'https://schema.org'] + org_schema($site), JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE | JSON_HEX_TAG) ?></script>
 <?php foreach ($extra_ld as $__x): ?><script type="application/ld+json"><?= json_encode(['@context' => 'https://schema.org'] + $__x, JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE | JSON_HEX_TAG) ?></script>
 <?php endforeach; ?>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<header class="site-nav">
-  <div class="container nav-row">
-    <a class="logo" href="/" aria-label="Yellow Coop home">
-      <img src="/assets/mark.svg" alt="" width="28" height="24"><span>yellow coop</span>
-    </a>
-    <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links">Menu</button>
-    <nav id="nav-links" class="nav-links" aria-label="Main">
-      <?php foreach ($nav as $key => [$label, $href]): ?>
-        <a href="<?= e($href) ?>"<?= $key === $active ? ' aria-current="page"' : '' ?>><?= e($label) ?></a>
-      <?php endforeach; ?>
-      <a class="btn btn-y" href="<?= e(booking_href($site)) ?>"<?= booking_attrs($site) ?>>Book a 20-min call</a>
-    </nav>
-  </div>
-</header>
+<?php include __DIR__ . '/nav.php'; ?>
 <main id="main">

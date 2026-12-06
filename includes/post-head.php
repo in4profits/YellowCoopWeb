@@ -56,5 +56,7 @@ $__ld = [
 <meta name="twitter:card" content="summary_large_image">
 <?php if (($site['x_handle'] ?? '') !== ''): ?><meta name="twitter:site" content="@<?= e($site['x_handle']) ?>"><?php endif; ?>
 <link rel="icon" href="/assets/mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/nav.css?v=1">
+<script src="/assets/nav.js?v=1" defer></script>
 <script type="application/ld+json"><?= json_encode($__ld, JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE | JSON_HEX_TAG) ?></script>
 <?= hubspot_tracking($site) ?>
