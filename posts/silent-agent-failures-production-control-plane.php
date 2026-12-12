@@ -63,6 +63,8 @@ $meta_keywords = 'silent agent failure, AI agent observability, agent production
                 <h2>Closing</h2>
                 <p>Shipping agents without failure detection is like shipping payments without fraud rules. The demo looks great until the silent errors compound. Build a thin control plane now — traces, simulations, cost caps, human gates on irreversible actions — or plan to buy one after your first ugly incident.</p>
                 <p>Yellow Coop helps operators stand up that layer without hiring a twenty-person AI platform team. Useful starting points: <a href="/what-we-do/#innovate">AI solutions</a>, <a href="/how-we-engage/">fractional CTO</a>, <a href="/what-we-do/">technology projects</a>, and <a href="https://yellowcoop.com/">yellowcoop.com</a>.</p>
+                <p>Related reading: <a href="/posts/ai-agent-production-failures-observability.php">AI Agents Are Shipping to Production. Catching Failures Quietly Is Now the Job</a> and <a href="/posts/agent-sprawl-ops-governance-control-plane.php">Agent Sprawl Without a Control Plane Is How You Buy Outages</a>.</p>
+
                 <?php include __DIR__ . '/../includes/post-cta.php'; ?>
             </article>
         </main>

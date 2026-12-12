@@ -74,6 +74,8 @@ $meta_keywords = 'AI agent governance, agent sprawl, autonomous operations, AI o
                 <p>September 15 was not really about four product launches. It was about the industry admitting the ops half of the AI life cycle is behind. Coding got faster. Running what it produces did not.</p>
                 <p>Scale judgment before you scale agents. Yellow Coop helps teams make that call—fractional CTO judgment, AI solutions that fit how you ship, and tech projects that do not confuse velocity with reliability. More agents is easy. Safer ops is the product.</p>
 
+                <p>Related reading: <a href="/posts/silent-agent-failures-production-control-plane.php">Silent Agent Failures Are the New Production Outage</a> and <a href="/posts/ai-agent-production-failures-observability.php">AI Agents Are Shipping to Production. Catching Failures Quietly Is Now the Job</a>.</p>
+
                 <h2>Sources</h2>
                 <ol>
                     <li><a href="https://siliconangle.com/2026/09/15/stackgen-launches-autonomous-operations-factory-to-govern-production-agents/">StackGen launches Autonomous Operations Factory to govern production agents</a> — SiliconANGLE, Sep 15, 2026</li>

@@ -5,14 +5,12 @@ $__share_title = preg_replace('/\s+[—-]\s+Yellow Coop$/u', '', $title ?? '');
 ?>
 <p class="yc-share">Found this useful? <a href="<?= e(x_share_href($site, $__share_title, '/posts/' . $__share_slug . '.php')) ?>" target="_blank" rel="noopener"><?= x_icon(14) ?> Share on X</a></p>
 <?php
-// Related posts: up to 3 more from the same pillar, newest first, so every post links to others.
+// Related posts: 3 from the same pillar, closest topic first (see related_posts in config.php).
 $__all = load_posts(dirname(__DIR__));
 $__me = null;
 foreach ($__all as $__p) { if ($__p['slug'] === $__share_slug) { $__me = $__p; break; } }
 $__pillar = $__me['pillar'] ?? ($pillar ?? 'Operate');
-$__rel = array_slice(array_values(array_filter($__all, function ($p) use ($__share_slug, $__pillar) {
-    return $p['slug'] !== $__share_slug && $p['pillar'] === $__pillar;
-})), 0, 3);
+$__rel = related_posts($__all, $__me ?? ['slug' => $__share_slug, 'pillar' => $__pillar, 'keywords' => '', 'title' => ''], 3);
 ?>
 <?php if ($__rel): ?>
 <nav class="yc-related" aria-label="More on <?= e($__pillar) ?>">

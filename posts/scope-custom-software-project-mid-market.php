@@ -96,6 +96,8 @@ $pillar = 'Innovate';
 
                 <p>If an outsourced build is already running late and nobody can say why, or a big proposal is sitting on your desk, that’s the kind of call Yellow Coop’s CTO work covers: build vs buy decisions with cost and risk side by side, and outsourced partner oversight. If you just want a second opinion on a proposal, our Virtual level includes exactly that. <a href="/contact/">Start with a conversation</a>.</p>
 
+                <p>Related reading: <a href="/posts/it-project-premortem-risk-guide-mid-market.php">IT Project Premortem: How to De-Risk a Big Technology Project Before It Starts</a>, <a href="/posts/move-off-spreadsheets-decision-guide-mid-market.php">When to Move a Process Off Spreadsheets: A Decision Guide for Mid-Market Owners and Operators</a>, and <a href="/ai-solutions/#prototype">how we build prototypes and MVPs</a>.</p>
+
                 <h2>Sources</h2>
                 <ul>
                     <li>McKinsey (Bloch, Blumberg, Laartz), <a href="https://www.mckinsey.com/capabilities/mckinsey-digital/our-insights/delivering-large-scale-it-projects-on-time-on-budget-and-on-value">Delivering large-scale IT projects on time, on budget, and on value</a>, Oct 1, 2012</li>

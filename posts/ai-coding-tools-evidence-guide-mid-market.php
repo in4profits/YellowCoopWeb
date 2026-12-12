@@ -83,6 +83,8 @@ $pillar = 'Innovate';
 
                 <p>If you’re not sure whether your team or development partner is getting real value, or quietly piling up risk, Yellow Coop’s CTO work covers architecture review and outsourced partner oversight, and our CISO work includes an AI use policy that spells out which tools, which data, and who approves. <a href="/contact/">Let’s talk</a>.</p>
 
+                <p>Related reading: <a href="/posts/mckinsey-build-vs-buy-ai-coding-agents-saas.php">McKinsey Survey: 32% of Respondents Say Their Organization Skipped Buying Software It Could Build With AI — Run the Build-vs-Buy Math Before You Renew</a>, <a href="/posts/plugin4shell-ai-coding-agent-security.php">Plugin4Shell Explained: Why AI Coding Agent Security Is Now a Board Issue</a>, <a href="/posts/dora-metrics-software-team-health-mid-market.php">How to Tell If Your Software Team Is Healthy: DORA Metrics for Owners and Operators</a>, and <a href="/posts/citizen-developer-governance-low-code-vibe-coding-mid-market.php">Citizen Developer Governance: A Practical Guide to Staff-Built and Vibe-Coded Apps</a>.</p>
+
                 <h2>Sources</h2>
                 <ul>
                     <li>METR, <a href="https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/">Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity</a>, Jul 10, 2025 (<a href="https://arxiv.org/abs/2507.09089">paper arXiv:2507.09089</a>)</li>

@@ -81,6 +81,8 @@ $pillar = 'Operate';
 
                 <p>You don’t need a war on Excel. You need to know which five or ten sheets carry the business, and make sure each has an owner, a checker, and a way to catch silent errors. Yellow Coop’s CIO work includes an inventory of systems with owners and process maps for the workflows AI tools will touch, and its CTO work lays out build vs. buy decisions with cost and risk side by side. <a href="/contact/">Let’s talk</a>.</p>
 
+                <p>Related reading: <a href="/posts/scope-custom-software-project-mid-market.php">How to Scope a Custom Software Project Before You Hire a Developer: A Guide for Mid-Market Owners and Operators</a>.</p>
+
                 <h2>Sources</h2>
                 <ul>
                     <li><a href="https://www.gov.uk/government/news/phe-statement-on-delayed-reporting-of-covid-19-cases">PHE statement on delayed reporting of COVID-19 cases</a> — Public Health England, October 4, 2020; updated October 5, 2020</li>

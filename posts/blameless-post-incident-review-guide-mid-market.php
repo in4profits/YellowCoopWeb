@@ -98,6 +98,7 @@ $pillar = 'Secure';
                 <p>Incidents are expensive. A blameless review is how you get something back for the money. Set triggers, ask how instead of why, assign owners and dates, and check the fixes until they're done.</p>
 
                 <p>Yellow Coop can help you build the habit. Our Secure pillar includes a <a href="https://yellowcoop.com/what-we-do/">written incident response plan and a tabletop exercise with leadership</a>, and our Operate pillar includes a <a href="https://yellowcoop.com/what-we-do/">help desk and managed service provider review with service levels you can hold them to</a>. A <a href="https://yellowcoop.com/how-we-engage/">Virtual engagement</a> gives you an experienced escalation point; a <a href="https://yellowcoop.com/how-we-engage/">Fractional one</a> owns the process alongside your team. <a href="https://yellowcoop.com/contact/">Let's talk</a>.</p>
+                <p>Related reading: <a href="/posts/incident-response-plan-guide-mid-market.php">How to Write an Incident Response Plan: A Practical Guide for Mid-Market Owners and Operators</a>, <a href="/posts/ransomware-tabletop-exercise-playbook-mid-market.php">How to Run a 90-Minute Ransomware Tabletop Exercise: A Playbook for Mid-Market Owners and Operators</a>, and <a href="/posts/cloud-outage-business-continuity-plan-mid-market.php">When a Cloud Vendor Goes Down: An Outage Continuity Plan for Mid-Market Owners and Operators</a>.</p>
 <?php include __DIR__ . '/../includes/post-cta.php'; ?>
             </article>
         </main>

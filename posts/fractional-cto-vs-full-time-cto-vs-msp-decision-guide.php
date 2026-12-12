@@ -79,6 +79,8 @@ $pillar = 'Operate';
                 <p>Yellow Coop provides fractional CTO leadership, AI solutions, and hands-on technology projects for mid-market companies. If you’re weighing the options above, we’re happy to walk through your situation, even if the answer is “keep your MSP and tune the contract.” See <a href="/what-we-do/">what we do</a> or <a href="/contact/">start a conversation</a>.</p>
                 <p>Internal links: <a href="/what-we-do/#operate">Operate</a>, <a href="/what-we-do/">What We Do</a>, <a href="/how-we-engage/">How We Engage</a>, <a href="/cio-vs-cto-vs-ciso/">CIO vs CTO vs CISO</a>, <a href="/contact/">Contact</a>, <a href="/blog.php">Insights</a>.</p>
 
+                <p>Related reading: <a href="/posts/fractional-cto-first-90-days-checklist-mid-market.php">What a Fractional CTO Should Deliver in the First 90 Days: A Checklist for Mid-Market Owners and Operators</a>, <a href="/posts/msp-oversight-checklist-mid-market.php">How to Manage Your Managed Service Provider: An MSP Oversight Checklist for Mid-Market Owners and Operators</a>, <a href="/posts/key-person-risk-it-succession-plan-mid-market.php">Key-Person Risk in IT: What Happens If Your One Tech Person Quits (or Gets Hit by a Bus)?</a>, and <a href="/faq/">the fractional CIO, CTO, and CISO FAQ</a>.</p>
+
                 <h2>Sources</h2>
                 <ul>
                     <li><a href="https://www.bls.gov/ooh/management/computer-and-information-systems-managers.htm">Computer and Information Systems Managers</a> — BLS Occupational Outlook Handbook, last modified Aug 27, 2026</li>

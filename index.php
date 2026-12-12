@@ -74,6 +74,7 @@ $start_here = array_values(array_filter(array_map(function ($slug) use ($by_slug
       <div class="situation"><strong>A security review is coming.</strong>A customer questionnaire, an insurer, or a SOC 2 audit, and no one owns the answers.</div>
       <div class="situation"><strong>You outgrew "the IT person."</strong>Great at keeping things running. Not hired to set a three-year plan or run a platform decision.</div>
     </div>
+    <p class="muted" style="margin-top:18px">Not sure where to start? Compare <a href="/cio-vs-cto-vs-ciso/">CIO vs CTO vs CISO</a>, see the <a href="/services/">three ways to start</a> and the <a href="/ai-solutions/">AI work we take on</a>, or read the <a href="/faq/">FAQ</a>.</p>
   </div>
 </section>
 

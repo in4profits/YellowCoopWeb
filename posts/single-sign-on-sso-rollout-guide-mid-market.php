@@ -101,6 +101,8 @@ $pillar = 'Secure';
 
                 <p>If you want a hand, Yellow Coop’s <a href="/what-we-do/">fractional CIO, CTO and CISO services</a> cover the system and contract inventory, vendor risk review, and security work an SSO rollout depends on. See <a href="/how-we-engage/">how we engage</a> or <a href="/contact/">get in touch</a>.</p>
 
+                <p>Related reading: <a href="/posts/phishing-resistant-mfa-rollout-mid-market.php">How to Roll Out Phishing-Resistant MFA Without Breaking Your Mid-Market Business</a>, <a href="/posts/employee-offboarding-access-review-checklist-mid-market.php">Employee Offboarding and Access Reviews: An IT Security Checklist for Mid-Market Owners and Operators</a>, <a href="/posts/admin-account-privileged-access-checklist-mid-market.php">Who Holds the Keys? An Admin Account Cleanup Checklist for Mid-Market Owners and Operators</a>, and <a href="/posts/zero-trust-security-plain-english-roadmap.php">Zero Trust in Plain English: A Starter Roadmap for Owners and Operators</a>.</p>
+
                 <h2>Sources</h2>
                 <ul>
                     <li>CISA and NSA, <a href="https://www.cisa.gov/sites/default/files/2024-08/ESF_IAM_DEVELOPER_VENDOR_CHALLENGES_508.pdf">Identity and Access Management: Developer and Vendor Challenges</a> (<a href="https://www.cisa.gov/news-events/alerts/2023/10/04/cisa-and-nsa-release-new-guidance-identity-and-access-management">announced Oct 4, 2023</a>)</li>

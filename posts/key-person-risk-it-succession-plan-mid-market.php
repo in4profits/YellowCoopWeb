@@ -93,6 +93,7 @@ $pillar = 'Operate';
                 <p>Good people leave. The failure is when a resignation letter becomes a business continuity event. A list, shared access, run-books, a trained backup, and a yearly test: that's an IT succession plan.</p>
 
                 <p>If no one owns that work today, Yellow Coop can help as your fractional CIO, CTO, and CISO, starting with an <a href="https://yellowcoop.com/what-we-do/">inventory of systems, licenses, and contracts with owners and renewal dates</a>. If your technology leader just left, an interim engagement fills the seat and <a href="https://yellowcoop.com/how-we-engage/">hands off to the new hire with a written transition plan</a>. Or <a href="https://yellowcoop.com/contact/">book a call</a>.</p>
+                <p>Related reading: <a href="/posts/fractional-cto-vs-full-time-cto-vs-msp-decision-guide.php">Fractional CTO, Full-Time CTO, or a Better MSP? A Decision Guide for Mid-Market Owners and Operators</a>.</p>
 <?php include __DIR__ . '/../includes/post-cta.php'; ?>
             </article>
         </main>

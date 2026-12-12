@@ -88,6 +88,8 @@ $pillar = 'Innovate';
 
                 <p>If you're planning a platform change and want someone who has seen these projects up close, Yellow Coop's <a href="https://yellowcoop.com/what-we-do/">fractional CTO work</a> covers build-vs-buy decisions, outsourced partner oversight, and a delivery rhythm leadership can follow. See <a href="https://yellowcoop.com/how-we-engage/">how we engage</a>, or <a href="https://yellowcoop.com/contact/">start with a conversation</a>.</p>
 
+                <p>Related reading: <a href="/posts/scope-custom-software-project-mid-market.php">How to Scope a Custom Software Project Before You Hire a Developer: A Guide for Mid-Market Owners and Operators</a>.</p>
+
                 <h2>Sources</h2>
                 <ul>
                     <li><a href="https://www.mckinsey.com/capabilities/mckinsey-digital/our-insights/delivering-large-scale-it-projects-on-time-on-budget-and-on-value">McKinsey &amp; Company with University of Oxford, Delivering large-scale IT projects on time, on budget, and on value, Oct 1, 2012</a></li>

@@ -77,6 +77,8 @@ $pillar = 'Operate';
 
                 <p>Your MSP has the keys. Make sure the contract says what it does with them, and that someone on your team checks. Yellow Coop’s CIO work includes a help desk and managed service provider review, with service levels you can hold them to. Its Virtual level puts an experienced technology executive on call as an escalation point for your IT lead or provider. <a href="/contact/">Let’s talk</a>.</p>
 
+                <p>Related reading: <a href="/posts/fractional-cto-vs-full-time-cto-vs-msp-decision-guide.php">Fractional CTO, Full-Time CTO, or a Better MSP? A Decision Guide for Mid-Market Owners and Operators</a>.</p>
+
                 <h2>Sources</h2>
                 <ul>
                     <li><a href="https://www.cisa.gov/news-events/cybersecurity-advisories/aa22-131a">AA22-131A, Protecting Against Cyber Threats to Managed Service Providers and their Customers</a> — US, UK, Australian, Canadian, and New Zealand cybersecurity authorities, May 11, 2022</li>

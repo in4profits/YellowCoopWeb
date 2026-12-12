@@ -66,6 +66,7 @@ $meta_keywords = 'AI agent observability, agent production failures, AI ops cont
 
                 <h2>Soft close</h2>
                 <p>Yellow Coop works with founders and operators who want AI in the business—not just in the slide deck. If you need a <a href="/how-we-engage/">fractional CTO</a> to design the control plane, an <a href="/what-we-do/#innovate">AI solutions</a> partner to ship a reliable first agent, or help on a messy <a href="/what-we-do/">tech project</a> tying systems together, we are built for that. Production agents fail quietly. Your operating model should not.</p>
+                <p>Related reading: <a href="/posts/silent-agent-failures-production-control-plane.php">Silent Agent Failures Are the New Production Outage</a> and <a href="/posts/agent-sprawl-ops-governance-control-plane.php">Agent Sprawl Without a Control Plane Is How You Buy Outages</a>.</p>
     <?php include __DIR__ . '/../includes/post-cta.php'; ?>
             </article>
         </main>

@@ -157,13 +157,14 @@ function load_posts($root) {
         $title = preg_match("#\\\$title\s*=\s*'((?:[^'\\\\]|\\\\.)*)'#", $src, $t) ? stripslashes($t[1]) : $slug;
         $title = preg_replace('/\s+[—-]\s+Yellow Coop$/u', '', $title);
         $desc = preg_match("#\\\$meta_description\s*=\s*'((?:[^'\\\\]|\\\\.)*)'#", $src, $d) ? stripslashes($d[1]) : '';
+        $kw = preg_match("#\\\$meta_keywords\s*=\s*'((?:[^'\\\\]|\\\\.)*)'#", $src, $k) ? stripslashes($k[1]) : '';
         $date = preg_match('#<p class="meta">\s*([0-9]{4}-[0-9]{2}-[0-9]{2})#', $src, $dt) ? $dt[1] : '';
         if (preg_match("#\\\$pillar\s*=\s*'(Operate|Secure|Innovate)'#", $src, $p)) { $pillar = $p[1]; }
         else { $pillar = $legacy_pillars[$slug] ?? 'Operate'; }
         $img = '/posts/images/' . $slug . '-hero.webp';
         if (!file_exists($root . $img)) { $img = '/posts/images/' . $slug . '-hero.png'; }
         $posts[] = [
-            'slug' => $slug, 'title' => $title, 'desc' => $desc, 'date' => $date, 'pillar' => $pillar,
+            'slug' => $slug, 'title' => $title, 'desc' => $desc, 'date' => $date, 'pillar' => $pillar, 'keywords' => $kw,
             'url' => '/posts/' . $slug . '.php',
             'img' => file_exists($root . $img) ? $img : '',
             'rank' => $order[$slug] ?? -1,
@@ -179,4 +180,45 @@ function load_posts($root) {
         return $a['rank'] <=> $b['rank'];
     });
     return $posts;
+}
+
+// Topic words for a post: meta keywords, slug, and title, minus filler words.
+function post_topic_words($p) {
+    static $stop = ['a','an','and','are','as','at','be','by','do','for','from','how','in','into','is','it','its','of','on','or','that','the','to','vs','what','when','who','why','with','you','your','guide','checklist','playbook','plan','mid','market','founder','plain','english','step','steps','company','companies','business','team','teams','yellow','coop','new','first','best','need','one','before','after','decision','owner','operator','leader','leadership','strategy','fractional','cto','cio','ciso','can','should','does','not','which','will','real','work'];
+    $text = strtolower($p['keywords'] . ' ' . str_replace('-', ' ', $p['slug']) . ' ' . $p['title']);
+    $words = [];
+    foreach (preg_split('/[^a-z0-9]+/', $text, -1, PREG_SPLIT_NO_EMPTY) as $w) {
+        if (strlen($w) > 3 && substr($w, -1) === 's' && substr($w, -2) !== 'ss') $w = substr($w, 0, -1);
+        if (strlen($w) < 2 || ctype_digit($w) || in_array($w, $stop, true)) continue;
+        $words[$w] = true;
+    }
+    return $words;
+}
+
+// Related posts: same pillar, ranked by shared topic words (rarer words count more),
+// ties broken by newest. Short lists are filled with the newest posts in the pillar.
+function related_posts($all, $me, $n = 3) {
+    $words = [];
+    $df = [];
+    foreach ($all as $p) {
+        $words[$p['slug']] = post_topic_words($p);
+        foreach ($words[$p['slug']] as $w => $_) $df[$w] = ($df[$w] ?? 0) + 1;
+    }
+    $total = count($all);
+    $mine = $words[$me['slug']] ?? [];
+    $scored = [];
+    foreach ($all as $i => $p) {
+        if ($p['slug'] === $me['slug'] || $p['pillar'] !== $me['pillar']) continue;
+        $score = 0.0;
+        foreach ($words[$p['slug']] as $w => $_) { if (isset($mine[$w])) $score += log($total / $df[$w]); }
+        $scored[] = [$score, $i, $p];
+    }
+    usort($scored, function ($a, $b) { return $b[0] <=> $a[0] ?: $a[1] <=> $b[1]; });
+    $out = [];
+    foreach ($scored as [$score, $i, $p]) { if (count($out) < $n && $score >= 1.5) $out[$p['slug']] = $p; }
+    foreach ($all as $p) {
+        if (count($out) >= $n) break;
+        if ($p['slug'] !== $me['slug'] && $p['pillar'] === $me['pillar'] && !isset($out[$p['slug']])) $out[$p['slug']] = $p;
+    }
+    return array_values($out);
 }

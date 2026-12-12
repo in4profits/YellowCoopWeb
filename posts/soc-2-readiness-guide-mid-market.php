@@ -107,6 +107,8 @@ $pillar = 'Secure';
 
                 <p>If a customer is asking for SOC 2 and you’re not sure where to start, a SOC 2 readiness plan is part of <a href="/what-we-do/">Yellow Coop’s fractional CISO work</a>. <a href="/how-we-engage/">See how we engage</a> or <a href="/contact/">get in touch</a>.</p>
 
+                <p>Related reading: <a href="/posts/customer-security-questionnaire-answer-library-guide-mid-market.php">How to Answer Customer Security Questionnaires: A Reusable Answer Library Guide for Owners and Operators</a>, <a href="/posts/continuous-compliance-agent-era-soc2.php">Your SOC 2 Was Fine Until You Shipped Another Agent</a>, <a href="/posts/cyber-insurance-readiness-guide-mid-market.php">Cyber Insurance Readiness: How Mid-Market Owners and Operators Get the Application Right and Avoid Coverage Surprises</a>, and <a href="/posts/saas-vendor-third-party-risk-review-playbook-mid-market.php">How to Review Vendor and SaaS Risk: A Playbook for Mid-Market Owners and Operators</a>.</p>
+
                 <h2>Sources</h2>
                 <ul>
                     <li><a href="https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022">2017 Trust Services Criteria (with revised points of focus, 2022)</a> — AICPA, posted September 30, 2023</li>

@@ -82,6 +82,7 @@ $pillar = 'Secure';
                 <p>Notification law is a patchwork, and the clocks don't pause while you look things up. A one-page matrix, a contact sheet, and pre-drafted notices turn a scramble into a checklist.</p>
 
                 <p>If you'd like help, Yellow Coop's Secure work includes a <a href="https://yellowcoop.com/what-we-do/">written incident response plan and a tabletop exercise with leadership</a>, plus vendor risk reviews for the systems that hold your data. We can do it through a <a href="https://yellowcoop.com/how-we-engage/">Virtual advisory engagement or a Fractional one</a>, where we own the <a href="https://yellowcoop.com/cio-vs-cto-vs-ciso/">security program</a> 1 to 4 days a week. <a href="https://yellowcoop.com/contact/">Start with a call</a>.</p>
+                <p>Related reading: <a href="/posts/incident-response-plan-guide-mid-market.php">How to Write an Incident Response Plan: A Practical Guide for Mid-Market Owners and Operators</a>, <a href="/posts/cyber-insurance-readiness-guide-mid-market.php">Cyber Insurance Readiness: How Mid-Market Owners and Operators Get the Application Right and Avoid Coverage Surprises</a>, and <a href="/posts/business-email-compromise-payment-verification-playbook-mid-market.php">How to Stop Business Email Compromise: A Payment Verification Playbook for Mid-Market Owners and Operators</a>.</p>
 <?php include __DIR__ . '/../includes/post-cta.php'; ?>
             </article>
         </main>

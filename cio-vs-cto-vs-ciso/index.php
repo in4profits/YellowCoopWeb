@@ -189,6 +189,67 @@ $overlaps = [
   </div>
 </section>
 
+<section class="section" id="cio-vs-ciso">
+  <div class="container">
+    <h2>CIO vs CISO: what's the difference?</h2>
+    <p class="lead">The CIO runs the company's technology. The CISO decides how much risk that technology can carry, and checks that the controls actually hold.</p>
+    <div class="grid-2">
+      <div class="card">
+        <h3>The CIO owns</h3>
+        <p class="muted">Internal systems, vendors, the IT budget, and the help desk or IT provider. The CIO's team also runs the day-to-day defenses: MFA, patching, backups, and device management.</p>
+      </div>
+      <div class="card">
+        <h3>The CISO owns</h3>
+        <p class="muted">Security policy, the risk register, audits, and the incident response plan. The CISO answers to customers, insurers, auditors, and the board when they ask how exposed the company is.</p>
+      </div>
+    </div>
+    <h3 style="margin-top:24px">Does the CISO report to the CIO?</h3>
+    <p>Often, yes. In the IANS Research and Artico Search 2026 benchmark, 64% of security leaders still report into IT leadership. The other 36% report to a business executive such as the CEO, COO, general counsel, or chief risk officer. The trade-off is independence: a CISO who reports to the CIO is grading the boss's systems. If that's your structure, give the CISO a direct line to the CEO or the board on cyber risk.</p>
+    <h3 style="margin-top:18px">Which is higher, CIO or CISO?</h3>
+    <p>Neither title outranks the other on its own. Rank follows the reporting line. Where the CISO reports to the CIO, the CIO is senior. Where both report to the CEO, they are peers.</p>
+  </div>
+</section>
+
+<section class="section" id="cto-vs-ciso">
+  <div class="container">
+    <h2>CTO vs CISO: who secures the product?</h2>
+    <p class="lead">The CTO builds the product. The CISO makes sure what gets built, and the cloud it runs on, holds up against attackers and against customer security reviews.</p>
+    <div class="grid-2">
+      <div class="card">
+        <h3>The CTO owns</h3>
+        <p class="muted">Architecture, the engineering team, the release pipeline, build vs buy decisions, and customer-facing features, including AI features.</p>
+      </div>
+      <div class="card">
+        <h3>The CISO owns</h3>
+        <p class="muted">The security requirements the product has to meet, testing that it meets them, and the answers when an enterprise customer sends a security questionnaire about the product.</p>
+      </div>
+    </div>
+    <p style="margin-top:20px">They meet on application security, secure code review, and cloud configuration. The healthy split: the CISO sets the standard and tests against it, and the CTO's team builds to it. When the CTO also holds the security role, as often happens at smaller software companies, add an outside check such as an annual penetration test.</p>
+  </div>
+</section>
+
+<section class="section" id="cso-cpo-cro">
+  <div class="container">
+    <h2>CISO vs CSO, CPO, and CRO</h2>
+    <p class="lead">These titles show up next to the CISO on org charts and in job posts. Here is how they usually differ.</p>
+    <div class="grid-3">
+      <div class="card">
+        <h3>CSO · Chief Security Officer</h3>
+        <p class="muted">At many companies, the same job as the CISO under a different name. Where both exist, the CSO usually covers physical security and people safety as well as cyber, and the CISO focuses on information security.</p>
+      </div>
+      <div class="card">
+        <h3>CPO · Chief Privacy Officer</h3>
+        <p class="muted">Owns how personal data is collected, used, shared, and kept, and compliance with privacy laws. The CISO protects the data; the CPO decides what the company may do with it. CPO can also mean Chief Product Officer, who owns the product roadmap and works next to the CTO.</p>
+      </div>
+      <div class="card">
+        <h3>CRO · Chief Risk Officer</h3>
+        <p class="muted">Owns risk across the whole business: financial, operational, and compliance. The role is most common in banks and insurers. Cyber risk is one line on that list, which is why some CISOs report to the CRO.</p>
+      </div>
+    </div>
+    <p style="margin-top:20px">At a company under a few hundred people, these are usually duties, not separate hires. One technology leader covers security and works with finance and legal on privacy and risk.</p>
+  </div>
+</section>
+
 <section class="section">
   <div class="container">
     <h2>Who owns it? Test yourself.</h2>
@@ -304,6 +365,32 @@ $overlaps = [
     <p class="muted" style="margin-top:18px">Not sure which seat you need? See <a href="/how-we-engage/">how engagements work</a>, the <a href="/track-record/">track record</a>, or the <a href="/faq/">FAQ</a>.</p>
   </div>
 </section>
+
+<?php
+$role_faqs = [
+  ['What is the difference between a CIO and a CISO?', 'The CIO runs the company\'s technology: internal systems, vendors, the IT budget, and IT service. The CISO owns security risk: policy, audits, incident response, and the answers customers, insurers, and the board ask for. The CIO\'s team runs many of the defenses; the CISO sets the standard and checks it.'],
+  ['Does the CISO report to the CIO?', 'Often. In the IANS Research and Artico Search 2026 benchmark, 64% of security leaders report into IT leadership and 36% report to a business executive such as the CEO, COO, general counsel, or chief risk officer. If the CISO reports to the CIO, give the CISO a direct line to the CEO or board on cyber risk.'],
+  ['Which is higher, a CISO or a CTO?', 'Neither title is senior on its own. The CTO usually reports to the CEO. The CISO may report to the CIO, the CEO, or another executive, so seniority depends on the reporting line at your company.'],
+  ['Is a CSO the same as a CISO?', 'Sometimes. Many companies use the titles for the same job. Where both exist, the CSO usually covers physical security and people safety as well as cyber, and the CISO focuses on information security.'],
+  ['Can one person be the CIO, CTO, and CISO?', 'Yes, at most companies under a few hundred people. One experienced leader can cover all three, with emphasis set by the business. Add an outside check on security, such as an annual penetration test or external audit, so the person running the systems is not the only one grading them.'],
+  ['Which role should we fill first?', 'Start from what drives your year. If technology supports the business, lead with CIO work and build security in. If you sell software, lead with a CTO and a security partner. If audits and customer questionnaires set your calendar, lead with CISO work until the audit passes.'],
+];
+?>
+<section class="section" id="faq">
+  <div class="container">
+    <h2>CIO, CTO, and CISO questions</h2>
+    <div class="faq">
+      <?php foreach ($role_faqs as [$q, $a]): ?>
+      <details><summary><?= e($q) ?></summary><p><?= e($a) ?></p></details>
+      <?php endforeach; ?>
+    </div>
+    <p style="margin-top:20px"><a class="btn btn-y" href="<?= e(booking_href($site)) ?>"<?= booking_attrs($site) ?>>Still not sure? Book a 30-min call</a></p>
+  </div>
+</section>
+<script type="application/ld+json"><?= json_encode([
+  '@context' => 'https://schema.org', '@type' => 'FAQPage',
+  'mainEntity' => array_map(function ($f) { return ['@type' => 'Question', 'name' => $f[0], 'acceptedAnswer' => ['@type' => 'Answer', 'text' => $f[1]]]; }, $role_faqs),
+], JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE | JSON_HEX_TAG) ?></script>
 
 <section class="section defs">
   <div class="container">
