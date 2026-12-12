@@ -29,7 +29,7 @@ $has_form = $site['hs_portal'] !== '' && $site['hs_form'] !== '';
       <?php else: ?>
         <h2>Book a time</h2>
         <p class="muted" style="margin-bottom:14px">Pick a slot that works for you.</p>
-        <a class="btn btn-y" href="https://calendly.com/johnpall-yellowcoop/30min" target="_blank" rel="noopener">Book a 30-min call</a>
+        <a class="btn btn-y" href="https://calendly.com/yellowcoop-llc/30min" target="_blank" rel="noopener">Book a 30-min call</a>
         <p class="muted" style="margin:22px 0 14px">Prefer email? A short note on your situation is enough. We reply within one business day.</p>
         <a class="btn btn-ghost" href="mailto:<?= e($site['email']) ?>?subject=<?= rawurlencode('30-minute call') ?>"><?= e($site['email']) ?></a>
       <?php endif; ?>
