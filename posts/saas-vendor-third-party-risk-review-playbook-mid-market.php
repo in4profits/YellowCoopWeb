@@ -68,7 +68,7 @@ $pillar = 'Secure';
 
                 <h2>What good looks like in 90 days</h2>
                 <p>You have a ranked vendor inventory, a one-page question set for high-criticality SaaS, completed reviews with artifacts, and written residual-risk decisions. Fractional technology leadership helps when questionnaires, renewals, and SaaS sprawl outrun bandwidth — the Secure pillar on <a href="/what-we-do/#secure">what we do</a> includes vendor risk review, at virtual (1–4 hours/week), fractional (1–4 days/week), or interim levels via <a href="/how-we-engage/">how we engage</a>.</p>
-                <p>If vendor reviews and renewals keep slipping, <a href="/contact/">start with a 20-minute call</a>.</p>
+                <p>If vendor reviews and renewals keep slipping, <a href="/contact/">start with a 30-minute call</a>.</p>
                 <p>Internal links: <a href="/what-we-do/">What We Do</a>, <a href="/how-we-engage/">How We Engage</a>, <a href="/cio-vs-cto-vs-ciso/">CIO vs CTO vs CISO</a>, <a href="/contact/">Contact</a>, <a href="/blog.php">Insights</a>.</p>
 
                 <h2>Sources</h2>

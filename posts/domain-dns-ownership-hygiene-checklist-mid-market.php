@@ -94,7 +94,7 @@ $pillar = 'Secure';
 
                 <p>Your domain is a business asset nobody tracks until it breaks. Own it in the company’s name, lock it down, make renewal a named job, and prune old DNS records before someone else adopts them.</p>
 
-                <p>If you’d like help, Yellow Coop’s <strong>Operate</strong> work includes an inventory of systems, licenses, and contracts with owners and renewal dates, and our <strong>Secure</strong> work covers the security questions customers and insurers ask. You can get it as Virtual advisory hours or as a Fractional engagement of 1 to 4 days a week. <strong>Book a 20-minute call</strong> to talk it through.</p>
+                <p>If you’d like help, Yellow Coop’s <strong>Operate</strong> work includes an inventory of systems, licenses, and contracts with owners and renewal dates, and our <strong>Secure</strong> work covers the security questions customers and insurers ask. You can get it as Virtual advisory hours or as a Fractional engagement of 1 to 4 days a week. <strong>Book a 30-minute call</strong> to talk it through.</p>
 
                 <h2>Sources</h2>
                 <ul>

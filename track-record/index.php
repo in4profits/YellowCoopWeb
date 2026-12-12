@@ -94,7 +94,7 @@ require __DIR__ . '/../includes/header.php';
 <section class="container">
   <div class="cta-band">
     <p>Want results like these in your operation? That's what the first call is for.</p>
-    <a class="btn btn-navy" href="<?= e(booking_href($site)) ?>"<?= booking_attrs($site) ?>>Book a 20-min call</a>
+    <a class="btn btn-navy" href="<?= e(booking_href($site)) ?>"<?= booking_attrs($site) ?>>Book a 30-min call</a>
   </div>
 </section>
 <?php require __DIR__ . '/../includes/footer.php'; ?>

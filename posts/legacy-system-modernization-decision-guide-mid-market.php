@@ -73,7 +73,7 @@ $pillar = 'Operate';
                 <p>GAO’s minimum for a documented modernization plan is milestones, a description of the work, and the planned disposition of the legacy system. Two of the 11 federal systems had no plan at all. For each system, write the move, the first slice, the date the old system goes dark, and who owns the data afterward. If you can’t name a turn-off date, you’re not modernizing. You’re running two systems.</p>
 
                 <h2>Where outside help fits</h2>
-                <p>Modernization decisions sit between finance, operations, and IT, so they stall. A fractional CTO can run the scoring, pressure-test vendor quotes, and sequence the slices so the business keeps moving. Yellow Coop does this through <a href="/what-we-do/">what we do</a>, at the engagement levels on <a href="/how-we-engage/">how we engage</a>. If one system is keeping you up at night, <a href="/contact/">start with a 20-minute call</a>.</p>
+                <p>Modernization decisions sit between finance, operations, and IT, so they stall. A fractional CTO can run the scoring, pressure-test vendor quotes, and sequence the slices so the business keeps moving. Yellow Coop does this through <a href="/what-we-do/">what we do</a>, at the engagement levels on <a href="/how-we-engage/">how we engage</a>. If one system is keeping you up at night, <a href="/contact/">start with a 30-minute call</a>.</p>
                 <p>Internal links: <a href="/what-we-do/#operate">Operate</a>, <a href="/what-we-do/">What We Do</a>, <a href="/how-we-engage/">How We Engage</a>, <a href="/track-record/">Track Record</a>, <a href="/contact/">Contact</a>, <a href="/blog.php">Insights</a>.</p>
 
                 <h2>Sources</h2>

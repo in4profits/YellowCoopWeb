@@ -72,7 +72,7 @@ $pillar = 'Operate';
                 <p>If your CFO can’t follow the answers, the work isn’t done.</p>
 
                 <h2>Where Yellow Coop fits</h2>
-                <p>Our engagements run in that same order: assess, roadmap, then lead the work and report on a fixed schedule (<a href="/how-we-engage/">how we engage</a>). If you’re weighing a fractional CTO and want to know what the first 90 days would look like for your business, <a href="/contact/">book a 20-minute call</a>.</p>
+                <p>Our engagements run in that same order: assess, roadmap, then lead the work and report on a fixed schedule (<a href="/how-we-engage/">how we engage</a>). If you’re weighing a fractional CTO and want to know what the first 90 days would look like for your business, <a href="/contact/">book a 30-minute call</a>.</p>
                 <p>Internal links: <a href="/what-we-do/">What We Do</a>, <a href="/how-we-engage/">How We Engage</a>, <a href="/cio-vs-cto-vs-ciso/">CIO vs CTO vs CISO</a>, <a href="/track-record/">Track Record</a>, <a href="/contact/">Contact</a>, <a href="/blog.php">Insights</a>.</p>
 
                 <h2>Sources</h2>

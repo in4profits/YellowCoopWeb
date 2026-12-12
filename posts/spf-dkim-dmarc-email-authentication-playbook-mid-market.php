@@ -69,7 +69,7 @@ $pillar = 'Secure';
                 <p>Name an owner. Review reports monthly. Add “Does this send email as us?” to every new software purchase, and recheck everything when you change email platforms.</p>
 
                 <h2>Where outside help fits</h2>
-                <p>The records are small; the sender inventory and report reading are where projects stall. Email authentication often surfaces on the control gap list an insurer or big customer hands you, which is part of Yellow Coop’s Secure work (<a href="/what-we-do/#secure">what we do</a>), in fractional engagements of 1 to 4 days a week (<a href="/how-we-engage/">how we engage</a>). If you don’t know what your DMARC record says today, <a href="/contact/">book a 20-minute call</a>.</p>
+                <p>The records are small; the sender inventory and report reading are where projects stall. Email authentication often surfaces on the control gap list an insurer or big customer hands you, which is part of Yellow Coop’s Secure work (<a href="/what-we-do/#secure">what we do</a>), in fractional engagements of 1 to 4 days a week (<a href="/how-we-engage/">how we engage</a>). If you don’t know what your DMARC record says today, <a href="/contact/">book a 30-minute call</a>.</p>
                 <p>Internal links: <a href="/what-we-do/">What We Do</a>, <a href="/how-we-engage/">How We Engage</a>, <a href="/cio-vs-cto-vs-ciso/">CIO vs CTO vs CISO</a>, <a href="/track-record/">Track Record</a>, <a href="/contact/">Contact</a>, <a href="/blog.php">Insights</a>.</p>
 
                 <h2>Sources</h2>

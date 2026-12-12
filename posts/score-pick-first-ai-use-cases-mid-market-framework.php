@@ -67,7 +67,7 @@ $pillar = 'Innovate';
 
                 <h2>What good looks like in 90 days</h2>
                 <p>You have a ranked backlog, one or two gated pilots, and a short staff note on acceptable use. You know which ideas are blocked on data or process, not on “AI maturity.” Fractional technology leadership helps when the scoring workshop keeps slipping, vendors outpace internal judgment, or AI work needs to sit next to security and IT spend — the <a href="/what-we-do/">Operate / Secure / Innovate span</a> Yellow Coop covers at <a href="/how-we-engage/">virtual (1–4 hours/week), fractional (1–4 days/week), or interim levels</a>.</p>
-                <p>If you want a facilitator for the scoring workshop — or someone to own the AI roadmap next to security and spend — <a href="/contact/">start with a 20-minute call</a>.</p>
+                <p>If you want a facilitator for the scoring workshop — or someone to own the AI roadmap next to security and spend — <a href="/contact/">start with a 30-minute call</a>.</p>
                 <p>Internal links: <a href="/what-we-do/#innovate">Innovate</a>, <a href="/what-we-do/">What We Do</a>, <a href="/how-we-engage/">How We Engage</a>, <a href="/contact/">Contact</a>, <a href="/blog.php">Insights</a>.</p>
 
                 <h2>Sources</h2>

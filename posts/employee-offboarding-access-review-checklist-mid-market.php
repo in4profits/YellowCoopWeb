@@ -70,7 +70,7 @@ $pillar = 'Secure';
                 <p>Hours from HR notice to every account disabled, and orphaned accounts found per quarterly review. Both should shrink.</p>
 
                 <h2>Where outside help fits</h2>
-                <p>Offboarding falls between HR, IT, and finance, so steps get skipped. A fractional CTO or CISO can build the access map, set up the checklist, and run the first quarterly review. Yellow Coop does this under the Secure pillar on <a href="/what-we-do/#secure">what we do</a>, in fractional engagements of 1 to 4 days a week (<a href="/how-we-engage/">how we engage</a>). If you’re not sure who still has keys, <a href="/contact/">book a 20-minute call</a>.</p>
+                <p>Offboarding falls between HR, IT, and finance, so steps get skipped. A fractional CTO or CISO can build the access map, set up the checklist, and run the first quarterly review. Yellow Coop does this under the Secure pillar on <a href="/what-we-do/#secure">what we do</a>, in fractional engagements of 1 to 4 days a week (<a href="/how-we-engage/">how we engage</a>). If you’re not sure who still has keys, <a href="/contact/">book a 30-minute call</a>.</p>
                 <p>Internal links: <a href="/what-we-do/">What We Do</a>, <a href="/cio-vs-cto-vs-ciso/">CIO vs CTO vs CISO</a>, <a href="/how-we-engage/">How We Engage</a>, <a href="/track-record/">Track Record</a>, <a href="/contact/">Contact</a>, <a href="/blog.php">Insights</a>.</p>
 
                 <h2>Sources</h2>

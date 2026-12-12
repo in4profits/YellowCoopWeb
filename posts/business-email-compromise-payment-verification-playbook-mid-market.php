@@ -87,7 +87,7 @@ $pillar = 'Secure';
                 </ol>
 
                 <h2>Where outside help fits</h2>
-                <p>A written incident response plan with a leadership tabletop exercise, cyber insurance application support with a control gap list, and vendor risk reviews are part of Yellow Coop’s Secure work (<a href="/what-we-do/#secure">what we do</a>). It comes as virtual advisory, fractional, or interim leadership (<a href="/how-we-engage/">how we engage</a>). If your payment controls live in someone’s head, <a href="/contact/">book a 20-minute call</a>.</p>
+                <p>A written incident response plan with a leadership tabletop exercise, cyber insurance application support with a control gap list, and vendor risk reviews are part of Yellow Coop’s Secure work (<a href="/what-we-do/#secure">what we do</a>). It comes as virtual advisory, fractional, or interim leadership (<a href="/how-we-engage/">how we engage</a>). If your payment controls live in someone’s head, <a href="/contact/">book a 30-minute call</a>.</p>
                 <p>Internal links: <a href="/what-we-do/">What We Do</a>, <a href="/how-we-engage/">How We Engage</a>, <a href="/cio-vs-cto-vs-ciso/">CIO vs CTO vs CISO</a>, <a href="/track-record/">Track Record</a>, <a href="/contact/">Contact</a>, <a href="/blog.php">Insights</a>.</p>
 
                 <h2>Sources</h2>

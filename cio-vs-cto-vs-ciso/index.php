@@ -253,7 +253,7 @@ $overlaps = [
       <div class="mix" aria-hidden="true"><span id="f-cio" style="background:#F7B51E"></span><span id="f-ciso" style="background:#F4A11F"></span><span id="f-cto" style="background:#F0851F"></span></div>
       <div class="legend"><span><i style="background:#F7B51E"></i>CIO <b id="l-cio"></b></span><span><i style="background:#F4A11F"></i>CISO <b id="l-ciso"></b></span><span><i style="background:#F0851F"></i>CTO <b id="l-cto"></b></span></div>
       <p id="f-body" style="margin-top:12px;color:#1C1C1C"></p>
-      <p style="margin-top:12px"><a class="btn btn-y" href="<?= e(booking_href($site)) ?>"<?= booking_attrs($site) ?>>Talk it through: book a 20-min call</a></p>
+      <p style="margin-top:12px"><a class="btn btn-y" href="<?= e(booking_href($site)) ?>"<?= booking_attrs($site) ?>>Talk it through: book a 30-min call</a></p>
     </div>
     <p class="muted small" style="margin-top:10px">Splits are Yellow Coop's starting point for scoping an engagement, not survey data.</p>
   </div>

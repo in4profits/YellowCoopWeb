@@ -108,7 +108,7 @@ $pillar = 'Operate';
 
                 <p>A good IT budget isn’t a bigger number. It’s a clearer one. Separate running from changing, price the deadlines you already know about, and give every line an owner.</p>
 
-                <p>A 12-month IT roadmap and budget the CFO can read is one of the typical deliverables in Yellow Coop’s <strong>Operate</strong> work, alongside an IT spend baseline and a vendor renegotiation and consolidation plan. You can get it through Virtual advisory hours or a Fractional engagement of 1 to 4 days a week. <strong>Book a 20-minute call</strong> to see which fits.</p>
+                <p>A 12-month IT roadmap and budget the CFO can read is one of the typical deliverables in Yellow Coop’s <strong>Operate</strong> work, alongside an IT spend baseline and a vendor renegotiation and consolidation plan. You can get it through Virtual advisory hours or a Fractional engagement of 1 to 4 days a week. <strong>Book a 30-minute call</strong> to see which fits.</p>
 
                 <h2>Sources</h2>
                 <ul>

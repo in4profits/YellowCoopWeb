@@ -83,7 +83,7 @@ $pillar = 'Operate';
                 </ol>
 
                 <h2>Where outside help fits</h2>
-                <p>An IT spend baseline by vendor and by user, plus a vendor renegotiation and consolidation plan, are part of Yellow Coop’s Operate work (<a href="/what-we-do/#operate">what we do</a>), delivered as virtual advisory, fractional, or interim leadership (<a href="/how-we-engage/">how we engage</a>). If nobody can say who owns last month’s biggest cloud line item, <a href="/contact/">book a 20-minute call</a>.</p>
+                <p>An IT spend baseline by vendor and by user, plus a vendor renegotiation and consolidation plan, are part of Yellow Coop’s Operate work (<a href="/what-we-do/#operate">what we do</a>), delivered as virtual advisory, fractional, or interim leadership (<a href="/how-we-engage/">how we engage</a>). If nobody can say who owns last month’s biggest cloud line item, <a href="/contact/">book a 30-minute call</a>.</p>
                 <p>Internal links: <a href="/what-we-do/">What We Do</a>, <a href="/how-we-engage/">How We Engage</a>, <a href="/cio-vs-cto-vs-ciso/">CIO vs CTO vs CISO</a>, <a href="/track-record/">Track Record</a>, <a href="/contact/">Contact</a>, <a href="/blog.php">Insights</a>.</p>
 
                 <h2>Sources</h2>

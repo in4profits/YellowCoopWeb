@@ -72,7 +72,7 @@ $pillar = 'Secure';
 
                 <h2>What good looks like in 90 days</h2>
                 <p>You have a living GenAI inventory, a data boundary sheet, approve/block/replace decisions, and SSO or accepted exceptions. Fractional technology leadership helps when discovery and vendor terms need one owner next to IT and security — Secure and Innovate on <a href="/what-we-do/">what we do</a>, at virtual (1–4 hours/week), fractional (1–4 days/week), or interim on <a href="/how-we-engage/">how we engage</a>. See <a href="/cio-vs-cto-vs-ciso/">CIO vs CTO vs CISO</a> for who owns inventory versus the build roadmap.</p>
-                <p>If GenAI is spreading faster than policy, <a href="/contact/">start with a 20-minute call</a>.</p>
+                <p>If GenAI is spreading faster than policy, <a href="/contact/">start with a 30-minute call</a>.</p>
                 <p>Internal links: <a href="/what-we-do/#secure">Secure</a>, <a href="/what-we-do/">What We Do</a>, <a href="/how-we-engage/">How We Engage</a>, <a href="/track-record/">Track Record</a>, <a href="/contact/">Contact</a>, <a href="/blog.php">Insights</a>.</p>
 
                 <h2>Sources</h2>

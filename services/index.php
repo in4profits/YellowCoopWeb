@@ -57,7 +57,7 @@ $offers = [
 <section class="container page-hero">
   <span class="eyebrow">Services</span>
   <h1>Three ways to start.</h1>
-  <p>Pick the one that fits where you are. Each begins with a 20-minute call so we can confirm it is the right fit before you commit to anything.</p>
+  <p>Pick the one that fits where you are. Each begins with a 30-minute call so we can confirm it is the right fit before you commit to anything.</p>
 </section>
 
 <section class="container offers" style="padding-bottom:40px">
@@ -75,7 +75,7 @@ $offers = [
         </ul>
         <p style="margin-top:12px"><strong>Best for:</strong> <?= e($o['best']) ?></p>
       </div>
-      <a class="btn btn-y" href="/contact/">Book a 20-minute call</a>
+      <a class="btn btn-y" href="/contact/">Book a 30-minute call</a>
     </div>
     <?php endforeach; ?>
   </div>

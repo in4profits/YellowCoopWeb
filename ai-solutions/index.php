@@ -8,8 +8,8 @@ require __DIR__ . '/../includes/header.php';
 <section class="container page-hero">
   <span class="eyebrow">AI Solutions</span>
   <h1>Six ways we take on AI work.</h1>
-  <p>When someone asks how we would approach an AI project, this page is the answer. These are the six kinds of work we take on most often, what they look like in practice, and how long a first version usually takes. Start with a 20-minute call so we can confirm the fit before anything is scoped.</p>
-  <p style="margin-top:14px"><a class="btn btn-y" href="/contact/">Book a 20-minute call</a></p>
+  <p>When someone asks how we would approach an AI project, this page is the answer. These are the six kinds of work we take on most often, what they look like in practice, and how long a first version usually takes. Start with a 30-minute call so we can confirm the fit before anything is scoped.</p>
+  <p style="margin-top:14px"><a class="btn btn-y" href="/contact/">Book a 30-minute call</a></p>
 </section>
 
 <section class="pillar container" id="workflow">
@@ -171,7 +171,7 @@ require __DIR__ . '/../includes/header.php';
     <h2>How an engagement runs</h2>
     <p class="lead">This is the path for the build and assessment work on this page. For ongoing ownership of the technology function, see <a href="/how-we-engage/">How We Engage</a>.</p>
     <div class="grid-4">
-      <div class="step"><span class="eyebrow">Step 1</span><h3>Discovery call</h3>About 20 minutes. We confirm the problem, the systems involved, and whether one of these six types is the right fit. If it is not, we will say so.</div>
+      <div class="step"><span class="eyebrow">Step 1</span><h3>Discovery call</h3>About 30 minutes. We confirm the problem, the systems involved, and whether one of these six types is the right fit. If it is not, we will say so.</div>
       <div class="step"><span class="eyebrow">Step 2</span><h3>Short scoped proposal</h3>A written scope: what the first phase includes, what it does not, what access we need, a rough timeline, and how we will work together. Nothing starts until you agree to that scope.</div>
       <div class="step"><span class="eyebrow">Step 3</span><h3>Build in phases</h3>We deliver a working slice you can review, then the next slice. Suggestions that change a live schedule, a customer message, or a production system stay behind an approval gate until you say otherwise.</div>
       <div class="step"><span class="eyebrow">Step 4</span><h3>Handoff and support</h3>You own the accounts, the code, and the data. You get a runbook, and a short support window after handoff. If you want ongoing help, that can move to the advisory or fractional levels on <a href="/how-we-engage/">How We Engage</a>.</div>
@@ -196,7 +196,7 @@ require __DIR__ . '/../includes/header.php';
 <section class="section">
   <div class="container">
     <p class="lead">Need a build, a review, or a second opinion on a proposal you already have? That's what the first call is for.</p>
-    <p><a class="btn btn-y" href="/contact/">Book a 20-minute call</a></p>
+    <p><a class="btn btn-y" href="/contact/">Book a 30-minute call</a></p>
     <p style="margin-top:18px">For the CIO, CISO, and CTO seats, see <a href="/what-we-do/">What We Do</a>. For Virtual, Fractional, and Interim levels of commitment, see <a href="/how-we-engage/">How We Engage</a>.</p>
   </div>
 </section>
