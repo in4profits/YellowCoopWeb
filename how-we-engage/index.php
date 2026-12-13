@@ -62,6 +62,12 @@ require __DIR__ . '/../includes/header.php';
 
 <section class="section">
   <div class="container">
+    <?= yc_video(3) ?>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
     <h2>Moving between levels</h2>
     <div class="grid-3">
       <div class="card"><h3>Fractional → Virtual</h3><p class="muted">Once the roadmap is running and a strong internal lead is in place, step down to advisory hours.</p></div>

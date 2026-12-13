@@ -60,6 +60,10 @@ $offers = [
   <p>Pick the one that fits where you are. Each begins with a 30-minute call so we can confirm it is the right fit before you commit to anything.</p>
 </section>
 
+<section class="container">
+  <?= yc_video(5) ?>
+</section>
+
 <section class="container offers" style="padding-bottom:40px">
   <div class="tiers">
     <?php foreach ($offers as $o): ?>

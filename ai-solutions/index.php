@@ -168,6 +168,12 @@ require __DIR__ . '/../includes/header.php';
 
 <section class="section">
   <div class="container">
+    <?= yc_video(4) ?>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
     <h2>How an engagement runs</h2>
     <p class="lead">This is the path for the build and assessment work on this page. For ongoing ownership of the technology function, see <a href="/how-we-engage/">How We Engage</a>.</p>
     <div class="grid-4">

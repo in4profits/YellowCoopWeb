@@ -49,6 +49,8 @@ $start_here = array_values(array_filter(array_map(function ($slug) use ($by_slug
     </div>
   </div>
 
+  <?= yc_video(1) ?>
+
   <div class="tiers">
     <div class="tier">
       <h3>Virtual</h3><span class="hrs">Advisory · 1 to 4 hours a week</span>

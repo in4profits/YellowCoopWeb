@@ -162,6 +162,12 @@ $overlaps = [
 
 <section class="section">
   <div class="container">
+    <?= yc_video(2) ?>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
     <h2>Side by side, in depth</h2>
     <p class="lead">Pick a role to spotlight its column. On a phone, pick a role to see just that role.</p>
     <div class="role-switch" role="group" aria-label="Spotlight a role">

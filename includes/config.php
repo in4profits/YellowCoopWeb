@@ -222,3 +222,35 @@ function related_posts($all, $me, $n = 3) {
     }
     return array_values($out);
 }
+
+// Explainer videos: files live in /assets/video/. yc_video(1..5) prints a figure plus VideoObject JSON-LD.
+function yc_video($n) {
+    global $site;
+    static $v = [
+        1 => ['What Yellow Coop does: Operate, Secure, Innovate', 'One technology seat covers Operate (CIO), Secure (CISO), and Innovate (CTO) work, run through Assess, Roadmap, and Lead.', 'PT58S', '58 sec'],
+        2 => ['CIO vs CTO vs CISO: who owns what', 'Everyday problems matched to the CIO, CTO, or CISO who owns them, where the roles overlap, and which seat a company needs first.', 'PT58S', '58 sec'],
+        3 => ['Virtual, Fractional, or Interim: sizing leadership to the job', 'Three levels of commitment, from 1 to 4 hours a week to full-time for a fixed term, and how to move between them as the business changes.', 'PT51S', '51 sec'],
+        4 => ['Practical AI without the risk', 'How unmanaged AI use at work becomes a governed set of tools, data rules, and approval gates, delivered in phases.', 'PT58S', '58 sec'],
+        5 => ['Three ways to start', 'Three ways to start with Yellow Coop without a full-time hire: an AI Readiness and Security Review, an Advisory retainer, or a half-day team AI workshop.', 'PT51S', '51 sec'],
+    ];
+    if (!isset($v[$n])) return '';
+    [$name, $desc, $iso, $len] = $v[$n];
+    $base = '/assets/video/yc-v' . $n . '-r1';
+    $ld = [
+        '@context' => 'https://schema.org', '@type' => 'VideoObject',
+        'name' => $name, 'description' => $desc,
+        'thumbnailUrl' => $site['url'] . $base . '-poster.webp',
+        'contentUrl' => $site['url'] . $base . '-web-16x9.mp4',
+        'uploadDate' => '2026-12-13', 'duration' => $iso,
+        'publisher' => ['@type' => 'Organization', 'name' => 'Yellow Coop', 'url' => $site['url'] . '/'],
+    ];
+    return '<figure class="yc-video">'
+        . '<video controls preload="none" playsinline width="1920" height="1080" poster="' . $base . '-poster.webp">'
+        . '<source src="' . $base . '-web-16x9.mp4" type="video/mp4">'
+        . '<track kind="captions" src="' . $base . '.vtt" srclang="en" label="English">'
+        . 'Your browser cannot play this video. <a href="' . $base . '-web-16x9.mp4">Download it (MP4)</a>.'
+        . '</video>'
+        . '<figcaption>' . e($name) . ' <span>' . e($len) . ' &middot; captions available</span></figcaption>'
+        . '</figure>'
+        . '<script type="application/ld+json">' . json_encode($ld, JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE | JSON_HEX_TAG) . '</script>';
+}
