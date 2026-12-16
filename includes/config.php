@@ -241,7 +241,7 @@ function yc_video($n) {
         'name' => $name, 'description' => $desc,
         'thumbnailUrl' => $site['url'] . $base . '-poster.webp',
         'contentUrl' => $site['url'] . $base . '-web-16x9.mp4',
-        'uploadDate' => '2026-12-13', 'duration' => $iso,
+        'uploadDate' => '2026-12-13T12:46:16-05:00', 'duration' => $iso,
         'publisher' => ['@type' => 'Organization', 'name' => 'Yellow Coop', 'url' => $site['url'] . '/'],
     ];
     return '<figure class="yc-video">'
