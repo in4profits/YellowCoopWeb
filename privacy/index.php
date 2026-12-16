@@ -9,7 +9,7 @@ require __DIR__ . '/../includes/header.php';
 <section class="container page-hero">
   <span class="eyebrow">Privacy</span>
   <h1>Privacy Policy</h1>
-  <p>Yellow Coop · Effective date: January 1, 2025</p>
+  <p>Yellow Coop · Effective date: December 16, 2026</p>
 </section>
 
 <section class="section">
@@ -45,6 +45,10 @@ require __DIR__ . '/../includes/header.php';
 </ul>
 <h2>Retention</h2>
 <p>We keep personal information only as long as we need it for the purposes above. For example, we keep newsletter data until you unsubscribe, and we keep inquiry records for as long as is reasonable for our business. After that, we delete or anonymize it.</p>
+<h2>Self-check tools</h2>
+<p>Our self-check tools, such as the AI Readiness Self-Check, ask a short set of questions and give you a score. We collect your answers and your score. If you choose to unlock your full results, we also collect your first name, email address and company, and whether you asked us to contact you about a review.</p>
+<p>We use your details to show your full results and, if you tick the box, to follow up about your results. Your answers and details are stored with the app host and in HubSpot, which we use as our CRM. We don't sell your data.</p>
+<p>We keep self-check information only as long as we need it for these purposes. After that, or when you ask us to, we delete or anonymize it. To ask us to delete it, email <a href="mailto:info@yellowcoop.com">info@yellowcoop.com</a>.</p>
 <h2>Security</h2>
 <p>We use reasonable administrative and technical safeguards to protect your information. No website or method of transmission is completely secure, so we cannot guarantee absolute security.</p>
 <h2>Your rights</h2>

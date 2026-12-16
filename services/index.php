@@ -80,6 +80,9 @@ $offers = [
         <p style="margin-top:12px"><strong>Best for:</strong> <?= e($o['best']) ?></p>
       </div>
       <a class="btn btn-y" href="/contact/">Book a 30-minute call</a>
+      <?php if ($o['name'] === 'AI Readiness and Security Review'): ?>
+      <p class="muted small" style="margin-top:12px">Not sure you need it? <a href="/ai-readiness-check/">Take the self-check first.</a></p>
+      <?php endif; ?>
     </div>
     <?php endforeach; ?>
   </div>
