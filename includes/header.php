@@ -42,7 +42,7 @@ if (strpos($page_path, '/track-record/') === 0 && $page_path !== '/track-record/
 <?php endif; ?>
 <meta name="theme-color" content="#FBF8F1">
 <link rel="icon" href="/assets/mark.svg" type="image/svg+xml">
-<link rel="stylesheet" href="/assets/site.css?v=11">
+<link rel="stylesheet" href="/assets/site.css?v=12">
 <link rel="stylesheet" href="/assets/nav.css?v=1">
 <script src="/assets/nav.js?v=1" defer></script>
 <script type="application/ld+json"><?= json_encode(['@context' => 'https://schema.org'] + org_schema($site), JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE | JSON_HEX_TAG) ?></script>

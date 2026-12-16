@@ -12,6 +12,18 @@ require __DIR__ . '/../includes/header.php';
   <p style="margin-top:14px"><a class="btn btn-y" href="/contact/">Book a 30-minute call</a></p>
 </section>
 
+<section class="selfcheck-band" aria-label="AI Readiness Self-Check">
+  <div class="inner">
+    <div>
+      <h2><span>See where you stand on AI in 5 minutes</span></h2>
+      <p>A short self-check that gives you a score and the next steps worth taking.</p>
+    </div>
+    <a class="btn btn-y" href="/ai-readiness-check/">Take the self-check</a>
+    <svg class="mark" viewBox="0 0 28 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs><linearGradient id="gband" x1="0" x2="1"><stop offset="0" stop-color="#F7B51E"/><stop offset="1" stop-color="#F0851F"/></linearGradient></defs><path d="M2 23V10L14 2l12 8v13M10 23v-8h8v8" fill="none" stroke="url(#gband)" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/></svg>
+  </div>
+  <div class="bar" aria-hidden="true"></div>
+</section>
+
 <section class="pillar container" id="workflow">
   <div class="pillar-head"><h2>Workflow and scheduling automation</h2></div>
   <p class="lead">Recurring work still gets planned by hand. A dispatcher or office manager builds the week's routes in a spreadsheet, or in a scheduling tool that does not talk to the system where the jobs live. Customer confirmations go out late, or not at all. When a night falls apart, there is no ready list of backup work.</p>

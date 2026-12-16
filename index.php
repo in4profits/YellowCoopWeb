@@ -23,7 +23,7 @@ $start_here = array_values(array_filter(array_map(function ($slug) use ($by_slug
   <div class="ctas">
     <a class="btn btn-y" href="<?= e(booking_href($site)) ?>"<?= booking_attrs($site) ?>>Book a 30-min call</a>
     <a class="btn btn-ghost" href="/how-we-engage/">See how engagements work</a>
-    <a class="btn btn-ghost" href="/ai-readiness-check/">Take the 5-min AI Readiness Self-Check</a>
+    <a class="btn btn-navy" href="/ai-readiness-check/">Take the 5-min AI Readiness Self-Check</a>
   </div>
 </section>
 
