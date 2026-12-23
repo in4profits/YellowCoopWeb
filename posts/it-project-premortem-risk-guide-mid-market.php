@@ -86,7 +86,7 @@ $pillar = 'Innovate';
 
                 <p>You can't remove risk from a big technology project, but you can find most of it early and cheaply. An hour of imagined failure now costs far less than a week of real failure at go-live.</p>
 
-                <p>If you're planning a platform change and want someone who has seen these projects up close, Yellow Coop's <a href="https://yellowcoop.com/what-we-do/">fractional CTO work</a> covers build-vs-buy decisions, outsourced partner oversight, and a delivery rhythm leadership can follow. See <a href="https://yellowcoop.com/how-we-engage/">how we engage</a>, or <a href="https://yellowcoop.com/contact/">start with a conversation</a>.</p>
+                <p>If you're planning a platform change and want someone who has seen these projects up close, Yellow Coop's <a href="https://yellowcoop.com/what-we-do/">fractional CTO work</a> covers build-vs-buy decisions, outsourced partner oversight, and a delivery rhythm leadership can follow. For projects that span several teams and vendors, see our <a href="/program-management/">Program Management &amp; Agile Delivery</a> work. See <a href="https://yellowcoop.com/how-we-engage/">how we engage</a>, or <a href="https://yellowcoop.com/contact/">start with a conversation</a>.</p>
 
                 <p>Related reading: <a href="/posts/scope-custom-software-project-mid-market.php">How to Scope a Custom Software Project Before You Hire a Developer: A Guide for Mid-Market Owners and Operators</a>.</p>
 

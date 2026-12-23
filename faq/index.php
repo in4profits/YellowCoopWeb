@@ -6,6 +6,7 @@ $active = 'faq';
 require __DIR__ . '/../includes/header.php';
 $faqs = [
   ['What is a fractional CIO or CTO?', 'A senior technology executive who works for your company part-time, owning the same responsibilities a full-time CIO or CTO would: the team, the budget, the roadmap, and the results. You get the experience without the full-time salary.'],
+  ['Do you help with program management and agile delivery?', 'Yes. Our delivery team runs program and portfolio management, Agile, Scrum, SAFe, and Kanban delivery, cross-functional and distributed teams, and cloud and DevOps delivery. Pricing is on request and depends on scope. See Program Management & Agile Delivery, or book a 30-min call to talk through your situation.'],
   ['What is the difference between Virtual, Fractional, and Interim?', 'Virtual is advisory, 1 to 4 hours a week, for leadership teams that already have someone running day-to-day IT. Fractional is 1 to 4 days a week and owns the technology function. Interim is full-time for a fixed term while you hire a permanent leader.'],
   ['Who have you done this for?', 'FedEx, FedEx Freight, Yellow Roadway, Sprint, Agility Solutions and a mid-size trucking and logistics carrier, in executive technology roles before Yellow Coop. Results include $50M in annual savings from dock automation, a $100M+ nationwide dispatch platform, $37.8M in IT savings from the Yellow–Roadway merger, ISO 27001 and TISAX certification, and a 60% drop in security incidents. See the Track Record page for details.'],
   ['How is pricing structured?', 'Each engagement is a fixed monthly fee based on the commitment level and scope. We quote it after the first call, once we understand the size of the job.'],
@@ -17,6 +18,10 @@ $faqs = [
   ['Can you work with our existing IT provider?', 'Yes. Most clients keep their managed service provider. We set priorities, hold the provider to service levels, and step in where they need direction.'],
   ['What happens when the engagement ends?', 'You keep everything: documentation, roadmaps, policies, and vendor contacts. For interim engagements we write a transition plan for your new hire.'],
 ];
+// Answers that contain links: HTML for the page only. The JSON-LD keeps the plain-text answer.
+$faq_html = [
+  'Do you help with program management and agile delivery?' => 'Yes. Our delivery team runs program and portfolio management, Agile, Scrum, SAFe, and Kanban delivery, cross-functional and distributed teams, and cloud and DevOps delivery. Pricing is on request and depends on scope. See <a href="/program-management/">Program Management &amp; Agile Delivery</a>, or <a href="/contact/">book a 30-min call</a> to talk through your situation.',
+];
 ?>
 <section class="container page-hero">
   <span class="eyebrow">FAQ</span>
@@ -24,7 +29,7 @@ $faqs = [
 </section>
 <section class="container faq" style="padding-bottom:40px">
   <?php foreach ($faqs as [$q, $a]): ?>
-  <details><summary><?= e($q) ?></summary><p><?= e($a) ?></p></details>
+  <details><summary><?= e($q) ?></summary><p><?= $faq_html[$q] ?? e($a) ?></p></details>
   <?php endforeach; ?>
 </section>
 <script type="application/ld+json"><?= json_encode([

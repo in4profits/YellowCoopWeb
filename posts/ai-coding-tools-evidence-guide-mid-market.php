@@ -71,7 +71,7 @@ $pillar = 'Innovate';
 
                 <h3>4. Measure delivery, not vibes</h3>
 
-                <p>Track a few numbers before and after rollout: how long a change takes to reach production, how often you deploy, how often a release causes a problem, and how fast you recover. These are DORA’s standard delivery measures, and they tell you whether AI is helping the business or just producing more code.</p>
+                <p>Track a few numbers before and after rollout: how long a change takes to reach production, how often you deploy, how often a release causes a problem, and how fast you recover. These are DORA’s standard delivery measures, and they tell you whether AI is helping the business or just producing more code. When several teams are involved, our <a href="/program-management/">Program Management &amp; Agile Delivery</a> work sets the delivery rhythm and reporting that keep those numbers in front of leadership.</p>
 
                 <h3>5. Put AI in your vendor conversations</h3>
 

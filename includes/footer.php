@@ -5,7 +5,7 @@ $show_cta = $show_cta ?? true;
 <?php if ($show_cta): ?>
 <section class="container">
   <div class="cta-band">
-    <p><strong>Not sure which seat you need?</strong> That's what the first call is for.</p>
+    <p><?= $cta_band_html ?? '<strong>Not sure which seat you need?</strong> That\'s what the first call is for.' ?></p>
     <a class="btn btn-navy" href="<?= e(booking_href($site)) ?>"<?= booking_attrs($site) ?>>Book a 30-min call</a>
   </div>
 </section>

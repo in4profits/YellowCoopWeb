@@ -191,4 +191,7 @@ $tools = [
     <p style="margin-top:18px">For AI builds and reviews, see <a href="/ai-solutions/">AI Solutions</a>. For the CIO, CISO, and CTO seats, see <a href="/what-we-do/">What We Do</a>.</p>
   </div>
 </section>
-<?php require __DIR__ . '/../includes/footer.php'; ?>
+<?php
+// Page-specific bottom CTA band (this page sells a delivery service, not a seat).
+$cta_band_html = '<strong>Not sure where to start?</strong> Tell us what is slipping across your teams, and we will help you find the right next step.';
+require __DIR__ . '/../includes/footer.php'; ?>

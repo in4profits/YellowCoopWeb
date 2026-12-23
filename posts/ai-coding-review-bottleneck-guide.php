@@ -76,7 +76,7 @@ $pillar = 'Innovate';
 
                 <h2>Putting leadership judgment back in front of code volume</h2>
 
-                <p>AI coding tools give small and mid-market teams real leverage, provided someone owns the architecture, the review bar, and the decision to say no to the wrong feature. If your internal team or outsourced partner ships faster on paper while bugs and review delays pile up, a <a href="https://yellowcoop.com/how-we-engage/">virtual, fractional, or interim CTO engagement</a> can put practical delivery rhythm and engineering oversight in place. Review Yellow Coop's <a href="https://yellowcoop.com/what-we-do/">Innovate and Operate work</a> or <a href="https://yellowcoop.com/contact/">start a conversation</a> about reviewing your software delivery process.</p>
+                <p>AI coding tools give small and mid-market teams real leverage, provided someone owns the architecture, the review bar, and the decision to say no to the wrong feature. If your internal team or outsourced partner ships faster on paper while bugs and review delays pile up, a <a href="https://yellowcoop.com/how-we-engage/">virtual, fractional, or interim CTO engagement</a> can put practical delivery rhythm and engineering oversight in place. When several teams share the same release pipeline, our <a href="/program-management/">Program Management &amp; Agile Delivery</a> work covers the review queue and release rhythm across them. Review Yellow Coop's <a href="https://yellowcoop.com/what-we-do/">Innovate and Operate work</a> or <a href="https://yellowcoop.com/contact/">start a conversation</a> about reviewing your software delivery process.</p>
 
                 <h2>Sources</h2>
 

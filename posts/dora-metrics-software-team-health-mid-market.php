@@ -92,7 +92,7 @@ $pillar = 'Innovate';
 
                 <p>You don't need to read code to oversee software. You need a few honest numbers, stable priorities, and a team that isn't afraid to show a bad month.</p>
 
-                <p>If an outsourced team ships late and no one can say why, Yellow Coop's CTO work covers engineering team structure, outsourced partner oversight, and a delivery rhythm with reporting to leadership. You can get it through a Fractional engagement (1 to 4 days a week) or Virtual advisory (1 to 4 hours a week). <a href="https://yellowcoop.com/contact/">Let's talk</a>.</p>
+                <p>If an outsourced team ships late and no one can say why, Yellow Coop's CTO work covers engineering team structure, outsourced partner oversight, and a delivery rhythm with reporting to leadership. If the slips run across several teams, see our <a href="/program-management/">Program Management &amp; Agile Delivery</a> work. You can get it through a Fractional engagement (1 to 4 days a week) or Virtual advisory (1 to 4 hours a week). <a href="https://yellowcoop.com/contact/">Let's talk</a>.</p>
 <?php include __DIR__ . '/../includes/post-cta.php'; ?>
             </article>
         </main>
