@@ -216,7 +216,7 @@ require __DIR__ . '/../includes/header.php';
   <div class="container">
     <p class="lead">Need a build, a review, or a second opinion on a proposal you already have? That's what the first call is for.</p>
     <p><a class="btn btn-y" href="/contact/">Book a 30-minute call</a></p>
-    <p style="margin-top:18px">For the CIO, CISO, and CTO seats, see <a href="/what-we-do/">What We Do</a>. For Virtual, Fractional, and Interim levels of commitment, see <a href="/how-we-engage/">How We Engage</a>.</p>
+    <p style="margin-top:18px">For the CIO, CISO, and CTO seats, see <a href="/what-we-do/">What We Do</a>. For Virtual, Fractional, and Interim levels of commitment, see <a href="/how-we-engage/">How We Engage</a>. For program and delivery work across teams, see <a href="/program-management/">Program Management &amp; Agile Delivery</a>.</p>
   </div>
 </section>
 <?php require __DIR__ . '/../includes/footer.php'; ?>

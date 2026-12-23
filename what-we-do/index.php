@@ -89,6 +89,7 @@ require __DIR__ . '/../includes/header.php';
       <li>Investors or a buyer are about to look under the hood</li>
     </ul></div>
   </div>
+  <p style="margin-top:18px">Delivery rhythm across teams: see <a href="/program-management/">Program Management &amp; Agile Delivery</a>.</p>
   <p style="margin-top:18px">See it done: <a href="/track-record/fedex-rfid-dock-automation.php">FedEx $200M RFID dock automation</a> &middot; <a href="/track-record/cloud-security-delivery-turnaround.php">Cloud, security &amp; delivery turnaround</a> &middot; <a href="/track-record/sprint-commerce-core-replacement.php">Sprint $170M commerce core replacement</a></p>
 </section>
 

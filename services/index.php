@@ -105,6 +105,7 @@ $offers = [
     <h2>Need more than one of these?</h2>
     <p class="lead">Most clients start with one and move as the business changes. For ongoing ownership of the technology function, see the Fractional and Interim levels.</p>
     <p><a class="btn btn-ghost" href="/how-we-engage/">Compare Virtual, Fractional, and Interim</a> <a class="btn btn-ghost" href="/what-we-do/">See what we do</a></p>
+    <p style="margin-top:18px">Need help running a program or delivery across teams? See <a href="/program-management/">Program Management &amp; Agile Delivery</a>.</p>
   </div>
 </section>
 <?php require __DIR__ . '/../includes/footer.php'; ?>

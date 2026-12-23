@@ -74,6 +74,7 @@ require __DIR__ . '/../includes/header.php';
       <div class="card"><h3>Virtual → Fractional</h3><p class="muted">When a security review, platform decision, or AI rollout needs someone who owns it, step up.</p></div>
       <div class="card"><h3>Interim → Fractional</h3><p class="muted">After the permanent hire starts, stay on part-time to support the handoff if you want continuity.</p></div>
     </div>
+    <p style="margin-top:18px">Need a program or delivery effort run across teams? Any level can include <a href="/program-management/">Program Management &amp; Agile Delivery</a>.</p>
   </div>
 </section>
 <?php require __DIR__ . '/../includes/footer.php'; ?>

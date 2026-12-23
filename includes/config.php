@@ -36,6 +36,7 @@ $nav = [
         'what-we-do'   => ['What We Do', '/what-we-do/'],
         'services'     => ['Services', '/services/'],
         'ai-solutions' => ['AI Solutions', '/ai-solutions/'],
+        'program-management' => ['Program Management', '/program-management/'],
         'roles'        => ['CIO · CTO · CISO', '/cio-vs-cto-vs-ciso/'],
     ]],
     ['key' => 'how-we-engage', 'label' => 'How We Engage', 'href' => '/how-we-engage/'],
@@ -94,7 +95,7 @@ function org_schema($site) {
         'description' => 'Virtual, fractional, and interim CIO, CTO, and CISO leadership for companies that need a technology executive but not a full-time hire.',
         'areaServed' => 'US',
         'sameAs' => array_values(array_filter($site['socials'] ?? [])),
-        'knowsAbout' => ['Fractional CIO', 'Fractional CTO', 'Fractional CISO', 'Virtual CIO', 'Interim CIO', 'IT strategy', 'Cybersecurity', 'AI adoption', 'AI solutions', 'ISO 27001', 'TISAX', 'Multi-factor authentication', 'IT merger integration', 'Logistics technology', 'Disaster recovery planning'],
+        'knowsAbout' => ['Fractional CIO', 'Fractional CTO', 'Fractional CISO', 'Virtual CIO', 'Interim CIO', 'IT strategy', 'Cybersecurity', 'AI adoption', 'AI solutions', 'ISO 27001', 'TISAX', 'Multi-factor authentication', 'IT merger integration', 'Logistics technology', 'Disaster recovery planning', 'Program management', 'Agile delivery', 'SAFe'],
     ];
 }
 
@@ -232,16 +233,18 @@ function yc_video($n) {
         3 => ['Virtual, Fractional, or Interim: sizing leadership to the job', 'Three levels of commitment, from 1 to 4 hours a week to full-time for a fixed term, and how to move between them as the business changes.', 'PT51S', '51 sec'],
         4 => ['Practical AI without the risk', 'How unmanaged AI use at work becomes a governed set of tools, data rules, and approval gates, delivered in phases.', 'PT58S', '58 sec'],
         5 => ['Three ways to start', 'Three ways to start with Yellow Coop without a full-time hire: an AI Readiness and Security Review, an Advisory retainer, or a half-day team AI workshop.', 'PT51S', '51 sec'],
+        6 => ['Distributed, still in sync', 'How distributed teams across time zones stay in sync: one Agile cadence, one shared board with clean handoffs, visible cloud and CI/CD status, and one status report to leadership on a fixed schedule.', 'PT56S', '56 sec', '2026-12-23T11:48:00-05:00'],
     ];
     if (!isset($v[$n])) return '';
     [$name, $desc, $iso, $len] = $v[$n];
+    $uploaded = $v[$n][4] ?? '2026-12-13T12:46:16-05:00';
     $base = '/assets/video/yc-v' . $n . '-r1';
     $ld = [
         '@context' => 'https://schema.org', '@type' => 'VideoObject',
         'name' => $name, 'description' => $desc,
         'thumbnailUrl' => $site['url'] . $base . '-poster.webp',
         'contentUrl' => $site['url'] . $base . '-web-16x9.mp4',
-        'uploadDate' => '2026-12-13T12:46:16-05:00', 'duration' => $iso,
+        'uploadDate' => $uploaded, 'duration' => $iso,
         'publisher' => ['@type' => 'Organization', 'name' => 'Yellow Coop', 'url' => $site['url'] . '/'],
     ];
     return '<figure class="yc-video">'
