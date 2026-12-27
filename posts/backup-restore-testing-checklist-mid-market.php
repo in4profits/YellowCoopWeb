@@ -7,6 +7,7 @@ $email = 'info@yellowcoop.com';
 $newsletter = 'https://4393au.share-na2.hsforms.com/27zXzNBOAQ9OzMK-Nck6Hxw';
 $meta_description = 'Backups only count if they restore. A plain-language RTO/RPO and restore drill checklist for mid-market owners and operators.';
 $meta_keywords = 'backup restore testing, recovery time objective, recovery point objective, backup restore drill, data recovery testing';
+$date_modified = '2026-12-27';
 $pillar = 'Secure';
 ?>
 <!DOCTYPE html>
@@ -90,7 +91,7 @@ $pillar = 'Secure';
 
                 <p>Backups that are never restored are a hope, not a control. Set RTO and RPO in business language, keep an offline or isolated copy, and run a timed restore drill so the first gaps you find are not during ransomware week.</p>
 
-                <p>If no one can say when you last restored a critical system on purpose, that is the kind of Operate and Secure gap Yellow Coop’s fractional technology leadership is built to close. Our <a href="/what-we-do">Operate work</a> maps the systems recovery depends on; our <a href="/what-we-do">Secure work</a> covers written plans and leadership exercises that make drills stick. Engagements run <a href="/how-we-engage">Virtual (1–4 hours/week), Fractional (1–4 days/week), or Interim</a>. <a href="/contact">Get in touch</a> to talk it through.</p>
+                <p>If no one can say when you last restored a critical system on purpose, that is the kind of Operate and Secure gap Yellow Coop’s fractional technology leadership is built to close. Our <a href="/what-we-do/">Operate work</a> maps the systems recovery depends on; our <a href="/what-we-do/">Secure work</a> covers written plans and leadership exercises that make drills stick. Engagements run <a href="/how-we-engage/">Virtual (1–4 hours/week), Fractional (1–4 days/week), or Interim</a>. <a href="/contact/">Get in touch</a> to talk it through.</p>
 
                 <h2>Sources</h2>
                 <ul>

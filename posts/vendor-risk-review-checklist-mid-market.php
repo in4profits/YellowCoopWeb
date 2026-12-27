@@ -7,6 +7,7 @@ $email = 'info@yellowcoop.com';
 $newsletter = 'https://4393au.share-na2.hsforms.com/27zXzNBOAQ9OzMK-Nck6Hxw';
 $meta_description = 'Review third-party SaaS that holds your data. A practical vendor risk checklist for mid-market owners: criticality, security asks, and contracts.';
 $meta_keywords = 'vendor risk review, third-party SaaS risk, vendor risk checklist, supply chain risk management, SaaS security review';
+$date_modified = '2026-12-27';
 $pillar = 'Secure';
 ?>
 <!DOCTYPE html>
@@ -100,7 +101,7 @@ $pillar = 'Secure';
 
                 <p>Vendor risk review is less about collecting certificates and more about knowing who holds your data, how bad a failure would hurt, and what you demanded in writing. CSF 2.0’s <a href="https://nvlpubs.nist.gov/nistpubs/cswp/nist.cswp.29.pdf">supply-chain outcomes (GV.SC)</a> and CISA’s Secure by Demand questions give you a durable backbone without bureaucracy.</p>
 
-                <p>If vendor questionnaires and renewals pile up with no clear owner, that is the kind of Secure gap Yellow Coop’s fractional technology leadership is built to close. Our <a href="/what-we-do">Secure work</a> includes a vendor risk review for systems that hold your data; our <a href="/what-we-do">Operate work</a> maps systems, licenses, and contracts with owners and renewal dates. Engagements run <a href="/how-we-engage">Virtual (1–4 hours/week), Fractional (1–4 days/week), or Interim</a>. <a href="/contact">Get in touch</a> to talk it through.</p>
+                <p>If vendor questionnaires and renewals pile up with no clear owner, that is the kind of Secure gap Yellow Coop’s fractional technology leadership is built to close. Our <a href="/what-we-do/">Secure work</a> includes a vendor risk review for systems that hold your data; our <a href="/what-we-do/">Operate work</a> maps systems, licenses, and contracts with owners and renewal dates. Engagements run <a href="/how-we-engage/">Virtual (1–4 hours/week), Fractional (1–4 days/week), or Interim</a>. <a href="/contact/">Get in touch</a> to talk it through.</p>
 
                 <h2>Sources</h2>
                 <ul>

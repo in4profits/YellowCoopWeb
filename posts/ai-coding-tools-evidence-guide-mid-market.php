@@ -7,6 +7,7 @@ $email = 'info@yellowcoop.com';
 $newsletter = 'https://4393au.share-na2.hsforms.com/27zXzNBOAQ9OzMK-Nck6Hxw';
 $meta_description = 'AI coding tools can speed teams up or quietly add risk. What METR, DORA, and Stanford research found, and five controls owners should set.';
 $meta_keywords = 'AI coding assistants, AI developer productivity, AI-generated code security, managing AI coding tools, software delivery stability';
+$date_modified = '2026-12-23';
 $pillar = 'Innovate';
 ?>
 <!DOCTYPE html>

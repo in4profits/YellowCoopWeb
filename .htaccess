@@ -23,6 +23,11 @@ RewriteRule ^(.*)$ https://yellowcoop.com/$1 [R=301,L]
 RewriteCond %{THE_REQUEST} \s/index\.php[\s?]
 RewriteRule ^index\.php$ / [R=301,L]
 RewriteRule ^home\.html$ / [R=301,L]
+
+# Old short URLs go straight to their page in one hop. Without these, Apache first
+# adds the trailing slash (/blog -> /blog/), and the folder's index.php then redirects again.
+RewriteRule ^blog/?$ /blog.php [R=301,L]
+RewriteRule ^fractional-cto/?$ /how-we-engage/ [R=301,L]
 </IfModule>
 
 # Security headers (modern browsers; harmless if a module is missing).

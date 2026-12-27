@@ -7,6 +7,7 @@ $email = 'info@yellowcoop.com';
 $newsletter = 'https://4393au.share-na2.hsforms.com/27zXzNBOAQ9OzMK-Nck6Hxw';
 $meta_description = 'AI coding tools raise code output while straining delivery stability. Learn how owners and operators set review bars and govern software delivery.';
 $meta_keywords = 'AI coding review bottleneck, AI code quality governance, software delivery stability, fractional CTO engineering oversight, code review standards';
+$date_modified = '2026-12-23';
 $pillar = 'Innovate';
 ?>
 <!DOCTYPE html>

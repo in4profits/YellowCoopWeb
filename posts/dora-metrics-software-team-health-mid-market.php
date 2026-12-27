@@ -7,6 +7,7 @@ $email = 'info@yellowcoop.com';
 $newsletter = 'https://4393au.share-na2.hsforms.com/27zXzNBOAQ9OzMK-Nck6Hxw';
 $meta_description = 'You can\'t read code, but you can read five numbers. How owners and operators use DORA metrics to check an in-house or outsourced software team.';
 $meta_keywords = 'DORA metrics, software delivery performance, software team performance, outsourced development oversight, deployment frequency';
+$date_modified = '2026-12-23';
 $pillar = 'Innovate';
 ?>
 <!DOCTYPE html>

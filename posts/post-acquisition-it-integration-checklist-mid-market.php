@@ -7,6 +7,7 @@ $email = 'info@yellowcoop.com';
 $newsletter = 'https://4393au.share-na2.hsforms.com/27zXzNBOAQ9OzMK-Nck6Hxw';
 $meta_description = 'Bought a company? You also bought its IT. A plain-English post-acquisition IT integration checklist for mid-market owners and operators.';
 $meta_keywords = 'post-acquisition IT integration, M&A IT integration, acquisition integration checklist, IT integration risk, day-one IT checklist';
+$date_modified = '2026-12-27';
 $pillar = 'Innovate';
 ?>
 <!DOCTYPE html>
@@ -63,7 +64,7 @@ $pillar = 'Innovate';
 
                 <p>You can’t integrate what you haven’t inventoried, and you shouldn’t plug in what you haven’t checked. Treat the acquired IT as a guest who gets a tour, a badge, and limited access, not the run of the building.</p>
 
-                <p>Yellow Coop’s <a href="/what-we-do">Innovate work</a> includes technology due diligence for acquisitions or investors, and our <a href="/what-we-do">Operate work</a> includes an inventory of systems, licenses, and contracts with owners and renewal dates, the raw material this checklist starts with. Our <a href="/track-record">track record page</a> also lists a merger IT integration, from the executive career behind Yellow Coop, not a Yellow Coop client engagement. Engagements run <a href="/how-we-engage">Virtual (1–4 hours/week), Fractional (1–4 days/week), or Interim</a>, and Interim exists for moments when a merger or major project needs full-time leadership now. <a href="/contact">Get in touch</a> to talk it through.</p>
+                <p>Yellow Coop’s <a href="/what-we-do/">Innovate work</a> includes technology due diligence for acquisitions or investors, and our <a href="/what-we-do/">Operate work</a> includes an inventory of systems, licenses, and contracts with owners and renewal dates, the raw material this checklist starts with. Our <a href="/track-record/">track record page</a> also lists a merger IT integration, from the executive career behind Yellow Coop, not a Yellow Coop client engagement. Engagements run <a href="/how-we-engage/">Virtual (1–4 hours/week), Fractional (1–4 days/week), or Interim</a>, and Interim exists for moments when a merger or major project needs full-time leadership now. <a href="/contact/">Get in touch</a> to talk it through.</p>
 
                 <h2>Sources</h2>
                 <ul>

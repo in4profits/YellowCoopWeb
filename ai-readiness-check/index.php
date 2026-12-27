@@ -1,5 +1,5 @@
 <?php
-$page_title = 'AI Readiness Self-Check: see where you stand in 5 minutes';
+$page_title = 'AI Readiness Self-Check in 5 Minutes';
 $page_desc = '18 questions, about 5 minutes. See where your company stands on AI across six areas, with a score, a six-area breakdown, and your top 3 next steps.';
 $page_path = '/ai-readiness-check/';
 $active = '';

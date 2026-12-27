@@ -7,6 +7,7 @@ $email = 'info@yellowcoop.com';
 $newsletter = 'https://4393au.share-na2.hsforms.com/27zXzNBOAQ9OzMK-Nck6Hxw';
 $meta_description = 'Attackers call the help desk and ask for a password or MFA reset. A practical verification checklist for mid-market owners and operators.';
 $meta_keywords = 'help desk password reset verification, help desk social engineering, MFA reset process, account recovery, IT support identity verification';
+$date_modified = '2026-12-27';
 $pillar = 'Secure';
 ?>
 <!DOCTYPE html>
@@ -75,7 +76,7 @@ $pillar = 'Secure';
 
                 <p>Your reset process is a login with a human in the middle. If a confident voice can talk past it, your MFA is doing less than you think.</p>
 
-                <p>If nobody can say who verifies a reset today, or your provider can’t show you its written procedure, start there. Yellow Coop’s <a href="/what-we-do">Operate work</a> includes a help desk and managed service provider review with service levels you can hold them to, and our <a href="/what-we-do">Secure work</a> covers a written incident response plan and a tabletop exercise with leadership. Engagements run <a href="/how-we-engage">Virtual (1–4 hours/week), Fractional (1–4 days/week), or Interim</a>. <a href="/contact">Get in touch</a> to talk it through.</p>
+                <p>If nobody can say who verifies a reset today, or your provider can’t show you its written procedure, start there. Yellow Coop’s <a href="/what-we-do/">Operate work</a> includes a help desk and managed service provider review with service levels you can hold them to, and our <a href="/what-we-do/">Secure work</a> covers a written incident response plan and a tabletop exercise with leadership. Engagements run <a href="/how-we-engage/">Virtual (1–4 hours/week), Fractional (1–4 days/week), or Interim</a>. <a href="/contact/">Get in touch</a> to talk it through.</p>
 
                 <h2>Sources</h2>
                 <ul>

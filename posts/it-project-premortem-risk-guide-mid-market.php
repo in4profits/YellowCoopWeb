@@ -7,6 +7,7 @@ $email = 'info@yellowcoop.com';
 $newsletter = 'https://4393au.share-na2.hsforms.com/27zXzNBOAQ9OzMK-Nck6Hxw';
 $meta_description = 'Big IT projects often run over budget. Use a premortem, small releases, and early stakeholder checks to de-risk your next technology project.';
 $meta_keywords = 'IT project risk, project premortem, technology project planning, IT project cost overruns, software implementation risk';
+$date_modified = '2026-12-23';
 $pillar = 'Innovate';
 ?>
 <!DOCTYPE html>

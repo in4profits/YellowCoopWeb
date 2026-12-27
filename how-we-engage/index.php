@@ -14,7 +14,7 @@ require __DIR__ . '/../includes/header.php';
 <section class="container spectrum">
   <div class="tiers">
     <div class="tier">
-      <h3>Virtual</h3><span class="hrs">Advisory · 1 to 4 hours a week</span>
+      <h2>Virtual</h2><span class="hrs">Advisory · 1 to 4 hours a week</span>
       <p>An experienced technology executive on call for the CEO and leadership team.</p>
       <ul>
         <li>Monthly roadmap and spend review</li>
@@ -25,7 +25,7 @@ require __DIR__ . '/../includes/header.php';
       <p style="margin-top:12px"><strong>Best for:</strong> a capable IT lead or provider already runs day-to-day work.</p>
     </div>
     <div class="tier featured">
-      <h3>Fractional</h3><span class="hrs">Shared · 1 to 4 days a week</span>
+      <h2>Fractional</h2><span class="hrs">Shared · 1 to 4 days a week</span>
       <p>Owns the technology function part-time, as a member of your leadership team.</p>
       <ul>
         <li>Runs the IT team, providers, and budget</li>
@@ -36,7 +36,7 @@ require __DIR__ . '/../includes/header.php';
       <p style="margin-top:12px"><strong>Best for:</strong> no technology executive today, and the gaps show up in cost, risk, or delays.</p>
     </div>
     <div class="tier">
-      <h3>Interim</h3><span class="hrs">Full-time, fixed term</span>
+      <h2>Interim</h2><span class="hrs">Full-time, fixed term</span>
       <p>Fills the seat full-time while you recruit the permanent leader.</p>
       <ul>
         <li>Stabilizes the team in the first weeks</li>
