@@ -224,20 +224,25 @@ function related_posts($all, $me, $n = 3) {
     return array_values($out);
 }
 
-// Explainer videos: files live in /assets/video/. yc_video(1..5) prints a figure plus VideoObject JSON-LD.
-function yc_video($n) {
-    global $site;
-    static $v = [
-        1 => ['What Yellow Coop does: Operate, Secure, Innovate', 'One technology seat covers Operate (CIO), Secure (CISO), and Innovate (CTO) work, run through Assess, Roadmap, and Lead.', 'PT58S', '58 sec'],
-        2 => ['CIO vs CTO vs CISO: who owns what', 'Everyday problems matched to the CIO, CTO, or CISO who owns them, where the roles overlap, and which seat a company needs first.', 'PT58S', '58 sec'],
-        3 => ['Virtual, Fractional, or Interim: sizing leadership to the job', 'Three levels of commitment, from 1 to 4 hours a week to full-time for a fixed term, and how to move between them as the business changes.', 'PT51S', '51 sec'],
-        4 => ['Practical AI without the risk', 'How unmanaged AI use at work becomes a governed set of tools, data rules, and approval gates, delivered in phases.', 'PT58S', '58 sec'],
-        5 => ['Three ways to start', 'Three ways to start with Yellow Coop without a full-time hire: an AI Readiness and Security Review, an Advisory retainer, or a half-day team AI workshop.', 'PT51S', '51 sec'],
-        6 => ['Distributed, still in sync', 'How distributed teams across time zones stay in sync: one Agile cadence, one shared board with clean handoffs, visible cloud and CI/CD status, and one status report to leadership on a fixed schedule.', 'PT56S', '56 sec', '2026-12-23T11:48:00-05:00'],
+// Explainer videos: files live in /assets/video/. Each has a watch page at /videos/<slug>/.
+// Fields: name, description, ISO duration, caption label, uploadDate, slug, page it is embedded on, page label, watch-page summary.
+function yc_videos() {
+    return [
+        1 => ['What Yellow Coop does: Operate, Secure, Innovate', 'One technology seat covers Operate (CIO), Secure (CISO), and Innovate (CTO) work, run through Assess, Roadmap, and Lead.', 'PT58S', '58 sec', '2026-12-13T12:46:16-05:00', 'what-yellow-coop-does', '/', 'the Yellow Coop home page', 'A short overview of how one technology seat covers three jobs: Operate (CIO work), Secure (CISO work), and Innovate (CTO work). It then walks through how an engagement runs, from Assess to Roadmap to Lead.'],
+        2 => ['CIO vs CTO vs CISO: who owns what', 'Everyday problems matched to the CIO, CTO, or CISO who owns them, where the roles overlap, and which seat a company needs first.', 'PT58S', '58 sec', '2026-12-13T12:46:16-05:00', 'cio-vs-cto-vs-ciso', '/cio-vs-cto-vs-ciso/', 'the CIO vs CTO vs CISO page', 'Which everyday problems belong to the CIO, the CISO, and the CTO, where the three roles overlap, and how one leader can hold all three seats.'],
+        3 => ['Virtual, Fractional, or Interim: sizing leadership to the job', 'Three levels of commitment, from 1 to 4 hours a week to full-time for a fixed term, and how to move between them as the business changes.', 'PT51S', '51 sec', '2026-12-13T12:46:16-05:00', 'how-we-engage', '/how-we-engage/', 'the How We Engage page', 'The three levels of commitment: Virtual advisory at 1 to 4 hours a week, Fractional at 1 to 4 days a week, and Interim, full-time for a fixed term. It also covers moving between levels and the written handoff at the end.'],
+        4 => ['Practical AI without the risk', 'How unmanaged AI use at work becomes a governed set of tools, data rules, and approval gates, delivered in phases.', 'PT58S', '58 sec', '2026-12-13T12:46:16-05:00', 'practical-ai-without-the-risk', '/ai-solutions/', 'the AI Solutions page', 'How unmanaged AI use at work becomes a governed setup: an AI use policy, one real workflow, named data owners, human approval gates, and delivery in phases tied to hours saved.'],
+        5 => ['Three ways to start', 'Three ways to start with Yellow Coop without a full-time hire: an AI Readiness and Security Review, an Advisory retainer, or a half-day team AI workshop.', 'PT51S', '51 sec', '2026-12-13T12:46:16-05:00', 'three-ways-to-start', '/services/', 'the Services page', 'Three ways to start without a full-time hire: a two-day AI Readiness and Security Review, an Advisory retainer, or a half-day team AI workshop. Each begins with a 30-minute call.'],
+        6 => ['Distributed, still in sync', 'How distributed teams across time zones stay in sync: one Agile cadence, one shared board with clean handoffs, visible cloud and CI/CD status, and one status report to leadership on a fixed schedule.', 'PT56S', '56 sec', '2026-12-23T11:48:00-05:00', 'distributed-still-in-sync', '/program-management/', 'the Program Management page', 'How distributed teams across time zones stay in sync: one Agile cadence, one shared board with clean handoffs, visible cloud and CI/CD status, and one status report to leadership on a fixed schedule.'],
     ];
-    if (!isset($v[$n])) return '';
-    [$name, $desc, $iso, $len] = $v[$n];
-    $uploaded = $v[$n][4] ?? '2026-12-13T12:46:16-05:00';
+}
+
+// VideoObject JSON-LD for video $n. $watch adds the watch page URL.
+function yc_video_ld($n, $watch = false) {
+    global $site;
+    $v = yc_videos();
+    if (!isset($v[$n])) return [];
+    [$name, $desc, $iso, $len, $uploaded, $slug] = $v[$n];
     $base = '/assets/video/yc-v' . $n . '-r1';
     $ld = [
         '@context' => 'https://schema.org', '@type' => 'VideoObject',
@@ -247,13 +252,50 @@ function yc_video($n) {
         'uploadDate' => $uploaded, 'duration' => $iso,
         'publisher' => ['@type' => 'Organization', 'name' => 'Yellow Coop', 'url' => $site['url'] . '/'],
     ];
-    return '<figure class="yc-video">'
-        . '<video controls preload="none" playsinline width="1920" height="1080" poster="' . $base . '-poster.webp">'
+    if ($watch) $ld['url'] = $site['url'] . '/videos/' . $slug . '/';
+    return $ld;
+}
+
+function yc_video_ld_tag($ld) {
+    return '<script type="application/ld+json">' . json_encode($ld, JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE | JSON_HEX_TAG) . '</script>';
+}
+
+// The <video> element shared by the embedded figure and the watch page.
+function yc_video_tag($n) {
+    $base = '/assets/video/yc-v' . $n . '-r1';
+    return '<video controls preload="none" playsinline width="1920" height="1080" poster="' . $base . '-poster.webp">'
         . '<source src="' . $base . '-web-16x9.mp4" type="video/mp4">'
         . '<track kind="captions" src="' . $base . '.vtt" srclang="en" label="English">'
         . 'Your browser cannot play this video. <a href="' . $base . '-web-16x9.mp4">Download it (MP4)</a>.'
-        . '</video>'
-        . '<figcaption>' . e($name) . ' <span>' . e($len) . ' &middot; captions available</span></figcaption>'
+        . '</video>';
+}
+
+// Embedded player for marketing and service pages: figure plus VideoObject JSON-LD,
+// with a link to the watch page and full transcript in the caption bar.
+function yc_video($n) {
+    $v = yc_videos();
+    if (!isset($v[$n])) return '';
+    [$name, $desc, $iso, $len, $uploaded, $slug] = $v[$n];
+    return '<figure class="yc-video">'
+        . yc_video_tag($n)
+        . '<figcaption>' . e($name) . ' <span>' . e($len) . ' &middot; captions available &middot; <a href="/videos/' . e($slug) . '/">Watch page &amp; full transcript</a></span></figcaption>'
         . '</figure>'
-        . '<script type="application/ld+json">' . json_encode($ld, JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE | JSON_HEX_TAG) . '</script>';
+        . yc_video_ld_tag(yc_video_ld($n));
+}
+
+// Transcript cues read from the caption file: [[start seconds, text], ...]. Words are not changed.
+function yc_video_cues($n) {
+    $file = dirname(__DIR__) . '/assets/video/yc-v' . $n . '-r1.vtt';
+    $cues = [];
+    foreach (preg_split('/\R\s*\R/', trim((string) @file_get_contents($file))) as $block) {
+        $lines = preg_split('/\R/', trim($block));
+        foreach ($lines as $i => $line) {
+            if (preg_match('/^(?:(\d+):)?(\d+):(\d+)\.\d+\s+-->/', $line, $m)) {
+                $text = trim(implode(' ', array_map('trim', array_slice($lines, $i + 1))));
+                if ($text !== '') $cues[] = [(int) $m[1] * 3600 + (int) $m[2] * 60 + (int) $m[3], $text];
+                break;
+            }
+        }
+    }
+    return $cues;
 }

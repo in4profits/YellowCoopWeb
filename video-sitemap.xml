@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
+  <url>
+    <loc>https://yellowcoop.com/videos/what-yellow-coop-does/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://yellowcoop.com/assets/video/yc-v1-r1-poster.webp</video:thumbnail_loc>
+      <video:title>What Yellow Coop does: Operate, Secure, Innovate</video:title>
+      <video:description>One technology seat covers Operate (CIO), Secure (CISO), and Innovate (CTO) work, run through Assess, Roadmap, and Lead.</video:description>
+      <video:content_loc>https://yellowcoop.com/assets/video/yc-v1-r1-web-16x9.mp4</video:content_loc>
+      <video:duration>58</video:duration>
+      <video:publication_date>2026-12-13T12:46:16-05:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://yellowcoop.com/videos/cio-vs-cto-vs-ciso/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://yellowcoop.com/assets/video/yc-v2-r1-poster.webp</video:thumbnail_loc>
+      <video:title>CIO vs CTO vs CISO: who owns what</video:title>
+      <video:description>Everyday problems matched to the CIO, CTO, or CISO who owns them, where the roles overlap, and which seat a company needs first.</video:description>
+      <video:content_loc>https://yellowcoop.com/assets/video/yc-v2-r1-web-16x9.mp4</video:content_loc>
+      <video:duration>58</video:duration>
+      <video:publication_date>2026-12-13T12:46:16-05:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://yellowcoop.com/videos/how-we-engage/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://yellowcoop.com/assets/video/yc-v3-r1-poster.webp</video:thumbnail_loc>
+      <video:title>Virtual, Fractional, or Interim: sizing leadership to the job</video:title>
+      <video:description>Three levels of commitment, from 1 to 4 hours a week to full-time for a fixed term, and how to move between them as the business changes.</video:description>
+      <video:content_loc>https://yellowcoop.com/assets/video/yc-v3-r1-web-16x9.mp4</video:content_loc>
+      <video:duration>51</video:duration>
+      <video:publication_date>2026-12-13T12:46:16-05:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://yellowcoop.com/videos/practical-ai-without-the-risk/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://yellowcoop.com/assets/video/yc-v4-r1-poster.webp</video:thumbnail_loc>
+      <video:title>Practical AI without the risk</video:title>
+      <video:description>How unmanaged AI use at work becomes a governed set of tools, data rules, and approval gates, delivered in phases.</video:description>
+      <video:content_loc>https://yellowcoop.com/assets/video/yc-v4-r1-web-16x9.mp4</video:content_loc>
+      <video:duration>58</video:duration>
+      <video:publication_date>2026-12-13T12:46:16-05:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://yellowcoop.com/videos/three-ways-to-start/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://yellowcoop.com/assets/video/yc-v5-r1-poster.webp</video:thumbnail_loc>
+      <video:title>Three ways to start</video:title>
+      <video:description>Three ways to start with Yellow Coop without a full-time hire: an AI Readiness and Security Review, an Advisory retainer, or a half-day team AI workshop.</video:description>
+      <video:content_loc>https://yellowcoop.com/assets/video/yc-v5-r1-web-16x9.mp4</video:content_loc>
+      <video:duration>51</video:duration>
+      <video:publication_date>2026-12-13T12:46:16-05:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://yellowcoop.com/videos/distributed-still-in-sync/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://yellowcoop.com/assets/video/yc-v6-r1-poster.webp</video:thumbnail_loc>
+      <video:title>Distributed, still in sync</video:title>
+      <video:description>How distributed teams across time zones stay in sync: one Agile cadence, one shared board with clean handoffs, visible cloud and CI/CD status, and one status report to leadership on a fixed schedule.</video:description>
+      <video:content_loc>https://yellowcoop.com/assets/video/yc-v6-r1-web-16x9.mp4</video:content_loc>
+      <video:duration>56</video:duration>
+      <video:publication_date>2026-12-23T11:48:00-05:00</video:publication_date>
+    </video:video>
+  </url>
+</urlset>

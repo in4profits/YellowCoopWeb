@@ -6,6 +6,9 @@ ErrorDocument 404 /404.shtml
 # No folder listings
 Options -Indexes
 
+# Caption files: some hosts send .vtt with no Content-Type.
+AddType text/vtt .vtt
+
 <IfModule mod_rewrite.c>
 RewriteEngine On
 RewriteBase /
